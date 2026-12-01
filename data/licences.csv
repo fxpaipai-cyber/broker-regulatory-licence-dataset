@@ -1,17 +1,16 @@
 ﻿broker_slug,broker_name,legal_entity,regulator_code,regulator_code_raw,regulator_label,region,tier,licence_kind,licence_ref,licence_note,licence_raw,verified
 pepperstone,Pepperstone,Pepperstone Group Ltd,FCA,FCA,英国 FCA,英国,T1,FRN,684312,,684312,true
 pepperstone,Pepperstone,Pepperstone Group Ltd,ASIC,ASIC,澳洲 ASIC,澳大利亚,T1,AFSL,414530,,414530,true
-pepperstone,Pepperstone,Pepperstone South Africa (Pty) Ltd,FSCA,FSCA,南非 FSCA,,,FSP,43906,,43906,true
 ig-group,IG Group,IG Group Holdings plc,FCA,FCA,英国 FCA,英国,T1,FRN,195355,,195355,true
 ig-group,IG Group,IG Group Holdings plc,ASIC,ASIC,澳洲 ASIC,澳大利亚,T1,AFSL,220440,,220440,true
 ig-group,IG Group,IG International Limited（IG 集团百慕大实体）,BMA,BMA,BMA,百慕大,T2,ref,,DAB Class F · 注册号 54814 · 2020-02-18 起,DAB Class F · 注册号 54814 · 2020-02-18 起,true
 cfi-financial,CFI Financial,CFI Financial Group,FCA,FCA,英国 FCA,英国,T1,FRN,828955,,828955,true
 cfi-financial,CFI Financial,CFI Financial Group,FSCA,FSCA,南非 FSCA,南非,T1,FSP,53711,,53711,true
+interactive-brokers,Interactive Brokers,"Interactive Brokers Group, Inc.",FCA,FCA,英国 FCA,英国,T1,FRN,208159,,208159,true
+interactive-brokers,Interactive Brokers,"Interactive Brokers Group, Inc.",ASIC,ASIC,澳洲 ASIC,澳大利亚,T1,AFSL,453554,,453554,true
 cmc-markets,CMC Markets,CMC Markets plc,FCA,FCA,英国 FCA,英国,T1,FRN,173730,,173730,true
 cmc-markets,CMC Markets,CMC Markets plc,ASIC,ASIC,澳洲 ASIC,澳大利亚,T1,AFSL,238054,,238054,true
 cmc-markets,CMC Markets,CMC Markets Bermuda Ltd,BMA,BMA,BMA,百慕大,T2,ref,,DAB Class F · 注册号 202302718 · 2025-08-25 起,DAB Class F · 注册号 202302718 · 2025-08-25 起,true
-interactive-brokers,Interactive Brokers,"Interactive Brokers Group, Inc.",FCA,FCA,英国 FCA,英国,T1,FRN,208159,,208159,true
-interactive-brokers,Interactive Brokers,"Interactive Brokers Group, Inc.",ASIC,ASIC,澳洲 ASIC,澳大利亚,T1,AFSL,453554,,453554,true
 thinkmarkets,ThinkMarkets,TF Global Markets (UK) Ltd,FCA,FCA,英国 FCA,英国,T1,FRN,629628,,629628,true
 thinkmarkets,ThinkMarkets,TF Global Markets (UK) Ltd,ASIC,ASIC,澳洲 ASIC,澳大利亚,T1,AFSL,424700,,424700,true
 thinkmarkets,ThinkMarkets,TF Global Markets (UK) Ltd,FSCA,FSCA,南非 FSCA,南非,T1,FSP,49835,,49835,true
@@ -44,12 +43,12 @@ eightcap,Eightcap,Eightcap Pty Ltd,ASIC,ASIC,澳洲 ASIC,澳大利亚,T1,AFSL,39
 hycm,HYCM,HYCM Ltd,FCA,FCA,英国 FCA,英国,T1,FRN,186171,,186171,true
 plus500,Plus500,Plus500 Ltd,FCA,FCA,英国 FCA,英国,T1,FRN,509909,,509909,true
 plus500,Plus500,Plus500 Ltd,ASIC,ASIC,澳洲 ASIC,澳大利亚,T1,AFSL,417727,,417727,true
-plus500,Plus500,PLUS500IL LTD,ISA,ISA,ISA,以色列,T2,ref,,Trading Platform 牌照 · ID 515233914 · 2016-10-30 起 valid,Trading Platform 牌照 · ID 515233914 · 2016-10-30 起 valid,true
+plus500,Plus500,PLUS500IL LTD,ISA,ISA,ISA,以色列,T2,ref,,Trading Platform 牌照 · ID 515235414 · 2016-10-30 起 valid,Trading Platform 牌照 · ID 515235414 · 2016-10-30 起 valid,true
 fxopen,FXOpen,FXOpen Ltd,FCA,FCA,英国 FCA,英国,T1,FRN,579202,,579202,true
 fxopen,FXOpen,FXOpen Ltd,ASIC,ASIC,澳洲 ASIC,澳大利亚,T1,AFSL,412871,,412871,true
 fxpro,FXPro,FxPro Group Ltd,FCA,FCA,英国 FCA,英国,T2,FRN,509956,,509956,true
 fxpro,FXPro,FxPro Group Ltd,FSCA,FSCA,南非 FSCA,南非,T2,FSP,45052,,45052,true
-axi,Axi,AxiCorp Financial Services Pty Ltd,FCA,FCA,英国 FCA,英国,T1,FRN,466201,,466201,true
+axi,Axi,Axi Financial Services (UK) Ltd,FCA,FCA,英国 FCA,英国,T1,FRN,466201,,466201,true
 axi,Axi,AxiCorp Financial Services Pty Ltd,ASIC,ASIC,澳洲 ASIC,澳大利亚,T1,AFSL,318232,,318232,true
 oanda,OANDA,OANDA Global Markets,FCA,FCA,英国 FCA,英国,T1,FRN,542574,,542574,true
 oanda,OANDA,OANDA Global Markets,ASIC,ASIC,澳洲 ASIC,澳大利亚,T1,AFSL,412981,,412981,true
@@ -71,9 +70,23 @@ fp-markets,FP Markets,First Prudential Markets Pty Ltd,ASIC,ASIC,澳洲 ASIC,澳
 fp-markets,FP Markets,First Prudential Markets Pty Ltd,FSCA,FSCA,南非 FSCA,南非,T2,FSP,50926,,50926,true
 ic-markets,IC Markets,IC Markets Global,ASIC,ASIC,澳洲 ASIC,澳大利亚,T2,AFSL,335692,,335692,true
 capital-index,Capital Index,Capital Index (UK) Ltd,FCA,FCA,英国 FCA,英国,T1,FRN,709693,,709693,true
+sfc-buq956,Bullish HK Markets,Bullish HK Markets Limited,SFC,SFC,SFC,中国香港,T1,CE,BUQ956,第1类 证券交易；第7类 提供自动化交易服务；AMLO 虚拟资产服务（VATP）,CE BUQ956 · 第1类 证券交易；第7类 提供自动化交易服务；AMLO 虚拟资产服务（VATP）,true
+sfc-bun619,DFX Labs,DFX Labs Company Limited,SFC,SFC,SFC,中国香港,T1,CE,BUN619,第1类 证券交易；第7类 提供自动化交易服务；AMLO 虚拟资产服务（VATP）,CE BUN619 · 第1类 证券交易；第7类 提供自动化交易服务；AMLO 虚拟资产服务（VATP）,true
+sfc-but670,EXIO,EXIO Limited,SFC,SFC,SFC,中国香港,T1,CE,BUT670,第1类 证券交易；第7类 提供自动化交易服务；AMLO 虚拟资产服务（VATP）,CE BUT670 · 第1类 证券交易；第7类 提供自动化交易服务；AMLO 虚拟资产服务（VATP）,true
+sfc-bpl992,Hash Blockchain,Hash Blockchain Limited,SFC,SFC,SFC,中国香港,T1,CE,BPL992,第1类 证券交易；第7类 提供自动化交易服务；AMLO 虚拟资产服务（VATP）,CE BPL992 · 第1类 证券交易；第7类 提供自动化交易服务；AMLO 虚拟资产服务（VATP）,true
+sfc-bsi739,Hong Kong BGE,Hong Kong BGE Limited,SFC,SFC,SFC,中国香港,T1,CE,BSI739,第1类 证券交易；第7类 提供自动化交易服务；AMLO 虚拟资产服务（VATP）,CE BSI739 · 第1类 证券交易；第7类 提供自动化交易服务；AMLO 虚拟资产服务（VATP）,true
+sfc-buy737,NewBX,NewBX Limited,SFC,SFC,SFC,中国香港,T1,CE,BUY737,第1类 证券交易；第7类 提供自动化交易服务；AMLO 虚拟资产服务（VATP）,CE BUY737 · 第1类 证券交易；第7类 提供自动化交易服务；AMLO 虚拟资产服务（VATP）,true
+sfc-bpj213,OSL數字證券有限公司,OSL Digital Securities Limited,SFC,SFC,SFC,中国香港,T1,CE,BPJ213,第1类 证券交易；第7类 提供自动化交易服务；AMLO 虚拟资产服务（VATP）,CE BPJ213 · 第1类 证券交易；第7类 提供自动化交易服务；AMLO 虚拟资产服务（VATP）,true
+sfc-but913,YAX (Hong Kong),YAX (Hong Kong) Limited,SFC,SFC,SFC,中国香港,T1,CE,BUT913,第1类 证券交易；第7类 提供自动化交易服务；AMLO 虚拟资产服务（VATP）,CE BUT913 · 第1类 证券交易；第7类 提供自动化交易服务；AMLO 虚拟资产服务（VATP）,true
+sfc-btf116,勝利數碼科技有限公司,Victory Fintech Company Limited,SFC,SFC,SFC,中国香港,T1,CE,BTF116,第1类 证券交易；第7类 提供自动化交易服务；AMLO 虚拟资产服务（VATP）,CE BTF116 · 第1类 证券交易；第7类 提供自动化交易服务；AMLO 虚拟资产服务（VATP）,true
+sfc-buy578,獵豹交易(香港)有限公司,Panthertrade (Hong Kong) Limited,SFC,SFC,SFC,中国香港,T1,CE,BUY578,第1类 证券交易；第7类 提供自动化交易服务；AMLO 虚拟资产服务（VATP）,CE BUY578 · 第1类 证券交易；第7类 提供自动化交易服务；AMLO 虚拟资产服务（VATP）,true
+sfc-bua970,雲賬戶大灣區科技(香港)有限公司,"Accumulus GBA Technology (Hongkong) Co., Limited",SFC,SFC,SFC,中国香港,T1,CE,BUA970,第1类 证券交易；第7类 提供自动化交易服务；AMLO 虚拟资产服务（VATP）,CE BUA970 · 第1类 证券交易；第7类 提供自动化交易服务；AMLO 虚拟资产服务（VATP）,true
+sfc-bpo721,香港數字資產交易集團有限公司,Hong Kong Digital Asset EX Limited,SFC,SFC,SFC,中国香港,T1,CE,BPO721,第1类 证券交易；第7类 提供自动化交易服务；AMLO 虚拟资产服务（VATP）,CE BPO721 · 第1类 证券交易；第7类 提供自动化交易服务；AMLO 虚拟资产服务（VATP）,true
+sfc-bpw549,香港虛擬資產交易所有限公司,Hong Kong Virtual Asset Exchange Limited,SFC,SFC,SFC,中国香港,T1,CE,BPW549,第1类 证券交易；第7类 提供自动化交易服务；AMLO 虚拟资产服务（VATP）,CE BPW549 · 第1类 证券交易；第7类 提供自动化交易服务；AMLO 虚拟资产服务（VATP）,true
 fortrade,Fortrade,Fortrade Ltd,FCA,FCA,英国 FCA,英国,T1,FRN,609970,,609970,true
 hfm,HFM,HF Markets (UK) Ltd,FCA,FCA,英国 FCA,,,FRN,801701,,801701,true
 hfm,HFM,HF Markets (Europe) Ltd,FSCA,FSCA,南非 FSCA,南非,T2,FSP,46632,,46632,true
+one-financial,One Financial,Axi Financial Services (UK) Ltd,FCA,FCA,英国 FCA,英国,T1,FRN,466201,,466201,true
 d-prime,D Prime,Doo Financial Australia Limited,ASIC,ASIC,澳洲 ASIC,澳大利亚,T2,AFSL,222650,,222650,true
 core-spreads,Core Spreads,Trade Nation Financial UK Ltd,FCA,FCA,英国 FCA,英国,T1,FRN,525164,,525164,true
 intertrader,Intertrader,Intertrader Ltd,FCA,FCA,英国 FCA,英国,T1,FRN,597312,,597312,true
@@ -87,6 +100,9 @@ vantage,Vantage,Vantage Global Prime LLP,FCA,FCA,英国 FCA,,,FRN,590299,,590299
 vantage,Vantage,Vantage Global Prime Pty Ltd,ASIC,ASIC,澳洲 ASIC,澳大利亚,T2,AFSL,428901,,428901,true
 vantage,Vantage,Vantage Global Prime Pty Ltd,FSCA,FSCA,南非 FSCA,南非,T2,FSP,51268,,51268,true
 iux-markets,IUX Markets,IUX Markets (MU) Ltd,ASIC,ASIC,澳洲 ASIC,澳大利亚,T2,AFSL,529610,,529610,true
+oneroyal,OneRoyal,Royal Financial Trading Pty Ltd,ASIC,ASIC,澳洲 ASIC,澳大利亚,T1,AFSL,420268,,420268,true
+oneroyal,OneRoyal,Royal Financial Trading (CY) Ltd,塞浦路斯 CySEC,塞浦路斯 CySEC,塞浦路斯 CySEC,,T2,CIF,312/16,,312/16,true
+oneroyal,OneRoyal,Royal CM Limited,瓦努阿图 VFSC,瓦努阿图 VFSC,瓦努阿图 VFSC,,T3,ref,700284,,700284,true
 xtb,XTB,XTB S.A.,FCA,FCA,英国 FCA,英国,T2,FRN,522157,,522157,true
 xtb,XTB,XTB S.A.,FSCA,FSCA,南非 FSCA,南非,T2,FSP,49970,,49970,true
 trade-com,Trade.com,Trade.com Markets Ltd,FCA,FCA,英国 FCA,英国,T2,FRN,738538,,738538,true
@@ -94,15 +110,16 @@ trade-com,Trade.com,Trade.com Markets Ltd,FSCA,FSCA,南非 FSCA,南非,T2,FSP,47
 trive,Trive,Trive Financial Services,ASIC,ASIC,澳洲 ASIC,澳大利亚,T2,AFSL,424122,,424122,true
 trive,Trive,Trive Financial Services,FSCA,FSCA,南非 FSCA,南非,T2,FSP,27231,,27231,true
 hantec-markets,Hantec Markets,Hantec Markets Ltd,FCA,FCA,英国 FCA,英国,T1,FRN,502635,,502635,true
+mex-exchange,MEX Exchange,MEX Australia Pty Ltd,ASIC,ASIC,澳洲 ASIC,澳大利亚,T1,AFSL,416279,,416279,true
 vt-markets,VT Markets,VT Markets Group,ASIC,ASIC,澳洲 ASIC,澳大利亚,T2,AFSL,516246,,516246,true
 vt-markets,VT Markets,VT Markets Group,FSCA,FSCA,南非 FSCA,南非,T2,FSP,50865,,50865,true
 blackwell-global,Blackwell Global,Blackwell Global Investments,FCA,FCA,英国 FCA,英国,T2,FRN,687576,,687576,true
 moneta-markets,Moneta Markets,Moneta Markets Ltd,ASIC,ASIC,澳洲 ASIC,澳大利亚,T2,AFSL,,CAR 1298177,CAR 1298177,true
 moneta-markets,Moneta Markets,Moneta Markets Ltd,FSCA,FSCA,南非 FSCA,南非,T2,FSP,47490,,47490,true
-oneroyal,OneRoyal,OneRoyal Group,ASIC,ASIC,澳洲 ASIC,澳大利亚,T2,AFSL,420268,,420268,true
 go-markets,GO Markets,GO Markets Pty Ltd,ASIC,ASIC,澳洲 ASIC,澳大利亚,T2,AFSL,254963,,254963,true
 xm,XM,XM Group（Trading Point）,ASIC,ASIC,澳洲 ASIC,澳大利亚,T2,AFSL,443670,,443670,true
 xm,XM,XM Group（Trading Point）,FSCA,FSCA,南非 FSCA,南非,T2,FSP,49976,,49976,true
+kraken,Kraken,Payward Digital Solutions Ltd.（Kraken 母公司 Payward 百慕大实体）,BMA,BMA,BMA,百慕大,T2,ref,,DAB Class F · 注册号 202403268 · 2024-08-01 起,DAB Class F · 注册号 202403268 · 2024-08-01 起,true
 sfc-aaj160,Barclays Bank PLC,Barclays Bank PLC,SFC,SFC,SFC,中国香港,T1,CE,AAJ160,第1类 证券交易；第4类 就证券提供意见；第6类 就机构融资提供意见,CE AAJ160 · 第1类 证券交易；第4类 就证券提供意见；第6类 就机构融资提供意见,true
 doo-prime,Doo Prime,Doo Financial Australia Limited,ASIC,ASIC,澳洲 ASIC,澳大利亚,T2,AFSL,222650,,222650,true
 startrader,STARTRADER,STARTRADER Ltd,ASIC,ASIC,澳洲 ASIC,澳大利亚,T2,AFSL,421210,,421210,true
@@ -114,12 +131,17 @@ kvb-kunlun,KVB Kunlun,KVB Kunlun Group,ASIC,ASIC,澳洲 ASIC,澳大利亚,T2,AFS
 darwinex,Darwinex,Darwinex Ltd,FCA,FCA,英国 FCA,英国,T1,FRN,586466,,586466,true
 afterprime,AfterPrime,AfterPrime Ltd,ASIC,ASIC,澳洲 ASIC,澳大利亚,T2,AFSL,404300,,404300,true
 quadcode-markets,Quadcode Markets,Quadcode Markets Ltd,ASIC,ASIC,澳洲 ASIC,澳大利亚,T2,AFSL,327075,,327075,true
+safecap,Safecap,Safecap Investments Ltd,塞浦路斯 CySEC,塞浦路斯 CySEC,塞浦路斯 CySEC,,T2,CIF,092/08,,092/08,true
+safecap,Safecap,Safecap Investments Ltd,FSCA,FSCA,南非 FSCA,南非,T2,FSP,43906,,43906,true
 zfx,ZFX,Zeal Capital Market,FCA,FCA,英国 FCA,英国,T2,FRN,768451,,768451,true
+tmgm,TMGM,Trademax Australia Limited,ASIC,ASIC,澳洲 ASIC,澳大利亚,T1,AFSL,436416,,436416,true
+tmgm,TMGM,Trademax Global Limited,塞舌尔 FSA,塞舌尔 FSA,塞舌尔 FSA,,T3,ref,SD092,,SD092,true
 lmax-group,LMAX Group,LMAX Ltd,FCA,FCA,英国 FCA,英国,T1,FRN,509778,,509778,true
 bdswiss,BDSwiss,BDSWISS Markets SA (Pty) Ltd,FSCA,FSCA,南非 FSCA,,,FSP,49479,,49479,true
 dbg-markets,DBG Markets,DBG Markets Ltd,ASIC,ASIC,澳洲 ASIC,澳大利亚,T2,AFSL,247017,,247017,true
 doo-financial,Doo Financial,Doo Financial Australia Limited,ASIC,ASIC,澳洲 ASIC,澳大利亚,T2,AFSL,222650,,222650,true
 spreadex,Spreadex,Spreadex Ltd,FCA,FCA,英国 FCA,英国,T1,FRN,190941,,190941,true
+oxsecurities,OX Securities,Ox Securities Pty Ltd,ASIC,ASIC,澳洲 ASIC,澳大利亚,T1,AFSL,438402,,438402,true
 primexbt,PrimeXBT,PrimeXBT Trading Services,FSCA,FSCA,南非 FSCA,南非,T2,FSP,45697,,45697,true
 sfc-abs015,元大證券(香港)有限公司,Yuanta Securities (Hong Kong) Company Limited,SFC,SFC,SFC,中国香港,T1,CE,ABS015,第1类 证券交易；第2类 期货合约交易；第4类 就证券提供意见；第5类 就期货合约提供意见；第6类 就机构融资提供意见；第9类 提供资产管理,CE ABS015 · 第1类 证券交易；第2类 期货合约交易；第4类 就证券提供意见；第5类 就期货合约提供意见；第6类 就机构融资提供意见；第9类 提供资产管理,true
 sfc-bgd825,浙商國際金融控股有限公司,"Zheshang International Financial Holdings Co., Limited",SFC,SFC,SFC,中国香港,T1,CE,BGD825,第1类 证券交易；第2类 期货合约交易；第4类 就证券提供意见；第5类 就期货合约提供意见；第6类 就机构融资提供意见；第9类 提供资产管理,CE BGD825 · 第1类 证券交易；第2类 期货合约交易；第4类 就证券提供意见；第5类 就期货合约提供意见；第6类 就机构融资提供意见；第9类 提供资产管理,true
@@ -127,7 +149,8 @@ sfc-aji614,渣打銀行(香港)有限公司,Standard Chartered Bank (Hong Kong) 
 sfc-bja907,盈立證券有限公司,uSmart Securities Limited,SFC,SFC,SFC,中国香港,T1,CE,BJA907,第1类 证券交易；第2类 期货合约交易；第4类 就证券提供意见；第5类 就期货合约提供意见；第6类 就机构融资提供意见；第9类 提供资产管理,CE BJA907 · 第1类 证券交易；第2类 期货合约交易；第4类 就证券提供意见；第5类 就期货合约提供意见；第6类 就机构融资提供意见；第9类 提供资产管理,true
 sfc-aaa137,花旗環球金融亞洲有限公司,Citigroup Global Markets Asia Limited,SFC,SFC,SFC,中国香港,T1,CE,AAA137,第1类 证券交易；第2类 期货合约交易；第4类 就证券提供意见；第5类 就期货合约提供意见；第6类 就机构融资提供意见；第7类 提供自动化交易服务,CE AAA137 · 第1类 证券交易；第2类 期货合约交易；第4类 就证券提供意见；第5类 就期货合约提供意见；第6类 就机构融资提供意见；第7类 提供自动化交易服务,true
 sfc-aaa523,香港上海滙豐銀行有限公司,"Hongkong and Shanghai Banking Corporation Limited, The",SFC,SFC,SFC,中国香港,T1,CE,AAA523,第1类 证券交易；第2类 期货合约交易；第4类 就证券提供意见；第5类 就期货合约提供意见；第6类 就机构融资提供意见；第9类 提供资产管理,CE AAA523 · 第1类 证券交易；第2类 期货合约交易；第4类 就证券提供意见；第5类 就期货合约提供意见；第6类 就机构融资提供意见；第9类 提供资产管理,true
-tmgm,TMGM,TMGM Group,ASIC,ASIC,澳洲 ASIC,澳大利亚,T2,AFSL,436416,,436416,true
+fxoro,FXORO,MCA Intelifunds Ltd,塞浦路斯 CySEC,塞浦路斯 CySEC,塞浦路斯 CySEC,,T2,CIF,126/10,,126/10,true
+fxoro,FXORO,ORO Fintech Ltd,塞舌尔 FSA,塞舌尔 FSA,塞舌尔 FSA,,T3,ref,SD046,,SD046,true
 stonex-financial,StoneX Financial,StoneX Financial Ltd,FCA,FCA,英国 FCA,英国,T1,FRN,446717,,446717,true
 sfc-aaf684,HSBC Global Asset Management (Hong Kong),HSBC Global Asset Management (Hong Kong) Limited,SFC,SFC,SFC,中国香港,T1,CE,AAF684,第1类 证券交易；第2类 期货合约交易；第4类 就证券提供意见；第5类 就期货合约提供意见；第9类 提供资产管理,CE AAF684 · 第1类 证券交易；第2类 期货合约交易；第4类 就证券提供意见；第5类 就期货合约提供意见；第9类 提供资产管理,true
 sfc-ahm793,Imagi Brokerage,Imagi Brokerage Limited,SFC,SFC,SFC,中国香港,T1,CE,AHM793,第1类 证券交易；第2类 期货合约交易；第4类 就证券提供意见；第5类 就期货合约提供意见；第9类 提供资产管理,CE AHM793 · 第1类 证券交易；第2类 期货合约交易；第4类 就证券提供意见；第5类 就期货合约提供意见；第9类 提供资产管理,true
@@ -181,28 +204,21 @@ sfc-aaj177,霸菱資產管理(亞洲)有限公司,Baring Asset Management (Asia)
 sfc-bps863,高盈證券有限公司,Going Securities Limited,SFC,SFC,SFC,中国香港,T1,CE,BPS863,第1类 证券交易；第2类 期货合约交易；第4类 就证券提供意见；第5类 就期货合约提供意见；第9类 提供资产管理,CE BPS863 · 第1类 证券交易；第2类 期货合约交易；第4类 就证券提供意见；第5类 就期货合约提供意见；第9类 提供资产管理,true
 sfc-acc536,高盛(亞洲)有限責任公司,Goldman Sachs (Asia) L.L.C.,SFC,SFC,SFC,中国香港,T1,CE,ACC536,第1类 证券交易；第4类 就证券提供意见；第5类 就期货合约提供意见；第6类 就机构融资提供意见；第9类 提供资产管理,CE ACC536 · 第1类 证券交易；第4类 就证券提供意见；第5类 就期货合约提供意见；第6类 就机构融资提供意见；第9类 提供资产管理,true
 sfc-bhx981,高盛(亞洲)證券有限公司,Goldman Sachs (Asia) Securities Limited,SFC,SFC,SFC,中国香港,T1,CE,BHX981,第1类 证券交易；第2类 期货合约交易；第4类 就证券提供意见；第5类 就期货合约提供意见；第7类 提供自动化交易服务,CE BHX981 · 第1类 证券交易；第2类 期货合约交易；第4类 就证券提供意见；第5类 就期货合约提供意见；第7类 提供自动化交易服务,true
+simplefx,SimpleFX,8TECH ZA (PTY) LTD,FSCA,FSCA,南非 FSCA,南非,T2,FSP,53073,,53073,true
+simplefx,SimpleFX,8TECH LTD,毛里求斯 FSC,毛里求斯 FSC,毛里求斯 FSC,,T3,ref,GB23201604,,GB23201604,true
 swissquote,Swissquote,Swissquote South Africa (Pty) Ltd,FSCA,FSCA,南非 FSCA,,,FSP,43908,,43908,true
 swissquote,Swissquote,Swissquote Bank Europe SA,CSSF,Commission de Surveillance du Secteur Financier (CSSF),Commission de Surveillance du Secteur Financier (CSSF),卢森堡,T3,LEI,549300M2IHOB9P5WE714,MiCA CASP 授权,MiCA CASP 授权 · LEI 549300M2IHOB9P5WE714,true
 wegolden,WeGolden,WeGolden Group,FSCA,FSCA,南非 FSCA,南非,T2,FSP,53890,,53890,true
 sfc-abf168,313資本管理有限公司,313 Capital Management Limited,SFC,SFC,SFC,中国香港,T1,CE,ABF168,第2类 期货合约交易；第4类 就证券提供意见；第5类 就期货合约提供意见；第9类 提供资产管理,CE ABF168 · 第2类 期货合约交易；第4类 就证券提供意见；第5类 就期货合约提供意见；第9类 提供资产管理,true
-capital-com,Capital.com,Capital Com (UK) Ltd,FCA,FCA,英国 FCA,,T1,FRN,793714,,793714,true
-capital-com,Capital.com,Capital Com (UK) Ltd,ASIC,ASIC,澳洲 ASIC,,T1,AFSL,513393,,513393,true
-capital-com,Capital.com,Capital Com South Africa (Pty) Ltd,FSCA,FSCA,南非 FSCA,,,FSP,55488,,55488,true
-capital-com,Capital.com,Capital Com Investments (Bermuda) Ltd,BMA,BMA,BMA,百慕大,T2,ref,,DAB Class F · 注册号 202201970 · 2025-04-15 起,DAB Class F · 注册号 202201970 · 2025-04-15 起,true
-capital-com,Capital.com,CAPITAL VAULT LTD,CySEC,CySEC,Cyprus Securities and Exchange Commission (CySEC),塞浦路斯,T3,LEI,984500C46B3B7B69Y904,MiCA CASP 授权,MiCA CASP 授权 · LEI 984500C46B3B7B69Y904,true
-capital-com,Capital.com,Capital Com Investments (Bermuda) Ltd,BMA,BMA,BMA,百慕大,T2,ref,,DAB Class F · 注册号 202201970,DAB Class F · 注册号 202201970,true
 sfc-ane045,CC SIF Advisory,CC SIF Advisory Limited,SFC,SFC,SFC,中国香港,T1,CE,ANE045,第1类 证券交易；第4类 就证券提供意见；第6类 就机构融资提供意见；第9类 提供资产管理,CE ANE045 · 第1类 证券交易；第4类 就证券提供意见；第6类 就机构融资提供意见；第9类 提供资产管理,true
 sfc-aac212,DBS Bank,DBS Bank Ltd.,SFC,SFC,SFC,中国香港,T1,CE,AAC212,第1类 证券交易；第2类 期货合约交易；第4类 就证券提供意见；第6类 就机构融资提供意见,CE AAC212 · 第1类 证券交易；第2类 期货合约交易；第4类 就证券提供意见；第6类 就机构融资提供意见,true
 sfc-aak077,Deutsche Bank Aktiengesellschaft,Deutsche Bank Aktiengesellschaft,SFC,SFC,SFC,中国香港,T1,CE,AAK077,第1类 证券交易；第4类 就证券提供意见；第6类 就机构融资提供意见；第9类 提供资产管理,CE AAK077 · 第1类 证券交易；第4类 就证券提供意见；第6类 就机构融资提供意见；第9类 提供资产管理,true
 sfc-bqo605,EMR Capital Advisors,EMR Capital Advisors Limited,SFC,SFC,SFC,中国香港,T1,CE,BQO605,第1类 证券交易；第4类 就证券提供意见；第6类 就机构融资提供意见；第9类 提供资产管理,CE BQO605 · 第1类 证券交易；第4类 就证券提供意见；第6类 就机构融资提供意见；第9类 提供资产管理,true
-fbs,FBS,Trade Stone SA (Pty) Ltd,FSCA,FSCA,南非 FSCA,,,FSP,50885,,50885,true
 sfc-ari747,Fidelity Management & Research (Hong Kong) Limited (trading as Fidelity Investments),Fidelity Management & Research (Hong Kong) Limited (trading as Fidelity Investments),SFC,SFC,SFC,中国香港,T1,CE,ARI747,第1类 证券交易；第2类 期货合约交易；第4类 就证券提供意见；第9类 提供资产管理,CE ARI747 · 第1类 证券交易；第2类 期货合约交易；第4类 就证券提供意见；第9类 提供资产管理,true
 sfc-aak018,Funderstone Securities,Funderstone Securities Limited,SFC,SFC,SFC,中国香港,T1,CE,AAK018,第1类 证券交易；第4类 就证券提供意见；第6类 就机构融资提供意见；第9类 提供资产管理,CE AAK018 · 第1类 证券交易；第4类 就证券提供意见；第6类 就机构融资提供意见；第9类 提供资产管理,true
-fxtm,FXTM,Exinity Limited,FSCA,FSCA,南非 FSCA,,,FSP,50320,,50320,true
 sfc-aal518,HSBC Investment Funds (Hong Kong),HSBC Investment Funds (Hong Kong) Limited,SFC,SFC,SFC,中国香港,T1,CE,AAL518,第1类 证券交易；第4类 就证券提供意见；第5类 就期货合约提供意见；第9类 提供资产管理,CE AAL518 · 第1类 证券交易；第4类 就证券提供意见；第5类 就期货合约提供意见；第9类 提供资产管理,true
 sfc-afc560,Indus Capital Advisors (Hong Kong),Indus Capital Advisors (Hong Kong) Limited,SFC,SFC,SFC,中国香港,T1,CE,AFC560,第1类 证券交易；第2类 期货合约交易；第4类 就证券提供意见；第9类 提供资产管理,CE AFC560 · 第1类 证券交易；第2类 期货合约交易；第4类 就证券提供意见；第9类 提供资产管理,true
 sfc-agk111,iReality Investments,iReality Investments Limited,SFC,SFC,SFC,中国香港,T1,CE,AGK111,第1类 证券交易；第4类 就证券提供意见；第6类 就机构融资提供意见；第9类 提供资产管理,CE AGK111 · 第1类 证券交易；第4类 就证券提供意见；第6类 就机构融资提供意见；第9类 提供资产管理,true
-ironfx,IronFX,Notesco SA (Pty) Ltd,FSCA,FSCA,南非 FSCA,,,FSP,45276,,45276,true
 sfc-aaj321,J.P. Morgan Securities (Asia Pacific),J.P. Morgan Securities (Asia Pacific) Limited,SFC,SFC,SFC,中国香港,T1,CE,AAJ321,第1类 证券交易；第4类 就证券提供意见；第6类 就机构融资提供意见；第7类 提供自动化交易服务,CE AAJ321 · 第1类 证券交易；第4类 就证券提供意见；第6类 就机构融资提供意见；第7类 提供自动化交易服务,true
 sfc-aal996,"JPMorgan Chase Bank, National Association","JPMorgan Chase Bank, National Association",SFC,SFC,SFC,中国香港,T1,CE,AAL996,第1类 证券交易；第4类 就证券提供意见；第6类 就机构融资提供意见；第9类 提供资产管理,CE AAL996 · 第1类 证券交易；第4类 就证券提供意见；第6类 就机构融资提供意见；第9类 提供资产管理,true
 sfc-bji349,Manulife General Account Investments (HK),Manulife General Account Investments (HK) Limited,SFC,SFC,SFC,中国香港,T1,CE,BJI349,第1类 证券交易；第2类 期货合约交易；第4类 就证券提供意见；第9类 提供资产管理,CE BJI349 · 第1类 证券交易；第2类 期货合约交易；第4类 就证券提供意见；第9类 提供资产管理,true
@@ -317,11 +333,21 @@ sfc-bli059,香港匯金證券有限公司,Hong Kong Huijin Securities Limited,SF
 sfc-aad284,馬銀證券(香港)有限公司,MIB Securities (Hong Kong) Limited,SFC,SFC,SFC,中国香港,T1,CE,AAD284,第1类 证券交易；第2类 期货合约交易；第4类 就证券提供意见；第5类 就期货合约提供意见,CE AAD284 · 第1类 证券交易；第2类 期货合约交易；第4类 就证券提供意见；第5类 就期货合约提供意见,true
 sfc-avh546,高原証券有限公司,Pamirs Capital (H.K.) Limited,SFC,SFC,SFC,中国香港,T1,CE,AVH546,第1类 证券交易；第4类 就证券提供意见；第6类 就机构融资提供意见；第9类 提供资产管理,CE AVH546 · 第1类 证券交易；第4类 就证券提供意见；第6类 就机构融资提供意见；第9类 提供资产管理,true
 sfc-bap681,高誠證券有限公司,Crosby Securities Limited,SFC,SFC,SFC,中国香港,T1,CE,BAP681,第1类 证券交易；第4类 就证券提供意见；第6类 就机构融资提供意见；第9类 提供资产管理,CE BAP681 · 第1类 证券交易；第4类 就证券提供意见；第6类 就机构融资提供意见；第9类 提供资产管理,true
+capital-com,Capital.com,Capital Com (UK) Ltd,FCA,FCA,英国 FCA,,T1,FRN,793714,,793714,true
+capital-com,Capital.com,Capital Com (UK) Ltd,ASIC,ASIC,澳洲 ASIC,,T1,AFSL,513393,,513393,true
+capital-com,Capital.com,Capital Com South Africa (Pty) Ltd,FSCA,FSCA,南非 FSCA,,,FSP,55488,,55488,true
+capital-com,Capital.com,Capital Com Investments (Bermuda) Ltd,BMA,BMA,BMA,百慕大,T2,ref,,DAB Class F · 注册号 202201970 · 2025-04-15 起,DAB Class F · 注册号 202201970 · 2025-04-15 起,true
+capital-com,Capital.com,CAPITAL VAULT LTD,CySEC,CySEC,Cyprus Securities and Exchange Commission (CySEC),塞浦路斯,T3,LEI,984500C46B3B7B69Y904,MiCA CASP 授权,MiCA CASP 授权 · LEI 984500C46B3B7B69Y904,true
+capital-com,Capital.com,Capital Com Investments (Bermuda) Ltd,BMA,BMA,BMA,百慕大,T2,ref,,DAB Class F · 注册号 202201970,DAB Class F · 注册号 202201970,true
+fbs,FBS,Trade Stone SA (Pty) Ltd,FSCA,FSCA,南非 FSCA,,,FSP,50885,,50885,true
+fxtm,FXTM,Exinity Limited,FSCA,FSCA,南非 FSCA,,,FSP,50320,,50320,true
+ironfx,IronFX,Notesco SA (Pty) Ltd,FSCA,FSCA,南非 FSCA,,,FSP,45276,,45276,true
 aims-fx,AIMS FX,AIMS FX Pty Ltd,ASIC,ASIC,澳洲 ASIC,澳大利亚,T2,AFSL,526125,,526125,true
 aus-global,AUS Global,AUS Global Financial (AU) Pty Ltd,ASIC,ASIC,澳洲 ASIC,澳大利亚,T2,AFSL,427848,,427848,true
 ausprime,Ausprime,AUS PRIME EUROPE LIMITED,欧洲 CySEC,欧洲 CySEC,欧洲 CySEC,,T2,,,,,true
 bcr,BCR,Bacera Co Pty Ltd,ASIC,ASIC,澳洲 ASIC,澳大利亚,T2,AFSL,328794,,328794,true
 blueberry-markets,Blueberry Markets,Blueberry Markets Pty Ltd,ASIC,ASIC,澳洲 ASIC,澳大利亚,T2,AFSL,535887,,535887,true
+capex,Capex,Key Way Investments Ltd,塞浦路斯 CySEC,塞浦路斯 CySEC,塞浦路斯 CySEC,,T2,CIF,292/16,,292/16,true
 global-prime,Global Prime,Global Prime Pty Ltd,ASIC,ASIC,澳洲 ASIC,澳大利亚,T2,AFSL,385620,,385620,true
 sfc-bqm922,Admiralty Asset Management,Admiralty Asset Management Limited,SFC,SFC,SFC,中国香港,T1,CE,BQM922,第1类 证券交易；第4类 就证券提供意见；第9类 提供资产管理,CE BQM922 · 第1类 证券交易；第4类 就证券提供意见；第9类 提供资产管理,true
 sfc-bbx134,All-Stars Investment,All-Stars Investment Limited,SFC,SFC,SFC,中国香港,T1,CE,BBX134,第1类 证券交易；第4类 就证券提供意见；第9类 提供资产管理,CE BBX134 · 第1类 证券交易；第4类 就证券提供意见；第9类 提供资产管理,true
@@ -978,6 +1004,8 @@ sfc-bos734,鼎鑫(證券)有限公司,Dingxin (Securities) Limited,SFC,SFC,SFC,�
 sfc-bni791,齊格飛資產管理有限公司,Siegfried Asset Management Limited,SFC,SFC,SFC,中国香港,T1,CE,BNI791,第1类 证券交易；第4类 就证券提供意见；第9类 提供资产管理,CE BNI791 · 第1类 证券交易；第4类 就证券提供意见；第9类 提供资产管理,true
 sfc-bgm303,龍石資本管理有限公司,Dragonstone Capital Management Limited,SFC,SFC,SFC,中国香港,T1,CE,BGM303,第1类 证券交易；第4类 就证券提供意见；第9类 提供资产管理,CE BGM303 · 第1类 证券交易；第4类 就证券提供意见；第9类 提供资产管理,true
 sfc-brt396,龍譽資本有限公司,Dragon Legend Capital Limited,SFC,SFC,SFC,中国香港,T1,CE,BRT396,第1类 证券交易；第4类 就证券提供意见；第9类 提供资产管理,CE BRT396 · 第1类 证券交易；第4类 就证券提供意见；第9类 提供资产管理,true
+axpm,AXPM,AXEL PRIVATE MARKET PTY LTD,ASIC,ASIC,ASIC,澳大利亚,T1,AFSL,,AFSL 529733,AFSL 529733,true
+axpm,AXPM,AXEL PRIVATE MARKET (PTY) LTD,FSCA,FSCA,FSCA,南非,T2,ref,,FSP 54866,FSP 54866,true
 sfc-bar474,(以曼睿資本名義經營業務),MCM Asia Limited (trading as MCM Partners),SFC,SFC,SFC,中国香港,T1,CE,BAR474,第1类 证券交易；第4类 就证券提供意见,CE BAR474 · 第1类 证券交易；第4类 就证券提供意见,true
 sfc-bxp851,ABN AMRO Clearing Bank N.V.,ABN AMRO Clearing Bank N.V.,SFC,SFC,SFC,中国香港,T1,CE,BXP851,第1类 证券交易；第2类 期货合约交易,CE BXP851 · 第1类 证券交易；第2类 期货合约交易,true
 sfc-acu526,ABN AMRO Clearing Hong Kong,ABN AMRO Clearing Hong Kong Limited,SFC,SFC,SFC,中国香港,T1,CE,ACU526,第1类 证券交易；第2类 期货合约交易,CE ACU526 · 第1类 证券交易；第2类 期货合约交易,true
@@ -1459,6 +1487,7 @@ sfc-bvn247,黑翼資產管理有限公司,"BlackWing Asset Management Co., Limit
 sfc-axs019,齊榮金號有限公司,Charleswin Bullion Limited,SFC,SFC,SFC,中国香港,T1,CE,AXS019,第2类 期货合约交易；第5类 就期货合约提供意见,CE AXS019 · 第2类 期货合约交易；第5类 就期货合约提供意见,true
 mitrade,Mitrade,Mitrade Group,ASIC,ASIC,澳洲 ASIC,澳大利亚,T2,AFSL,398528,,398528,true
 mitrade,Mitrade,Mitrade Markets Pty Ltd,FSCA,FSCA,南非 FSCA,,,FSP,54842,,54842,true
+naga,Naga,JME Financial Services (Pty) Ltd,FSCA,FSCA,南非 FSCA,,,FSP,37166,,37166,true
 sfc-bhk725,AAA Securities Co.,AAA Securities Co. Limited,SFC,SFC,SFC,中国香港,T1,CE,BHK725,第1类 证券交易,CE BHK725 · 第1类 证券交易,true
 sfc-amf572,Aetas Global Markets,Aetas Global Markets Limited,SFC,SFC,SFC,中国香港,T1,CE,AMF572,第1类 证券交易,CE AMF572 · 第1类 证券交易,true
 sfc-alg044,Altus Investments,Altus Investments Limited,SFC,SFC,SFC,中国香港,T1,CE,ALG044,第1类 证券交易,CE ALG044 · 第1类 证券交易,true
@@ -1510,7 +1539,6 @@ sfc-ayu347,"Mesirow Financial Hong Kong,","Mesirow Financial Hong Kong, Limited"
 sfc-bqh291,Mighty Divine Securities,Mighty Divine Securities Limited,SFC,SFC,SFC,中国香港,T1,CE,BQH291,第1类 证券交易,CE BQH291 · 第1类 证券交易,true
 sfc-aak625,Mitsubishi UFJ Trust and Banking Corporation,Mitsubishi UFJ Trust and Banking Corporation,SFC,SFC,SFC,中国香港,T1,CE,AAK625,第1类 证券交易,CE AAK625 · 第1类 证券交易,true
 sfc-btf240,Mocean,Mocean Limited,SFC,SFC,SFC,中国香港,T1,CE,BTF240,第1类 证券交易,CE BTF240 · 第1类 证券交易,true
-naga,Naga,JME Financial Services (Pty) Ltd,FSCA,FSCA,南非 FSCA,,,FSP,37166,,37166,true
 sfc-beo444,Oak Hill Advisors (Hong Kong),Oak Hill Advisors (Hong Kong) Limited,SFC,SFC,SFC,中国香港,T1,CE,BEO444,第1类 证券交易,CE BEO444 · 第1类 证券交易,true
 sfc-auv257,Parry International Trading,Parry International Trading Limited,SFC,SFC,SFC,中国香港,T1,CE,AUV257,第1类 证券交易,CE AUV257 · 第1类 证券交易,true
 sfc-bun967,Partners Group (Hong Kong) Private,Partners Group (Hong Kong) Private Limited,SFC,SFC,SFC,中国香港,T1,CE,BUN967,第1类 证券交易,CE BUN967 · 第1类 证券交易,true
@@ -1820,9 +1848,13 @@ cpt-markets-limited,CPT Markets Limited,CPT Markets UK Limited,FCA,FCA,FCA,英�
 eto-markets,ETO Markets,ETO GROUP PTY LTD,ASIC,ASIC,ASIC,澳大利亚,T1,AFSL,,AFSL 420224,AFSL 420224,true
 fxt,FXT 格伦外汇,GLENEAGLE SECURITIES (AUST) PTY LIMITED,ASIC,ASIC,ASIC,澳大利亚,T1,AFSL,,AFSL 337985,AFSL 337985,true
 iexs,IEXS 盈十证券,IEXS MARKETS PTY LTD,ASIC,ASIC,ASIC,澳大利亚,T1,AFSL,,AFSL 541328,AFSL 541328,true
+fxnet,FXNet,FXNET Limited,塞浦路斯 CySEC,塞浦路斯 CySEC,塞浦路斯 CySEC,,T2,CIF,182/12,,182/12,true
+tier1fx,Tier1FX,Hogg Capital Investments Ltd,马耳他 MFSA,马耳他 MFSA,马耳他 MFSA,,T2,ref,,C 18954,C 18954,true
 trading-212,Trading 212,Trading 212 UK Ltd,FCA,FCA,英国 FCA,,T1,FRN,609146,,609146,true
 trading-212,Trading 212,Trading 212 Markets Ltd,CySEC,CySEC,Cyprus Securities and Exchange Commission (CySEC),塞浦路斯,T3,LEI,21380045KC28948FNE32,MiCA CASP 授权,MiCA CASP 授权 · LEI 21380045KC28948FNE32,true
 trading-com,Trading.com,Trading.com Markets EU Ltd,CySEC,CySEC,Cyprus Securities and Exchange Commission (CySEC),塞浦路斯,T3,LEI,213800QT8WZK738XGX35,MiCA CASP 授权,MiCA CASP 授权 · LEI 213800QT8WZK738XGX35,true
+coinbase,Coinbase,Coinbase Luxembourg S.A.,CSSF,Commission de Surveillance du Secteur Financier (CSSF),Commission de Surveillance du Secteur Financier (CSSF),卢森堡,T3,LEI,984500F14CA4571AAC11,MiCA CASP 授权,MiCA CASP 授权 · LEI 984500F14CA4571AAC11,true
+coinbase,Coinbase,Coinbase Bermuda Limited,BMA,BMA,BMA,百慕大,T2,ref,,DAB Class F · 注册号 202302164,DAB Class F · 注册号 202302164,true
 ec-markets,EC Markets,EC MARKETS FINANCIAL LIMITED,ASIC,ASIC,ASIC,澳大利亚,T1,AFSL,,AFSL 414198,AFSL 414198,true
 etoro,eToro,eToro Group Ltd.,FCA,FCA,英国 FCA,,T2,FRN,583263,,583263,true
 etoro,eToro,eToro Group Ltd.,ASIC,ASIC,澳洲 ASIC,,T2,AFSL,491139,,491139,true
@@ -1832,8 +1864,10 @@ invast-global,Invast Global,Invast Global Pty Ltd,ASIC,ASIC,澳洲 ASIC,澳大�
 accm,ACCM,ACCM PRIME PTY LTD,ASIC,ASIC,ASIC,澳大利亚,T1,AFSL,,AFSL 308159,AFSL 308159,true
 kcm-trade,KCM Trade,KOHLE CAPITAL MARKETS PTY LTD,ASIC,ASIC,ASIC,澳大利亚,T1,AFSL,,AFSL 489437,AFSL 489437,true
 neex,Neex,NEEX PRIME PTY LTD,ASIC,ASIC,ASIC,澳大利亚,T1,AFSL,,AFSL 335126,AFSL 335126,true
+bitstamp,Bitstamp,Bitstamp Europe S.A.,CSSF,Commission de Surveillance du Secteur Financier (CSSF),Commission de Surveillance du Secteur Financier (CSSF),卢森堡,T3,LEI,549300XIBGTJ0PLIEO72,MiCA CASP 授权,MiCA CASP 授权 · LEI 549300XIBGTJ0PLIEO72,true
 cm-trading,CM Trading,CM Trading,FSCA,FSCA,南非 FSCA,南非,T2,FSP,38782,,38782,true
 oexn-limited,OEXN Limited,OEXN Limited,CySEC,CySEC,CYSEC,塞浦路斯,T2,CIF,423/22,,CIF 423/22,true
+prorealtime,ProRealTime,ProRealTime SAS,AMF,Autorité des Marchés Financiers (AMF),Autorité des Marchés Financiers (AMF),法国,T2,ref,10783,,10783,true
 sfc-auq298,AlphaGold Securities,AlphaGold Securities Limited,SFC,SFC,SFC,中国香港,T1,CE,AUQ298,第1类 证券交易；第2类 期货合约交易；第3类 杠杆式外汇交易；第4类 就证券提供意见；第5类 就期货合约提供意见；第9类 提供资产管理,CE AUQ298 · 第1类 证券交易；第2类 期货合约交易；第3类 杠杆式外汇交易；第4类 就证券提供意见；第5类 就期货合约提供意见；第9类 提供资产管理,true
 sfc-bum667,AT Global Financial Services (HK),AT Global Financial Services (HK) Limited,SFC,SFC,SFC,中国香港,T1,CE,BUM667,第3类 杠杆式外汇交易,CE BUM667 · 第3类 杠杆式外汇交易,true
 sfc-aaf778,Brown Brothers Harriman (Hong Kong),Brown Brothers Harriman (Hong Kong) Limited,SFC,SFC,SFC,中国香港,T1,CE,AAF778,第1类 证券交易；第3类 杠杆式外汇交易,CE AAF778 · 第1类 证券交易；第3类 杠杆式外汇交易,true
@@ -1860,43 +1894,25 @@ sfc-bht550,艾德證券期貨有限公司,Eddid Securities and Futures Limited,S
 sfc-aok809,華泰金融控股(香港)有限公司,Huatai Financial Holdings (Hong Kong) Limited,SFC,SFC,SFC,中国香港,T1,CE,AOK809,第1类 证券交易；第2类 期货合约交易；第3类 杠杆式外汇交易；第4类 就证券提供意见；第6类 就机构融资提供意见；第7类 提供自动化交易服务；第9类 提供资产管理,CE AOK809 · 第1类 证券交易；第2类 期货合约交易；第3类 杠杆式外汇交易；第4类 就证券提供意见；第6类 就机构融资提供意见；第7类 提供自动化交易服务；第9类 提供资产管理,true
 sfc-aaz038,輝立商品(香港)有限公司,Phillip Commodities (HK) Limited,SFC,SFC,SFC,中国香港,T1,CE,AAZ038,第2类 期货合约交易；第3类 杠杆式外汇交易；第5类 就期货合约提供意见,CE AAZ038 · 第2类 期货合约交易；第3类 杠杆式外汇交易；第5类 就期货合约提供意见,true
 sfc-btj403,連連星球有限公司,Lianlian StarFX Company Limited,SFC,SFC,SFC,中国香港,T1,CE,BTJ403,第3类 杠杆式外汇交易,CE BTJ403 · 第3类 杠杆式外汇交易,true
+gate-io,Gate.io,Gate Technology Ltd,MFSA,MFSA,MFSA,马耳他,T2,MFSA,GTEC-25238,MiCA CASP · GTEC-25238（另 FI · GTEC-25926）,MiCA CASP · GTEC-25238（另 FI · GTEC-25926）,true
+gate-io,Gate.io,Gate Technology FZE,VARA,VARA,VARA,阿联酋迪拜,T2,VASP,VL/25/04/007,VASP 交易服务 · VL/25/04/007,VASP 交易服务 · VL/25/04/007,true
+raw-trading,Raw Trading,Raw Trading Ltd,塞舌尔 FSA,塞舌尔 FSA,塞舌尔 FSA,,T3,ref,SD018,,SD018,true
 mega-fusion,MEGA FUSION,MEGA FUSION GROUP PTY LTD,ASIC,ASIC,ASIC,澳大利亚,T1,AFSL,,AFSL 398693,AFSL 398693,true
-sfc-buq956,Bullish HK Markets,Bullish HK Markets Limited,SFC,SFC,SFC,中国香港,T1,CE,BUQ956,第1类 证券交易；第7类 提供自动化交易服务；AMLO 虚拟资产服务（VATP）,CE BUQ956 · 第1类 证券交易；第7类 提供自动化交易服务；AMLO 虚拟资产服务（VATP）,true
-sfc-bun619,DFX Labs,DFX Labs Company Limited,SFC,SFC,SFC,中国香港,T1,CE,BUN619,第1类 证券交易；第7类 提供自动化交易服务；AMLO 虚拟资产服务（VATP）,CE BUN619 · 第1类 证券交易；第7类 提供自动化交易服务；AMLO 虚拟资产服务（VATP）,true
-sfc-but670,EXIO,EXIO Limited,SFC,SFC,SFC,中国香港,T1,CE,BUT670,第1类 证券交易；第7类 提供自动化交易服务；AMLO 虚拟资产服务（VATP）,CE BUT670 · 第1类 证券交易；第7类 提供自动化交易服务；AMLO 虚拟资产服务（VATP）,true
-sfc-bpl992,Hash Blockchain,Hash Blockchain Limited,SFC,SFC,SFC,中国香港,T1,CE,BPL992,第1类 证券交易；第7类 提供自动化交易服务；AMLO 虚拟资产服务（VATP）,CE BPL992 · 第1类 证券交易；第7类 提供自动化交易服务；AMLO 虚拟资产服务（VATP）,true
-sfc-bsi739,Hong Kong BGE,Hong Kong BGE Limited,SFC,SFC,SFC,中国香港,T1,CE,BSI739,第1类 证券交易；第7类 提供自动化交易服务；AMLO 虚拟资产服务（VATP）,CE BSI739 · 第1类 证券交易；第7类 提供自动化交易服务；AMLO 虚拟资产服务（VATP）,true
-sfc-buy737,NewBX,NewBX Limited,SFC,SFC,SFC,中国香港,T1,CE,BUY737,第1类 证券交易；第7类 提供自动化交易服务；AMLO 虚拟资产服务（VATP）,CE BUY737 · 第1类 证券交易；第7类 提供自动化交易服务；AMLO 虚拟资产服务（VATP）,true
-sfc-bpj213,OSL數字證券有限公司,OSL Digital Securities Limited,SFC,SFC,SFC,中国香港,T1,CE,BPJ213,第1类 证券交易；第7类 提供自动化交易服务；AMLO 虚拟资产服务（VATP）,CE BPJ213 · 第1类 证券交易；第7类 提供自动化交易服务；AMLO 虚拟资产服务（VATP）,true
-sfc-but913,YAX (Hong Kong),YAX (Hong Kong) Limited,SFC,SFC,SFC,中国香港,T1,CE,BUT913,第1类 证券交易；第7类 提供自动化交易服务；AMLO 虚拟资产服务（VATP）,CE BUT913 · 第1类 证券交易；第7类 提供自动化交易服务；AMLO 虚拟资产服务（VATP）,true
-sfc-btf116,勝利數碼科技有限公司,Victory Fintech Company Limited,SFC,SFC,SFC,中国香港,T1,CE,BTF116,第1类 证券交易；第7类 提供自动化交易服务；AMLO 虚拟资产服务（VATP）,CE BTF116 · 第1类 证券交易；第7类 提供自动化交易服务；AMLO 虚拟资产服务（VATP）,true
-sfc-buy578,獵豹交易(香港)有限公司,Panthertrade (Hong Kong) Limited,SFC,SFC,SFC,中国香港,T1,CE,BUY578,第1类 证券交易；第7类 提供自动化交易服务；AMLO 虚拟资产服务（VATP）,CE BUY578 · 第1类 证券交易；第7类 提供自动化交易服务；AMLO 虚拟资产服务（VATP）,true
-sfc-bua970,雲賬戶大灣區科技(香港)有限公司,"Accumulus GBA Technology (Hongkong) Co., Limited",SFC,SFC,SFC,中国香港,T1,CE,BUA970,第1类 证券交易；第7类 提供自动化交易服务；AMLO 虚拟资产服务（VATP）,CE BUA970 · 第1类 证券交易；第7类 提供自动化交易服务；AMLO 虚拟资产服务（VATP）,true
-sfc-bpo721,香港數字資產交易集團有限公司,Hong Kong Digital Asset EX Limited,SFC,SFC,SFC,中国香港,T1,CE,BPO721,第1类 证券交易；第7类 提供自动化交易服务；AMLO 虚拟资产服务（VATP）,CE BPO721 · 第1类 证券交易；第7类 提供自动化交易服务；AMLO 虚拟资产服务（VATP）,true
-sfc-bpw549,香港虛擬資產交易所有限公司,Hong Kong Virtual Asset Exchange Limited,SFC,SFC,SFC,中国香港,T1,CE,BPW549,第1类 证券交易；第7类 提供自动化交易服务；AMLO 虚拟资产服务（VATP）,CE BPW549 · 第1类 证券交易；第7类 提供自动化交易服务；AMLO 虚拟资产服务（VATP）,true
 wetrade,WeTrade众汇,WETRADE CAPITAL (AUSTRALIA) PTY LTD,ASIC,ASIC,ASIC,澳大利亚,T1,AFSL,,AFSL 544624,AFSL 544624,true
 cxm-trading,CXM Trading,CXM Group,FCA,FCA,英国 FCA,英国,T3,FRN,966753,,966753,true
 justmarkets,JustMarkets,Just Global Markets (Pty) Ltd,FSCA,FSCA,南非 FSCA,,,FSP,51114,,51114,true
 aiprime,AIPRIME,AIPRIME PTY LTD,ASIC,ASIC,ASIC,澳大利亚,T1,AFSL,,AFSL 558610,AFSL 558610,true
-orbex,Orbex,Orbex Ltd,FCA,FCA,英国 FCA,,T3,FRN,553071,,553071,true
-q8-trade,Q8 Trade,MARKETFINANCIALS LIMITED,FSA,FSA,FSA,塞舌尔,T3,ref,SD006,证券交易商 · SD006（注册号 8413711-1）,证券交易商 · SD006（注册号 8413711-1）,false
-huatai-securities,HUATAI SECURITIES 华泰证券,Huatai Financial Holdings (Hong Kong) Limited,SFC,SFC,SFC,中国香港,T1,CE,AOK809,第1类 证券交易；第2类 期货合约交易；第3类 杠杆式外汇交易；第4类 就证券提供意见；第6类 就机构融资提供意见；第7类 提供自动化交易服务；第9类 提供资产管理,CE AOK809 · 第1类 证券交易；第2类 期货合约交易；第3类 杠杆式外汇交易；第4类 就证券提供意见；第6类 就机构融资提供意见；第7类 提供自动化交易服务；第9类 提供资产管理,true
-b253,亨达国际金融,HANTEC MARKETS (AUSTRALIA) PTY LIMITED,ASIC,ASIC,ASIC,澳大利亚,T1,AFSL,,AFSL 326907,AFSL 326907,true
-kraken,Kraken,Payward Digital Solutions Ltd.（Kraken 母公司 Payward 百慕大实体）,BMA,BMA,BMA,百慕大,T2,ref,,DAB Class F · 注册号 202403268 · 2024-08-01 起,DAB Class F · 注册号 202403268 · 2024-08-01 起,true
-wmax,WMAX 威马证券,WMAX PRIME PTY LTD,ASIC,ASIC,ASIC,澳大利亚,T1,AFSL,,AFSL 480392,AFSL 480392,true
-fortune-prime-global,Fortune Prime Global,FORTUNE PRIME GLOBAL CAPITAL PTY LTD,ASIC,ASIC,ASIC,澳大利亚,T1,AFSL,,AFSL 400364,AFSL 400364,true
-b266,英皇金融集团,英皇金融集团（香港）有限公司,SFC,SFC,SFC,中国香港,T1,CE,ACJ776,第 3 类杠杆式外汇交易,CE ACJ776 · 第 3 类杠杆式外汇交易,true
-decode-global,Decode Global,DECODE CAPITAL PTY LTD,ASIC,ASIC,ASIC,澳大利亚,T1,AFSL,,AFSL 246796,AFSL 246796,true
-coinbase,Coinbase,Coinbase Luxembourg S.A.,CSSF,Commission de Surveillance du Secteur Financier (CSSF),Commission de Surveillance du Secteur Financier (CSSF),卢森堡,T3,LEI,984500F14CA4571AAC11,MiCA CASP 授权,MiCA CASP 授权 · LEI 984500F14CA4571AAC11,true
-coinbase,Coinbase,Coinbase Bermuda Limited,BMA,BMA,BMA,百慕大,T2,ref,,DAB Class F · 注册号 202302164,DAB Class F · 注册号 202302164,true
-bitstamp,Bitstamp,Bitstamp Europe S.A.,CSSF,Commission de Surveillance du Secteur Financier (CSSF),Commission de Surveillance du Secteur Financier (CSSF),卢森堡,T3,LEI,549300XIBGTJ0PLIEO72,MiCA CASP 授权,MiCA CASP 授权 · LEI 549300XIBGTJ0PLIEO72,true
-gate-io,Gate.io,Gate Technology Ltd,MFSA,MFSA,MFSA,马耳他,T2,MFSA,GTEC-25238,MiCA CASP · GTEC-25238（另 FI · GTEC-25926）,MiCA CASP · GTEC-25238（另 FI · GTEC-25926）,true
-gate-io,Gate.io,Gate Technology FZE,VARA,VARA,VARA,阿联酋迪拜,T2,VASP,VL/25/04/007,VASP 交易服务 · VL/25/04/007,VASP 交易服务 · VL/25/04/007,true
 binance,Binance,Binance FZE,VARA,VARA,VARA,阿联酋迪拜,T2,VASP,VL/24/04/001,VASP · VL/24/04/001,VASP · VL/24/04/001,true
 binance,Binance,Binance Japan Inc.,FSA,FSA,FSA,日本,T1,ref,,加密资产交换业者登记（关东财务局 第00031号）,加密资产交换业者登记（关东财务局 第00031号）,true
 bybit,Bybit,Bybit EU GmbH,FMA-AT,Austrian Financial Market Authority (FMA),Austrian Financial Market Authority (FMA),奥地利,T3,LEI,5299005V5GBSN2A4C303,MiCA CASP 授权,MiCA CASP 授权 · LEI 5299005V5GBSN2A4C303,true
 bybit,Bybit,Bybit Limited (AIFC 子公司),AFSA,AFSA,AFSA,哈萨克斯坦,T2,ref,AFSA-A-LA-2024-0027,,AFSA-A-LA-2024-0027,true
+mexgroup,MEX Group,MB Group (Seychelles) Ltd,塞舌尔 FSA,塞舌尔 FSA,塞舌尔 FSA,,T3,ref,SD086,,SD086,true
+orbex,Orbex,Orbex Ltd,FCA,FCA,英国 FCA,,T3,FRN,553071,,553071,true
+q8-trade,Q8 Trade,MARKETFINANCIALS LIMITED,FSA,FSA,FSA,塞舌尔,T3,ref,SD006,证券交易商 · SD006（注册号 8413711-1）,证券交易商 · SD006（注册号 8413711-1）,false
+huatai-securities,HUATAI SECURITIES 华泰证券,Huatai Financial Holdings (Hong Kong) Limited,SFC,SFC,SFC,中国香港,T1,CE,AOK809,第1类 证券交易；第2类 期货合约交易；第3类 杠杆式外汇交易；第4类 就证券提供意见；第6类 就机构融资提供意见；第7类 提供自动化交易服务；第9类 提供资产管理,CE AOK809 · 第1类 证券交易；第2类 期货合约交易；第3类 杠杆式外汇交易；第4类 就证券提供意见；第6类 就机构融资提供意见；第7类 提供自动化交易服务；第9类 提供资产管理,true
+b253,亨达国际金融,HANTEC MARKETS (AUSTRALIA) PTY LIMITED,ASIC,ASIC,ASIC,澳大利亚,T1,AFSL,,AFSL 326907,AFSL 326907,true
 bingx,BingX,MEGE zweite GmbH（BingX EU）,FMA,FMA,FMA-AT,,T2,LEI,984500G149054BADD925,MiCA CASP,MiCA CASP · LEI 984500G149054BADD925,true
+myfxmarkets,MyfxMarkets,MYFX GROUP LIMITED,塞舌尔 FSA,塞舌尔 FSA,塞舌尔 FSA,,T3,ref,SD202,,SD202,true
 cex-binance-futures,Binance Futures,Binance FZE,VARA,VARA,VARA,阿联酋迪拜,T2,VASP,VL/24/04/001,VASP · VL/24/04/001（含 VA Derivatives Trading）,VASP · VL/24/04/001（含 VA Derivatives Trading）,true
 cex-binance-options,Binance Options,Binance FZE,VARA,VARA,VARA,阿联酋迪拜,T2,VASP,VL/24/04/001,VASP · VL/24/04/001（含 VA Derivatives Trading）,VASP · VL/24/04/001（含 VA Derivatives Trading）,true
 cex-crypto-com-derivatives,Crypto.com (Derivatives),Foris DAX Middle East FZE (Crypto.com),VARA,VARA,VARA,阿联酋迪拜,T2,VASP,VL/23/10/003,VASP · VL/23/10/003（含 VA Derivatives Trading）,VASP · VL/23/10/003（含 VA Derivatives Trading）,true
@@ -2065,3 +2081,93 @@ cex-crypto-com,Crypto.com,Foris DAX MT Limited,MFSA,MFSA,MFSA,马耳他,T3,LEI,2
 cex-gemini,Gemini,Gemini Intergalactic EU Ltd,MFSA,MFSA,MFSA,马耳他,T3,LEI,2138002QAMX8PPKSO715,MiCA CASP 授权,MiCA CASP 授权 · LEI 2138002QAMX8PPKSO715,true
 cex-kraken-futures,Kraken (Futures),NINJATRADER CLEARING LLC（d/b/a KRAKEN DERIVATIVES US）,NFA,NFA,NFA,美国,T1,NFA,,NFA ID 0309379 · CFTC Registered FCM,NFA ID 0309379 · CFTC Registered FCM,true
 cex-ledgerx-deribit-us,LedgerX (Deribit US),Rothera Exchange and Clearing LLC（原 LedgerX LLC）,CFTC,CFTC,CFTC,美国,T1,CFTC,,CFTC DCM · 40473,CFTC DCM · 40473,true
+traderstrust,Traders Trust,Traders Trust Ltd,塞舌尔 FSA,塞舌尔 FSA,塞舌尔 FSA,,T3,ref,SD141,,SD141,true
+sgt-markets,SGT Markets,Sterling Gent Trading Ltd,英属维尔京群岛 FSC,英属维尔京群岛 FSC,英属维尔京群岛 FSC,,T3,ref,SIBA/L/11/0987,,SIBA/L/11/0987,true
+wmax,WMAX 威马证券,WMAX PRIME PTY LTD,ASIC,ASIC,ASIC,澳大利亚,T1,AFSL,,AFSL 480392,AFSL 480392,true
+fortune-prime-global,Fortune Prime Global,FORTUNE PRIME GLOBAL CAPITAL PTY LTD,ASIC,ASIC,ASIC,澳大利亚,T1,AFSL,,AFSL 400364,AFSL 400364,true
+b266,英皇金融集团,英皇金融集团（香港）有限公司,SFC,SFC,SFC,中国香港,T1,CE,ACJ776,第 3 类杠杆式外汇交易,CE ACJ776 · 第 3 类杠杆式外汇交易,true
+decode-global,Decode Global,DECODE CAPITAL PTY LTD,ASIC,ASIC,ASIC,澳大利亚,T1,AFSL,,AFSL 246796,AFSL 246796,true
+apogeex,ApogeeX,澳大利亚证券与投资委员会,ASIC,ASIC,ASIC,澳大利亚,505077,AFSL,,APOGEEX AU PTY LTD,APOGEEX AU PTY LTD,true
+apogeex,ApogeeX,毛里求斯金融服务委员会,FSC,FSC,FSC,毛里求斯,GB26206707,ref,,ApogeeX Capital (MU) Limited,ApogeeX Capital (MU) Limited,true
+lirunex,Lirunex,塞浦路斯证券交易委员会,CySEC,CySEC,CySEC,塞浦路斯,338/17,ref,,Lirunex Ltd,Lirunex Ltd,true
+26-degrees,26 Degrees,澳大利亚证券与投资委员会,ASIC,ASIC,ASIC,澳大利亚,438283,AFSL,,26 DEGREES GLOBAL MARKETS PTY LTD,26 DEGREES GLOBAL MARKETS PTY LTD,true
+afmoom,AFMOOM,澳大利亚证券与投资委员会,ASIC,ASIC,ASIC,澳大利亚,549100,AFSL,,AFMOOM TRADING PTY LTD,AFMOOM TRADING PTY LTD,true
+alphastream,AlphaStream,澳大利亚证券与投资委员会,ASIC,ASIC,ASIC,澳大利亚,562911,AFSL,,ALPHASTREAM MARKETS PTY LTD,ALPHASTREAM MARKETS PTY LTD,true
+ebonfx,EbonFX,澳大利亚证券与投资委员会,ASIC,ASIC,ASIC,澳大利亚,426810,AFSL,,EBONFX AUSTRALIA PTY LTD,EBONFX AUSTRALIA PTY LTD,true
+echuca-trading,Echuca Trading,澳大利亚证券与投资委员会,ASIC,ASIC,ASIC,澳大利亚,297499,AFSL,,ECHUCA TRADING PTY LTD,ECHUCA TRADING PTY LTD,true
+ecn-trade-au,ECN Trade,澳大利亚证券与投资委员会,ASIC,ASIC,ASIC,澳大利亚,388737,AFSL,,ECN TRADE PTY LTD,ECN TRADE PTY LTD,true
+fmgp,FMGP Trading,澳大利亚证券与投资委员会,ASIC,ASIC,ASIC,澳大利亚,385620,AFSL,,FMGP TRADING GROUP PTY LTD,FMGP TRADING GROUP PTY LTD,true
+focus-markets,Focus Markets,澳大利亚证券与投资委员会,ASIC,ASIC,ASIC,澳大利亚,514425,AFSL,,FOCUS MARKETS PTY LTD,FOCUS MARKETS PTY LTD,true
+forex-sport,Forex Sport,澳大利亚证券与投资委员会,ASIC,ASIC,ASIC,澳大利亚,401379,AFSL,,FOREX SPORT PTY. LTD.,FOREX SPORT PTY. LTD.,true
+hifx-au,HiFX Australia,澳大利亚证券与投资委员会,ASIC,ASIC,ASIC,澳大利亚,240917,AFSL,,HIFX AUSTRALIA PTY LTD,HIFX AUSTRALIA PTY LTD,true
+ifm-au,IFM Intelligent Financial Markets,澳大利亚证券与投资委员会,ASIC,ASIC,ASIC,澳大利亚,426359,AFSL,,INTELLIGENT FINANCIAL MARKETS PTY LTD,INTELLIGENT FINANCIAL MARKETS PTY LTD,true
+jarden-au,Jarden Australia,澳大利亚证券与投资委员会,ASIC,ASIC,ASIC,澳大利亚,485351,AFSL,,JARDEN AUSTRALIA PTY LTD,JARDEN AUSTRALIA PTY LTD,true
+jr-trade,JR Trade,澳大利亚证券与投资委员会,ASIC,ASIC,ASIC,澳大利亚,285413,AFSL,,JR TRADE PTY LTD,JR TRADE PTY LTD,true
+msquare-group,MSquare Group,澳大利亚证券与投资委员会,ASIC,ASIC,ASIC,澳大利亚,499761,AFSL,,MSQUARE GROUP PTY LTD,MSQUARE GROUP PTY LTD,true
+stratos-trading,Stratos Trading,澳大利亚证券与投资委员会,ASIC,ASIC,ASIC,澳大利亚,309763,AFSL,,STRATOS TRADING PTY. LIMITED,STRATOS TRADING PTY. LIMITED,true
+zero-markets-au,Zero Markets,澳大利亚证券与投资委员会,ASIC,ASIC,ASIC,澳大利亚,313016,AFSL,,ZERO MARKETS AUSTRALIA PTY LTD,ZERO MARKETS AUSTRALIA PTY LTD,true
+moomoo-sg,Moomoo,新加坡金融管理局,MAS,MAS,MAS,新加坡,CMS101000,ref,,MOOMOO FINANCIAL SINGAPORE PTE. LTD.,MOOMOO FINANCIAL SINGAPORE PTE. LTD.,true
+starx-sg,StarX Capital,新加坡金融管理局,MAS,MAS,MAS,新加坡,CMS（FID 234346）,ref,,STARX CAPITAL MARKETS PTE. LTD.,STARX CAPITAL MARKETS PTE. LTD.,true
+caxton-sg,Caxton,新加坡金融管理局,MAS,MAS,MAS,新加坡,CMS,ref,,CAXTON (SINGAPORE) PTE. LTD.,CAXTON (SINGAPORE) PTE. LTD.,true
+straits-sg,Straits Financial,新加坡金融管理局,MAS,MAS,MAS,新加坡,CMS（FID 4221）,ref,,STRAITS FINANCIAL SERVICES PTE. LTD.,STRAITS FINANCIAL SERVICES PTE. LTD.,true
+arrowpoint-sg,Arrowpoint Investment Partners,新加坡金融管理局,MAS,MAS,MAS,新加坡,CMS（FID 424190）,ref,,ARROWPOINT INVESTMENT PARTNERS (SINGAPORE) PTE. LTD.,ARROWPOINT INVESTMENT PARTNERS (SINGAPORE) PTE. LTD.,true
+nanhua-sg,Nanhua Singapore,新加坡金融管理局,MAS,MAS,MAS,新加坡,CMS（UEN 201632142Z）,ref,,NANHUA SINGAPORE PTE. LTD.,NANHUA SINGAPORE PTE. LTD.,true
+bcs-forex,BCS Forex,俄罗斯联邦中央银行,CBR,CBR,CBR,俄罗斯,045-14117-020000,ref,,ООО Брокеркредитсервис-Форекс,ООО Брокеркредитсервис-Форекс,true
+finam-forex,Finam Forex,俄罗斯联邦中央银行,CBR,CBR,CBR,俄罗斯,045-13961-020000,ref,,ООО ФИНАМ ФОРЕКС,ООО ФИНАМ ФОРЕКС,true
+mts-capital,MTS Capital,泰国证券交易委员会,TSEC,TSEC,TSEC,泰国,SEC 衍生品交易许可（MM）,ref,,MTS CAPITAL COMPANY LIMITED,MTS CAPITAL COMPANY LIMITED,true
+acetop-global,Acetop Global Markets,巴哈马证券委员会,SCB,SCB,SCB,巴哈马,SCB SIA-F198（公司自报；名册不登编号）,ref,,Acetop Global Markets Limited,Acetop Global Markets Limited,true
+plotio-global,Plotio,巴哈马证券委员会,SCB,SCB,SCB,巴哈马,SCB SIA-F212（第三方记录；名册不登编号）,ref,,Plotio Global Financial Limited,Plotio Global Financial Limited,true
+daman-markets,Daman Markets,阿联酋资本市场管理局,CMA,CMA,CMA,阿联酋,CMA CP-0001473（Cat 1，20200000356）,ref,,DAMAN MARKETS FINANCIAL SERVICES L.L.C,DAMAN MARKETS FINANCIAL SERVICES L.L.C,true
+noor-capital,NOOR Capital,阿联酋资本市场管理局,CMA,CMA,CMA,阿联酋,CMA 305028（Cat 1）/ 608023（Cat 2）/ 20200000119（Cat 5）,ref,,NOOR CAPITAL P.J.S.C,NOOR CAPITAL P.J.S.C,true
+anax-capital,ANAX Capital,阿联酋资本市场管理局,CMA,CMA,CMA,阿联酋,CMA 20200000258（Cat 1）,ref,,ANAX Capital Financial Markets LLC,ANAX Capital Financial Markets LLC,true
+kira-financial,KIRA Financial,阿联酋资本市场管理局,CMA,CMA,CMA,阿联酋,CMA 20200000244 / CP-0001255（Cat 1）,ref,,KIRA FINANCIAL BROKERS L.L.C,KIRA FINANCIAL BROKERS L.L.C,true
+ncm-financial,NCM Financial,阿联酋资本市场管理局,CMA,CMA,CMA,阿联酋,CMA 20200000158 / CP-0000803（Cat 1）,ref,,NCM FINANCIAL SERVICES L.L.C,NCM FINANCIAL SERVICES L.L.C,true
+adfx-global,ADFX,瓦努阿图金融服务委员会,VFSC,VFSC,VFSC,瓦努阿图,FDL 701016 (Class A/B/C),ref,,ADFX GLOBAL LIMITED,ADFX GLOBAL LIMITED,true
+atriafinancial,AtriaFinancial,瓦努阿图金融服务委员会,VFSC,VFSC,VFSC,瓦努阿图,FDL 17910 (Class A/B/C),ref,,ATRIAFINANCIAL LIMITED,ATRIAFINANCIAL LIMITED,true
+aollikus,Aollikus,瓦努阿图金融服务委员会,VFSC,VFSC,VFSC,瓦努阿图,FDL 40131 (Class A/B/C),ref,,Aollikus Limited,Aollikus Limited,true
+cdo-markets,CDO Markets,瓦努阿图金融服务委员会,VFSC,VFSC,VFSC,瓦努阿图,FDL 17936 (Class A/B/C),ref,,CDO Markets Limited,CDO Markets Limited,true
+dls-markets-vu,DLS Markets,瓦努阿图金融服务委员会,VFSC,VFSC,VFSC,瓦努阿图,FDL 70455 (Class A/B/C),ref,,DLS MARKETS LIMITED,DLS MARKETS LIMITED,true
+dtt-van,DTT Van,瓦努阿图金融服务委员会,VFSC,VFSC,VFSC,瓦努阿图,FDL 40169 (Class A/B/C),ref,,DTT VAN LTD,DTT VAN LTD,true
+egm-global,EGM Global Markets,瓦努阿图金融服务委员会,VFSC,VFSC,VFSC,瓦努阿图,FDL 700999 (Class A/B/C),ref,,EGM GLOBAL MARKETS LIMITED,EGM GLOBAL MARKETS LIMITED,true
+fs-international-vu,FS International,瓦努阿图金融服务委员会,VFSC,VFSC,VFSC,瓦努阿图,FDL 70227 (Class A/B/C),ref,,FS INTERNATIONAL LIMITED,FS INTERNATIONAL LIMITED,true
+global-lp,Global LP,瓦努阿图金融服务委员会,VFSC,VFSC,VFSC,瓦努阿图,FDL 14808 (Class A/B/C),ref,,GLOBAL LP LIMITED,GLOBAL LP LIMITED,true
+hlfx,HLFX,瓦努阿图金融服务委员会,VFSC,VFSC,VFSC,瓦努阿图,FDL 70287 (Class A/B/C),ref,,HLFX LIMITED,HLFX LIMITED,true
+island-capital-vu,Island Capital,瓦努阿图金融服务委员会,VFSC,VFSC,VFSC,瓦努阿图,FDL 70627 (Class A/B/C),ref,,ISLAND CAPITAL LTD,ISLAND CAPITAL LTD,true
+jandm-global,JANDM Global,瓦努阿图金融服务委员会,VFSC,VFSC,VFSC,瓦努阿图,FDL 70768 (Class A/B/C),ref,,JANDM GLOBAL LIMITED,JANDM GLOBAL LIMITED,true
+jgm-international,JGM International,瓦努阿图金融服务委员会,VFSC,VFSC,VFSC,瓦努阿图,FDL 70565 (Class A/B/C),ref,,JGM INTERNATIONAL PTY LIMITED,JGM INTERNATIONAL PTY LIMITED,true
+jmi-brokers,JMI Brokers,瓦努阿图金融服务委员会,VFSC,VFSC,VFSC,瓦努阿图,FDL 15010 (Class A/B/C),ref,,JMI Brokers Ltd,JMI Brokers Ltd,true
+kaifin,KAIFIN,瓦努阿图金融服务委员会,VFSC,VFSC,VFSC,瓦努阿图,FDL 70692 (Class A/B/C),ref,,KAIFIN LIMITED,KAIFIN LIMITED,true
+mm-co-vu,MM Co,瓦努阿图金融服务委员会,VFSC,VFSC,VFSC,瓦努阿图,FDL 70483 (Class A/B/C),ref,,MM CO LTD,MM CO LTD,true
+mohicans-vu,Mohicans Markets,瓦努阿图金融服务委员会,VFSC,VFSC,VFSC,瓦努阿图,FDL 40306 (Class A/B/C),ref,,MOHICANS MARKETS (VU) LIMITED,MOHICANS MARKETS (VU) LIMITED,true
+nagm-v,NAGM,瓦努阿图金融服务委员会,VFSC,VFSC,VFSC,瓦努阿图,FDL 41699 (Class A/B/C),ref,,NAGM (V) LIMITED,NAGM (V) LIMITED,true
+nebula-ventures,Nebula Ventures,瓦努阿图金融服务委员会,VFSC,VFSC,VFSC,瓦努阿图,FDL 700819 (Class A/B/C),ref,,NEBULA VENTURES LTD,NEBULA VENTURES LTD,true
+primus-markets-intl,Primus Markets Intl,瓦努阿图金融服务委员会,VFSC,VFSC,VFSC,瓦努阿图,FDL 14595 (Class A/B/C),ref,,PRIMUS MARKETS INTL LIMITED,PRIMUS MARKETS INTL LIMITED,true
+pure-m-global,PURE M,瓦努阿图金融服务委员会,VFSC,VFSC,VFSC,瓦努阿图,FDL 14801 (Class A/B/C),ref,,PURE M GLOBAL LIMITED,PURE M GLOBAL LIMITED,true
+ronnaru-capital,Ronnaru Capital,瓦努阿图金融服务委员会,VFSC,VFSC,VFSC,瓦努阿图,FDL 14788 (Class A/B/C),ref,,Performance Ronnaru Capital Ltd,Performance Ronnaru Capital Ltd,true
+radar-brokers,Radar Brokers,瓦努阿图金融服务委员会,VFSC,VFSC,VFSC,瓦努阿图,FDL 14674 (Class A/B/C),ref,,RADAR BROKERS LIMITED,RADAR BROKERS LIMITED,true
+rallyville-markets,Rallyville Markets,瓦努阿图金融服务委员会,VFSC,VFSC,VFSC,瓦努阿图,FDL 41698 (Class A/B/C),ref,,RALLYVILLE MARKETS LIMITED,RALLYVILLE MARKETS LIMITED,true
+solaris-markets,Solaris Markets,瓦努阿图金融服务委员会,VFSC,VFSC,VFSC,瓦努阿图,FDL 70425 (Class A/B/C),ref,,SOLARIS MARKETS LIMITED,SOLARIS MARKETS LIMITED,true
+threetrader-global,ThreeTrader,瓦努阿图金融服务委员会,VFSC,VFSC,VFSC,瓦努阿图,FDL 40430 (Class A/B/C),ref,,ThreeTrader Global Limited,ThreeTrader Global Limited,true
+valk-trade,Valk Trade,瓦努阿图金融服务委员会,VFSC,VFSC,VFSC,瓦努阿图,FDL 70557 (Class A/B/C),ref,,VALK TRADE GLOBAL LIMITED,VALK TRADE GLOBAL LIMITED,true
+vanex,VANEX,瓦努阿图金融服务委员会,VFSC,VFSC,VFSC,瓦努阿图,FDL 41695 (Class A/B/C),ref,,VANEX LIMITED,VANEX LIMITED,true
+vanvest,Vanvest,瓦努阿图金融服务委员会,VFSC,VFSC,VFSC,瓦努阿图,FDL 70276 (Class A/B/C),ref,,VANVEST LIMITED,VANVEST LIMITED,true
+vatee,Vatee,瓦努阿图金融服务委员会,VFSC,VFSC,VFSC,瓦努阿图,FDL 40097 (Class A/B/C),ref,,VATEE PTY LIMITED,VATEE PTY LIMITED,true
+bestprofit,Bestprofit,印尼商品期货交易监管局,BAPPEBTI,BAPPEBTI,BAPPEBTI,印尼,EP 499/BAPPEBTI/SI/X/2004,ref,,PT. BESTPROFIT FUTURES,PT. BESTPROFIT FUTURES,true
+equityworld,Equityworld,印尼商品期货交易监管局,BAPPEBTI,BAPPEBTI,BAPPEBTI,印尼,EP 850/BAPPEBTI/SI/12/2005,ref,,PT. EQUITYWORLD FUTURES,PT. EQUITYWORLD FUTURES,true
+kontakperkasa,Kontakperkasa,印尼商品期货交易监管局,BAPPEBTI,BAPPEBTI,BAPPEBTI,印尼,EP 41/BAPPEBTI/SI/XII/2000,ref,,PT. KONTAKPERKASA FUTURES,PT. KONTAKPERKASA FUTURES,true
+maxco,Maxco,印尼商品期货交易监管局,BAPPEBTI,BAPPEBTI,BAPPEBTI,印尼,EP 353/BAPPEBTI/SI/IV/2004,ref,,PT. MAXCO FUTURES,PT. MAXCO FUTURES,true
+idfx-futures,IDFX Futures,印尼商品期货交易监管局,BAPPEBTI,BAPPEBTI,BAPPEBTI,印尼,EP 006/BAPPEBTI/SI/12/2024,ref,,PT. IDFX FUTURES INTERNASIONAL,PT. IDFX FUTURES INTERNASIONAL,true
+indoforex,Indoforex,印尼商品期货交易监管局,BAPPEBTI,BAPPEBTI,BAPPEBTI,印尼,EP 005/BAPPEBTI/SI/12/2024,ref,,INDOFOREX NASIONAL FUTURES,INDOFOREX NASIONAL FUTURES,true
+nano-megang,Nano Megang Futures,印尼商品期货交易监管局,BAPPEBTI,BAPPEBTI,BAPPEBTI,印尼,EP 889/BAPPEBTI/SI/3/2006,ref,,PT NANO MEGANG FUTURES d/h PT. SINARMAS  FUTURES,PT NANO MEGANG FUTURES d/h PT. SINARMAS  FUTURES,true
+traze,Traze,印尼商品期货交易监管局,BAPPEBTI,BAPPEBTI,BAPPEBTI,印尼,EP 661/BAPPEBTI/SI/IV/2005,ref,,PT TRAZE ANDALAN FUTURES D/H PT. LABA FOREXINDO BERJANGKA D/H PT. TRFX GARUDA BERJANGKA D/H GARUDA BERJANGKA PT. D/H ASIA PACIFIC FUTURES,PT TRAZE ANDALAN FUTURES D/H PT. LABA FOREXINDO BERJANGKA D/H PT. TRFX GARUDA BERJANGKA D/H GARUDA BERJANGKA PT. D/H ASIA PACIFIC FUTURES,true
+cyber-futures,Cyber Futures,印尼商品期货交易监管局,BAPPEBTI,BAPPEBTI,BAPPEBTI,印尼,EP 439/BAPPEBTI/SI/VIII/2004,ref,,PT. CYBER FUTURES,PT. CYBER FUTURES,true
+java-global,Java Global Futures,印尼商品期货交易监管局,BAPPEBTI,BAPPEBTI,BAPPEBTI,印尼,EP 926/BAPPEBTI/SI/8/2006,ref,,PT. JAVA GLOBAL FUTURES d/h PT. HIG INTERNASIONAL BERJANGKA d/h PT. Penata Art,PT. JAVA GLOBAL FUTURES d/h PT. HIG INTERNASIONAL BERJANGKA d/h PT. Penata Art,true
+menara-mas,Menara Mas Futures,印尼商品期货交易监管局,BAPPEBTI,BAPPEBTI,BAPPEBTI,印尼,EP 583/BAPPEBTI/SI/XII/2004,ref,,PT. MENARA MAS FUTURES,PT. MENARA MAS FUTURES,true
+midtou,Midtou Aryacom Futures,印尼商品期货交易监管局,BAPPEBTI,BAPPEBTI,BAPPEBTI,印尼,EP 820/BAPPEBTI/SI/10/2005,ref,,PT. MIDTOU ARYACOM FUTURES,PT. MIDTOU ARYACOM FUTURES,true
+straits-futures-id,Straits Futures Indonesia,印尼商品期货交易监管局,BAPPEBTI,BAPPEBTI,BAPPEBTI,印尼,EP 43/BAPPEBTI/09/2015,ref,,PT. STRAITS FUTURES INDONESIA,PT. STRAITS FUTURES INDONESIA,true
+trijaya,Trijaya Pratama Futures,印尼商品期货交易监管局,BAPPEBTI,BAPPEBTI,BAPPEBTI,印尼,EP 407/BAPPEBTI/SI/VII/2004,ref,,PT. TRIJAYA PRATAMA FUTURES,PT. TRIJAYA PRATAMA FUTURES,true
+ingot,Ingot Brokers,澳大利亚证券与投资委员会,ASIC,ASIC,ASIC,澳大利亚,AFSL 428015,AFSL,,INGOT AU PTY LTD,INGOT AU PTY LTD,true
+ingot,Ingot Brokers,塞浦路斯证券交易委员会,CySEC,CySEC,CySEC,塞浦路斯,462/25,ref,,INGOT Brokers Europe Ltd,INGOT Brokers Europe Ltd,true
+ingot,Ingot Brokers,南非金融部门行为监管局,FSCA,FSCA,FSCA,南非,FSP 51008,ref,,INGOT RSA (Pty) Ltd,INGOT RSA (Pty) Ltd,true
+ingot,Ingot Brokers,肯尼亚资本市场管理局,CMA,CMA,CMA,肯尼亚,173,ref,,INGOT Africa Ltd,INGOT Africa Ltd,true
+ingot,Ingot Brokers,塞舌尔金融服务管理局,FSA,FSA,FSA,塞舌尔,SD117,ref,,INGOT SC LTD（原 INGOT Global Ltd）,INGOT SC LTD（原 INGOT Global Ltd）,true
