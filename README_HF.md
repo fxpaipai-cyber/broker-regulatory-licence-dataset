@@ -29,6 +29,8 @@ Regulatory authorisations and licence records for FX/CFD, precious-metals,
 securities & futures and crypto-asset brokers worldwide — 2488 brokers,
 2172 licence records, 88 regulator/region groups.
 
+**Also available on**: [Kaggle Datasets](https://www.kaggle.com/datasets/paiaifx/global-broker-regulatory-licences-dataset) · [GitHub (canonical)](https://github.com/fxpaipai-cyber/broker-regulatory-licence-dataset) · [Zenodo DOI](https://doi.org/10.5281/zenodo.24415043)
+
 Each licence record is a four-tuple: **regulator + licensed legal entity + licence
 reference + tier**. The reference column holds numbers resolvable in the issuing
 register (FCA FRN, ASIC AFSL, SFC CE number, CySEC CIF, FSCA FSP), which is why this

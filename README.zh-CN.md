@@ -8,6 +8,7 @@
 - 站点：https://paipaifx.com/open-data.html
 - 许可：CC BY 4.0（署名 + 回链即可商用）
 - 规模：机构 2,488 · 牌照记录 2,172 · 监管机构×辖区 88
+- 其他渠道：[Kaggle 数据集](https://www.kaggle.com/datasets/paiaifx/global-broker-regulatory-licences-dataset) · [Hugging Face](https://huggingface.co/datasets/paipaifx/broker-regulatory-licence-dataset)
 
 ## 文件
 

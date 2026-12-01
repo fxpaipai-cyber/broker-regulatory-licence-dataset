@@ -10,6 +10,7 @@ each of which can be checked against the official public register it came from.
 - **Licence**: CC BY 4.0 (attribution + link back, commercial use allowed)
 - **Scale**: 2,488 brokers · 2,172 licence records · 88 regulator/region groups
 - **DOI**: [10.5281/zenodo.24415043](https://doi.org/10.5281/zenodo.24415043)
+- **Also on**: [Kaggle Datasets](https://www.kaggle.com/datasets/paiaifx/global-broker-regulatory-licences-dataset) · [Hugging Face](https://huggingface.co/datasets/paipaifx/broker-regulatory-licence-dataset)
 
 [![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.24415043.svg)](https://doi.org/10.5281/zenodo.24415043)
 
