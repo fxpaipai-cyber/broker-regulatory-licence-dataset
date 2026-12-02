@@ -27,9 +27,7 @@ configs:
 
 Regulatory authorisations and licence records for FX/CFD, precious-metals,
 securities & futures and crypto-asset brokers worldwide — 2488 brokers,
-2172 licence records, 88 regulator/region groups.
-
-**Also available on**: [Kaggle Datasets](https://www.kaggle.com/datasets/paiaifx/global-broker-regulatory-licences-dataset) · [GitHub (canonical)](https://github.com/fxpaipai-cyber/broker-regulatory-licence-dataset) · [Zenodo DOI](https://doi.org/10.5281/zenodo.24415043)
+2658 licence records, 114 regulator/region groups.
 
 Each licence record is a four-tuple: **regulator + licensed legal entity + licence
 reference + tier**. The reference column holds numbers resolvable in the issuing
@@ -50,14 +48,14 @@ Or read the raw CSVs with `encoding="utf-8-sig"` (they carry a BOM for Excel).
 
 ## Field notes (read before use)
 
-- `licence_count = 0` means **not collected**, not "unlicensed" (391 brokers).
+- `licence_count = 0` means **not collected**, not "unlicensed" (327 brokers).
 - `verified` differs per file: per-licence in `licences.csv`, per-broker in `brokers.csv`.
 - `skipped_dims` lists dimensions excluded from weighting — **not scored 0**.
 - `licence_kind = LEI` is a GLEIF entity identifier, **not a licence number**.
 - `regulator_code` is normalised; shared codes carry a region suffix
   (`FMA` = NZ, `FMA-AT` = Austria, `FMA-LI` = Liechtenstein).
-- `licences.csv` (2172 rows) is **not** meant to reconcile with the
-  2627 authorisations counted in `regulators.csv`: 455 authorisations
+- `licences.csv` (2658 rows) is **not** meant to reconcile with the
+  2946 authorisations counted in `regulators.csv`: 288 authorisations
   have no discrete reference number in the register, so they emit no row.
 
 ## Citation
@@ -66,7 +64,7 @@ Zenodo (concept DOI): https://doi.org/10.5281/zenodo.24415043 — always points 
 
 ```
 PAIPAI RANKING (交易商排排网). Global Broker Regulatory Licences Dataset.
-Snapshot 2026-11-29. Zenodo. https://doi.org/10.5281/zenodo.24415043. CC BY 4.0.
+Snapshot 2026-12-02. Zenodo. https://doi.org/10.5281/zenodo.24415043. CC BY 4.0.
 ```
 
 Full documentation: https://paipaifx.com/open-data.html

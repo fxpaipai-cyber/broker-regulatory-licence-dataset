@@ -1,43 +1,43 @@
 ﻿slug,name,legal_entity,headquarters,category,tier,score_total,score_grade,score_reg,score_breadth,score_prod,score_platform,score_type,score_source,skipped_dims,licence_count,regulator_count,regions,platforms,has_conditions,verified,source,profile_url
-pepperstone,Pepperstone,Pepperstone Group Ltd,澳大利亚,零售CFD,T1,9.41,AAA,9.9,8.0,9.2,10.0,10.0,10.0,,2,7,英国|澳大利亚|塞浦路斯|德国|阿联酋迪拜|肯尼亚|巴哈马,MT4|MT5|cTrader|自有平台|TV,true,true,监管注册表/官网,https://paipaifx.com/b/pepperstone.html
-ig-group,IG Group,IG Group Holdings plc,英国,零售CFD,T1,9.00,AAA,9.8,7.0,9.2,8.25,10.0,10.0,,3,7,英国|澳大利亚|新加坡|日本|美国|百慕大,MT4|MT5|自有平台|IG自有,true,true,监管注册表/官网,https://paipaifx.com/b/ig-group.html
-cfi-financial,CFI Financial,CFI Financial Group,阿联酋,零售CFD,T1,8.89,AA,8.9,8.0,9.2,8.25,10.0,10.0,,2,7,英国|塞浦路斯|阿联酋迪拜|阿联酋|南非|毛里求斯|瓦努阿图,MT4|MT5|自有平台|自有|TV,false,true,监管注册表/官网,https://paipaifx.com/b/cfi-financial.html
-interactive-brokers,Interactive Brokers,"Interactive Brokers Group, Inc.",美国,零售CFD,T1,8.76,AA,9.5,8.0,10.0,3.25,10.0,10.0,,2,10,美国|英国|澳大利亚|加拿大|中国香港|新加坡|日本,TWS|IBKR,false,true,监管注册表/官网,https://paipaifx.com/b/interactive-brokers.html
-cmc-markets,CMC Markets,CMC Markets plc,英国,零售CFD,T1,8.75,AA,9.8,7.0,9.2,5.75,10.0,10.0,,3,6,英国|澳大利亚|新加坡|日本|德国|百慕大,MT4|自有平台,true,true,监管注册表/官网,https://paipaifx.com/b/cmc-markets.html
-thinkmarkets,ThinkMarkets,TF Global Markets (UK) Ltd,澳大利亚,零售CFD,T1,8.66,AA,9.4,6.0,9.2,8.25,10.0,10.0,,3,5,英国|澳大利亚|塞浦路斯|南非|阿联酋迪拜,MT4|MT5|自有平台|ThinkTrader,true,true,监管注册表/官网,https://paipaifx.com/b/thinkmarkets.html
-forex-com,FOREX.com,StoneX Group Inc.,美国,零售CFD,T1,8.60,AA,9.8,5.0,9.2,8.25,10.0,10.0,,2,5,美国|英国|澳大利亚|塞浦路斯,MT4|MT5|自有平台|自有,true,true,监管注册表/官网,https://paipaifx.com/b/forex-com.html
-avatrade,AvaTrade,Ava Trade Ltd,塞浦路斯,零售CFD,T1,8.54,AA,9.4,7.0,9.2,5.0,10.0,10.0,,3,6,塞浦路斯|澳大利亚|日本|南非|阿联酋迪拜|以色列,MT4|MT5|AvaTradeGo,true,true,监管注册表/官网,https://paipaifx.com/b/avatrade.html
-activtrades,ActivTrades,ActivTrades plc,英国,零售CFD,T1,8.29,A,8.9,5.0,9.2,8.25,10.0,10.0,,1,4,英国|塞浦路斯|巴哈马|阿联酋迪拜,MT4|MT5|自有平台|ActivTrader,false,true,监管注册表/官网,https://paipaifx.com/b/activtrades.html
-saxo-bank,Saxo Bank,Saxo Bank A/S,丹麦,零售CFD,T1,8.20,A,9.5,6.0,9.2,3.25,10.0,10.0,,2,5,丹麦|英国|澳大利亚|日本|新加坡,自有平台|SaxoTraderGO|Pro,true,true,监管注册表/官网,https://paipaifx.com/b/saxo-bank.html
-city-index,City Index,StoneX Group Inc.,英国,零售CFD,T1,8.18,A,9.3,5.0,9.2,5.75,10.0,10.0,,2,4,英国|澳大利亚|新加坡|阿联酋迪拜,MT4|自有平台,false,true,监管注册表/官网,https://paipaifx.com/b/city-index.html
-tickmill,Tickmill,Tickmill Group,塞浦路斯,零售CFD,T1,8.16,A,8.9,6.0,9.2,5.0,10.0,10.0,,2,5,英国|塞浦路斯|南非|瓦努阿图|马来西亚纳闽,MT4|MT5,true,true,监管注册表/官网,https://paipaifx.com/b/tickmill.html
-markets-com,Markets.com,Finalto (Markets.com) Ltd,塞浦路斯,零售CFD,T1,8.15,A,9.1,5.0,9.2,8.25,10.0,7.0,,3,4,塞浦路斯|英国|澳大利亚|南非,MT4|MT5|自有平台|自有,false,true,行业目录 + 官网披露,https://paipaifx.com/b/markets-com.html
-trade-nation,Trade Nation,Trade Nation Financial UK Ltd,英国,零售CFD,T1,8.15,A,9.1,5.0,9.2,8.25,10.0,7.0,,3,4,英国|澳大利亚|南非|巴哈马,MT4|MT5|自有平台|自有,false,true,行业目录 + 官网披露,https://paipaifx.com/b/trade-nation.html
-atfx,ATFX,ATFX Global Markets,英国/阿联酋,零售CFD,T1,8.08,A,8.9,5.0,9.2,8.25,10.0,7.0,,2,4,英国|塞浦路斯|南非|阿联酋,MT4|MT5|自有平台|自有,false,true,行业目录 + 官网披露,https://paipaifx.com/b/atfx.html
-ebc-financial-group,EBC Financial Group,EBC Financial Group (UK) Ltd,英国,零售CFD,T1,8.04,A,8.8,5.0,9.2,8.25,10.0,7.0,,2,4,英国|澳大利亚|塞浦路斯|塞舌尔,MT4|MT5|自有平台|自有,false,true,行业目录 + 官网披露,https://paipaifx.com/b/ebc-financial-group.html
-admirals,Admirals,Admirals Group AS,爱沙尼亚,零售CFD,T1,8.03,A,9.1,5.0,9.2,5.0,10.0,10.0,,2,4,英国|澳大利亚|塞浦路斯|爱沙尼亚,MT4|MT5|Admirals,true,true,监管注册表/官网,https://paipaifx.com/b/admirals.html
-eightcap,Eightcap,Eightcap Pty Ltd,澳大利亚,零售CFD,T1,8.03,A,9.1,5.0,9.2,5.0,10.0,10.0,,2,4,澳大利亚|英国|塞浦路斯|巴哈马,MT4|MT5|TV,true,true,监管注册表/官网,https://paipaifx.com/b/eightcap.html
-hycm,HYCM,HYCM Ltd,英国,零售CFD,T1,7.97,BBB,8.6,5.0,9.2,8.25,10.0,7.0,,1,4,英国|塞浦路斯|阿联酋迪拜|毛里求斯,MT4|MT5|自有平台|自有,false,true,行业目录 + 官网披露,https://paipaifx.com/b/hycm.html
-plus500,Plus500,Plus500 Ltd,以色列（伦敦上市）,零售CFD,T1,7.86,BBB,9.1,5.0,9.2,3.25,10.0,10.0,,3,4,英国|塞浦路斯|澳大利亚|以色列,自有平台,true,true,监管注册表/官网,https://paipaifx.com/b/plus500.html
-fxopen,FXOpen,FXOpen Ltd,英国,零售CFD,T1,7.84,BBB,8.8,4.0,9.2,8.25,10.0,7.0,,2,3,英国|澳大利亚|塞浦路斯,MT4|MT5|自有平台|自有,false,true,行业目录 + 官网披露,https://paipaifx.com/b/fxopen.html
-fxpro,FXPro,FxPro Group Ltd,塞浦路斯,零售CFD,T2,7.79,BBB,6.4,6.0,9.2,10.0,10.0,10.0,,2,5,塞浦路斯|英国|南非|巴哈马|毛里求斯,MT4|MT5|cTrader|自有平台,true,true,监管注册表/官网,https://paipaifx.com/b/fxpro.html
-axi,Axi,AxiCorp Financial Services Pty Ltd,澳大利亚,零售CFD,T1,7.73,BBB,8.8,4.0,9.2,5.0,10.0,10.0,,2,3,英国|澳大利亚|阿联酋迪拜,MT4|MT5,true,true,监管注册表/官网,https://paipaifx.com/b/axi.html
-oanda,OANDA,OANDA Global Markets,美国,零售CFD,T1,7.72,BBB,9.5,6.0,7.2,2.5,10.0,10.0,,2,6,美国|英国|澳大利亚|加拿大|日本,MT4|OANDA Trade,true,true,监管注册表/官网,https://paipaifx.com/b/oanda.html
-tradestation,TradeStation,TradeStation Group,美国,零售CFD,T1,7.69,BBB,9.5,2.0,9.2,8.25,10.0,7.0,,0,4,美国,MT4|MT5|自有平台|自有,false,true,行业目录 + 官网披露,https://paipaifx.com/b/tradestation.html
-infinox,INFINOX,INFINOX Capital Ltd,英国,零售CFD,T1,7.67,BBB,8.3,4.0,9.2,8.25,10.0,7.0,,1,3,英国|巴哈马|毛里求斯,MT4|MT5|自有平台|自有,false,true,行业目录 + 官网披露,https://paipaifx.com/b/infinox.html
-tiomarkets,TIOmarkets,TIO Markets Ltd,英国,零售CFD,T1,7.67,BBB,8.3,4.0,9.2,8.25,10.0,7.0,,1,3,英国|塞浦路斯|毛里求斯,MT4|MT5|自有平台|自有,false,true,行业目录 + 官网披露,https://paipaifx.com/b/tiomarkets.html
-triomarkets,TrioMarkets,TrioMarkets Ltd,英国,零售CFD,T1,7.67,BBB,8.3,4.0,9.2,8.25,10.0,7.0,,0,3,英国|塞浦路斯|圣文森特,MT4|MT5|自有平台|自有,false,true,行业目录 + 官网披露,https://paipaifx.com/b/triomarkets.html
-amana-capital,Amana Capital,Amana Capital Ltd,阿联酋,零售CFD,T1,7.66,BBB,8.6,4.0,9.2,5.0,10.0,10.0,,1,3,英国|阿联酋迪拜|塞浦路斯,MT4|MT5,false,true,监管注册表/官网,https://paipaifx.com/b/amana-capital.html
-equiti,Equiti,Equiti Group Ltd,阿联酋,零售CFD,T1,7.66,BBB,8.6,4.0,9.2,5.0,10.0,10.0,,1,3,英国|阿联酋|塞浦路斯,MT4|MT5,false,true,监管注册表/官网,https://paipaifx.com/b/equiti.html
-exness,Exness,Exness (Cy) Ltd,塞浦路斯,零售CFD,T2,7.64,BBB,5.9,7.0,9.2,8.25,10.0,10.0,,2,6,塞浦路斯|南非|肯尼亚|塞舌尔|英属维尔京|毛里求斯,MT4|MT5|自有平台|自有,true,true,监管注册表/官网,https://paipaifx.com/b/exness.html
+pepperstone,Pepperstone,Pepperstone Group Ltd,澳大利亚,零售CFD,T1,9.41,AAA,9.9,8.0,9.2,10.0,10.0,10.0,,7,7,英国|澳大利亚|德国|塞浦路斯|阿联酋|肯尼亚|巴哈马,MT4|MT5|cTrader|自有平台|TV,true,true,监管注册表/官网,https://paipaifx.com/b/pepperstone.html
+ig-group,IG Group,IG Group Holdings plc,英国,零售CFD,T1,9.67,AAA,10.0,10.0,9.2,8.25,10.0,10.0,,7,11,英国|德国|瑞士|澳大利亚|新加坡|日本|美国|新西兰|南非|阿联酋|百慕大,MT4|MT5|自有平台|IG自有,true,true,监管注册表/官网,https://paipaifx.com/b/ig-group.html
+cfi-financial,CFI Financial,CFI Financial Group,阿联酋,零售CFD,T1,9.46,AAA,9.4,10.0,9.2,8.25,10.0,10.0,,12,14,英国|塞浦路斯|阿联酋|约旦|黎巴嫩|巴林|南非|埃及|哥伦比亚|阿塞拜疆|巴勒斯坦|毛里求斯|塞舌尔|瓦努阿图,MT4|MT5|自有平台|自有|TV,false,true,监管注册表/官网,https://paipaifx.com/b/cfi-financial.html
+interactive-brokers,Interactive Brokers,"Interactive Brokers Group, Inc.",美国,零售CFD,T1,9.16,AAA,9.5,10.0,10.0,3.25,10.0,10.0,,8,10,美国|英国|爱尔兰|澳大利亚|新加坡|日本|中国香港|加拿大|印度,TWS|IBKR,false,true,监管注册表/官网,https://paipaifx.com/b/interactive-brokers.html
+cmc-markets,CMC Markets,CMC Markets plc,英国,零售CFD,T1,8.95,AA,9.8,8.0,9.2,5.75,10.0,10.0,,7,7,英国|德国|澳大利亚|新加坡|新西兰|加拿大|阿联酋,MT4|自有平台,true,true,监管注册表/官网,https://paipaifx.com/b/cmc-markets.html
+thinkmarkets,ThinkMarkets,TF Global Markets (UK) Ltd,澳大利亚,零售CFD,T1,8.63,AA,9.3,6.0,9.2,8.25,10.0,10.0,,5,5,英国|澳大利亚|日本|南非|塞舌尔,MT4|MT5|自有平台|ThinkTrader,true,true,监管注册表/官网,https://paipaifx.com/b/thinkmarkets.html
+forex-com,FOREX.com,StoneX Group Inc.,美国,零售CFD,T1,9.47,AAA,10.0,9.0,9.2,8.25,10.0,10.0,,6,9,美国|英国|澳大利亚|新加坡|日本|加拿大|塞浦路斯|开曼群岛,MT4|MT5|自有平台|自有,true,true,监管注册表/官网,https://paipaifx.com/b/forex-com.html
+avatrade,AvaTrade,Ava Trade Ltd,塞浦路斯,零售CFD,T1,9.35,AAA,10.0,10.0,9.2,5.0,10.0,10.0,,9,9,爱尔兰|澳大利亚|日本|以色列|塞浦路斯|南非|阿联酋|英属维尔京|肯尼亚,MT4|MT5|AvaTradeGo,true,true,监管注册表/官网,https://paipaifx.com/b/avatrade.html
+activtrades,ActivTrades,ActivTrades plc,英国,零售CFD,T1,8.38,A,8.6,6.0,9.2,8.25,10.0,10.0,,4,5,英国|葡萄牙|阿联酋|毛里求斯|巴哈马,MT4|MT5|自有平台|ActivTrader,false,true,监管注册表/官网,https://paipaifx.com/b/activtrades.html
+saxo-bank,Saxo Bank,Saxo Bank A/S,丹麦,零售CFD,T1,8.90,AA,9.8,9.0,9.2,3.25,10.0,10.0,,7,8,丹麦|英国|瑞士|新加坡|日本|中国香港|澳大利亚|意大利,自有平台|SaxoTraderGO|Pro,true,true,监管注册表/官网,https://paipaifx.com/b/saxo-bank.html
+city-index,City Index,StoneX Group Inc.,英国,零售CFD,T1,7.87,BBB,9.0,4.0,9.2,5.75,10.0,10.0,,3,3,英国|澳大利亚|新加坡,MT4|自有平台,false,true,监管注册表/官网,https://paipaifx.com/b/city-index.html
+tickmill,Tickmill,Tickmill Group,塞浦路斯,零售CFD,T1,7.86,BBB,8.6,5.0,9.2,5.0,10.0,10.0,,4,4,英国|塞浦路斯|南非|塞舌尔,MT4|MT5,true,true,监管注册表/官网,https://paipaifx.com/b/tickmill.html
+markets-com,Markets.com,Finalto (Markets.com) Ltd,塞浦路斯,零售CFD,T1,8.35,A,9.1,6.0,9.2,8.25,10.0,7.0,,6,5,英国|澳大利亚|塞浦路斯|南非|英属维尔京,MT4|MT5|自有平台|自有,false,true,行业目录 + 官网披露,https://paipaifx.com/b/markets-com.html
+trade-nation,Trade Nation,Trade Nation Financial UK Ltd,英国,零售CFD,T1,8.55,AA,9.1,7.0,9.2,8.25,10.0,7.0,,6,6,英国|澳大利亚|葡萄牙|南非|巴哈马|塞舌尔,MT4|MT5|自有平台|自有,false,true,行业目录 + 官网披露,https://paipaifx.com/b/trade-nation.html
+atfx,ATFX,ATFX Global Markets,英国/阿联酋,零售CFD,T1,8.92,AA,9.6,8.0,9.2,8.25,10.0,7.0,,7,7,英国|澳大利亚|中国香港|塞浦路斯|南非|毛里求斯|塞舌尔,MT4|MT5|自有平台|自有,false,true,行业目录 + 官网披露,https://paipaifx.com/b/atfx.html
+ebc-financial-group,EBC Financial Group,EBC Financial Group (UK) Ltd,英国,零售CFD,T1,8.15,A,9.1,5.0,9.2,8.25,10.0,7.0,,4,4,英国|澳大利亚|开曼群岛|南非,MT4|MT5|自有平台|自有,false,true,行业目录 + 官网披露,https://paipaifx.com/b/ebc-financial-group.html
+admirals,Admirals,Admirals Group AS,爱沙尼亚,零售CFD,T1,7.86,BBB,8.6,5.0,9.2,5.0,10.0,10.0,,4,4,英国|塞浦路斯|南非|塞舌尔,MT4|MT5|Admirals,true,true,监管注册表/官网,https://paipaifx.com/b/admirals.html
+eightcap,Eightcap,Eightcap Pty Ltd,澳大利亚,零售CFD,T1,8.43,A,9.1,7.0,9.2,5.0,10.0,10.0,,6,6,澳大利亚|英国|塞浦路斯|毛里求斯|巴哈马|塞舌尔,MT4|MT5|TV,true,true,监管注册表/官网,https://paipaifx.com/b/eightcap.html
+hycm,HYCM,HYCM Ltd,英国,零售CFD,T1,8.17,A,8.6,6.0,9.2,8.25,10.0,7.0,,5,5,英国|阿联酋|开曼群岛|百慕大|英属维尔京,MT4|MT5|自有平台|自有,false,true,行业目录 + 官网披露,https://paipaifx.com/b/hycm.html
+plus500,Plus500,Plus500 Ltd,以色列（伦敦上市）,零售CFD,T1,9.17,AAA,10.0,10.0,9.2,3.25,10.0,10.0,,11,13,英国|澳大利亚|新加坡|新西兰|日本|加拿大|塞浦路斯|南非|爱沙尼亚|阿联酋|巴哈马|塞舌尔,自有平台,true,true,监管注册表/官网,https://paipaifx.com/b/plus500.html
+fxopen,FXOpen,FXOpen Ltd,英国,零售CFD,T2,6.22,BB,5.3,2.0,9.2,8.25,10.0,7.0,,1,1,塞浦路斯,MT4|MT5|自有平台|自有,false,true,行业目录 + 官网披露,https://paipaifx.com/b/fxopen.html
+fxpro,FXPro,FxPro Group Ltd,塞浦路斯,零售CFD,T1,8.25,A,8.3,5.0,9.2,10.0,10.0,10.0,,4,4,英国|塞浦路斯|巴哈马|塞舌尔,MT4|MT5|cTrader|自有平台,true,true,监管注册表/官网,https://paipaifx.com/b/fxpro.html
+axi,Axi,AxiCorp Financial Services Pty Ltd,澳大利亚,零售CFD,T1,8.10,A,9.3,5.0,9.2,5.0,10.0,10.0,,4,4,澳大利亚|英国|新西兰|阿联酋,MT4|MT5,true,true,监管注册表/官网,https://paipaifx.com/b/axi.html
+oanda,OANDA,OANDA Global Markets,美国,零售CFD,T1,8.32,A,9.5,9.0,7.2,2.5,10.0,10.0,,6,9,美国|英国|澳大利亚|新加坡|加拿大|日本|波兰|英属维尔京,MT4|OANDA Trade,true,true,监管注册表/官网,https://paipaifx.com/b/oanda.html
+tradestation,TradeStation,TradeStation Group,美国,零售CFD,T1,7.89,BBB,9.5,3.0,9.2,8.25,10.0,7.0,,4,5,美国|英国,MT4|MT5|自有平台|自有,false,true,行业目录 + 官网披露,https://paipaifx.com/b/tradestation.html
+infinox,INFINOX,INFINOX Capital Ltd,英国,零售CFD,T1,7.56,BBB,8.0,4.0,9.2,8.25,10.0,7.0,,3,3,英国|毛里求斯|巴哈马,MT4|MT5|自有平台|自有,false,true,行业目录 + 官网披露,https://paipaifx.com/b/infinox.html
+tiomarkets,TIOmarkets,TIO Markets Ltd,英国,零售CFD,T1,7.56,BBB,8.0,4.0,9.2,8.25,10.0,7.0,,3,3,英国|塞舌尔|科摩罗,MT4|MT5|自有平台|自有,false,true,行业目录 + 官网披露,https://paipaifx.com/b/tiomarkets.html
+triomarkets,TrioMarkets,TrioMarkets Ltd,英国,零售CFD,T2,6.72,BB,5.6,4.0,9.2,8.25,10.0,7.0,,2,3,塞浦路斯|南非|毛里求斯,MT4|MT5|自有平台|自有,false,true,行业目录 + 官网披露,https://paipaifx.com/b/triomarkets.html
+amana-capital,Amana Capital,Amana Capital Ltd,阿联酋,零售CFD,T2,7.11,BBB,5.9,6.0,9.2,5.0,10.0,10.0,,5,5,塞浦路斯|阿联酋|马来西亚|毛里求斯|黎巴嫩,MT4|MT5,false,true,监管注册表/官网,https://paipaifx.com/b/amana-capital.html
+equiti,Equiti,Equiti Group Ltd,阿联酋,零售CFD,T1,8.56,AA,8.9,8.0,9.2,5.0,10.0,10.0,,7,7,英国|阿联酋|塞浦路斯|约旦|肯尼亚|亚美尼亚|塞舌尔,MT4|MT5,false,true,监管注册表/官网,https://paipaifx.com/b/equiti.html
+exness,Exness,Exness (Cy) Ltd,塞浦路斯,零售CFD,T1,9.29,AAA,8.9,10.0,9.2,8.25,10.0,10.0,,9,12,英国|塞浦路斯|南非|肯尼亚|阿联酋|塞舌尔|英属维尔京|毛里求斯|库拉索|约旦|伯利兹|瓦努阿图,MT4|MT5|自有平台|自有,true,true,监管注册表/官网,https://paipaifx.com/b/exness.html
 aetos-capital,Aetos Capital,Aetos Capital Group Pty Ltd,澳大利亚,零售CFD,T1,7.54,BBB,8.5,3.0,9.2,8.25,10.0,7.0,,2,2,澳大利亚|英国,MT4|MT5|自有平台|自有,false,true,行业目录 + 官网披露,https://paipaifx.com/b/aetos-capital.html
-fxcm,FXCM,FXCM Group,英国,零售CFD,T2,7.54,BBB,6.9,6.0,9.2,5.75,10.0,10.0,,4,5,英国|澳大利亚|南非|塞浦路斯|以色列,MT4|自有平台|Trading Station,false,true,监管注册表/官网,https://paipaifx.com/b/fxcm.html
-pu-prime,PU Prime,PU Prime Group,毛里求斯,零售CFD,T2,7.51,BBB,6.1,6.0,9.2,8.25,10.0,10.0,,2,5,澳大利亚|毛里求斯|塞舌尔|南非|阿联酋,MT4|MT5|自有平台|自有,false,true,监管注册表/官网,https://paipaifx.com/b/pu-prime.html
-fp-markets,FP Markets,First Prudential Markets Pty Ltd,澳大利亚,零售CFD,T2,7.48,BBB,6.1,5.0,9.2,10.0,10.0,10.0,,2,4,澳大利亚|塞浦路斯|南非|毛里求斯,MT4|MT5|cTrader|自有平台,false,true,监管注册表/官网,https://paipaifx.com/b/fp-markets.html
-ic-markets,IC Markets,IC Markets Global,澳大利亚,零售CFD,T2,7.48,BBB,6.1,5.0,9.2,10.0,10.0,10.0,,1,4,澳大利亚|塞浦路斯|塞舌尔|巴哈马,MT4|MT5|cTrader|自有平台,true,true,监管注册表/官网,https://paipaifx.com/b/ic-markets.html
-capital-index,Capital Index,Capital Index (UK) Ltd,英国,零售CFD,T1,7.47,BBB,8.3,3.0,9.2,8.25,10.0,7.0,,1,2,英国|巴哈马,MT4|MT5|自有平台|自有,false,true,行业目录 + 官网披露,https://paipaifx.com/b/capital-index.html
-lynx-broker,LYNX Broker,LYNX B.V.,荷兰,零售CFD,T1,7.47,BBB,8.3,3.0,9.2,8.25,10.0,7.0,,0,2,荷兰|英国,MT4|MT5|自有平台|自有,false,true,行业目录 + 官网披露,https://paipaifx.com/b/lynx-broker.html
-purple-trading,Purple Trading,Purple Trading (Lighthouse) Ltd,捷克/塞浦路斯,零售CFD,T1,7.47,BBB,8.3,3.0,9.2,8.25,10.0,7.0,,0,2,塞浦路斯|英国,MT4|MT5|自有平台|自有,false,true,行业目录 + 官网披露,https://paipaifx.com/b/purple-trading.html
+fxcm,FXCM,FXCM Group,英国,零售CFD,T1,8.11,A,9.1,5.0,9.2,5.75,10.0,10.0,,4,4,英国|澳大利亚|塞浦路斯|南非,MT4|自有平台|Trading Station,false,true,监管注册表/官网,https://paipaifx.com/b/fxcm.html
+pu-prime,PU Prime,PU Prime Group,毛里求斯,零售CFD,T1,8.08,A,8.3,5.0,9.2,8.25,10.0,10.0,,4,4,澳大利亚|南非|毛里求斯|塞舌尔,MT4|MT5|自有平台|自有,false,true,监管注册表/官网,https://paipaifx.com/b/pu-prime.html
+fp-markets,FP Markets,First Prudential Markets Pty Ltd,澳大利亚,零售CFD,T1,8.86,AA,8.9,7.0,9.2,10.0,10.0,10.0,,6,6,澳大利亚|塞浦路斯|南非|毛里求斯|塞舌尔|肯尼亚,MT4|MT5|cTrader|自有平台,false,true,监管注册表/官网,https://paipaifx.com/b/fp-markets.html
+ic-markets,IC Markets,IC Markets Global,澳大利亚,零售CFD,T1,8.45,A,8.3,6.0,9.2,10.0,10.0,10.0,,5,5,澳大利亚|塞浦路斯|塞舌尔|巴哈马|肯尼亚,MT4|MT5|cTrader|自有平台,true,true,监管注册表/官网,https://paipaifx.com/b/ic-markets.html
+capital-index,Capital Index,Capital Index (UK) Ltd,英国,零售CFD,T1,7.36,BBB,8.0,3.0,9.2,8.25,10.0,7.0,,2,2,英国|巴哈马,MT4|MT5|自有平台|自有,false,true,行业目录 + 官网披露,https://paipaifx.com/b/capital-index.html
+lynx-broker,LYNX Broker,LYNX B.V.,荷兰,零售CFD,T1,7.34,BBB,8.5,2.0,9.2,8.25,10.0,7.0,,1,2,荷兰,MT4|MT5|自有平台|自有,false,true,行业目录 + 官网披露,https://paipaifx.com/b/lynx-broker.html
+purple-trading,Purple Trading,Purple Trading (Lighthouse) Ltd,捷克/塞浦路斯,零售CFD,T2,6.42,BB,5.3,3.0,9.2,8.25,10.0,7.0,,2,2,塞浦路斯|塞舌尔,MT4|MT5|自有平台|自有,false,true,行业目录 + 官网披露,https://paipaifx.com/b/purple-trading.html
 sfc-buq956,Bullish HK Markets,Bullish HK Markets Limited,中国香港,加密现货,T1,7.32,BBB,8.0,2.0,10.0,0.0,8.5,10.0,plat,1,1,中国香港,,false,true,SFC 公众纪录册,https://paipaifx.com/b/sfc-buq956.html
 sfc-bun619,DFX Labs,DFX Labs Company Limited,中国香港,加密现货,T1,7.32,BBB,8.0,2.0,10.0,0.0,8.5,10.0,plat,1,1,中国香港,,false,true,SFC 公众纪录册,https://paipaifx.com/b/sfc-bun619.html
 sfc-but670,EXIO,EXIO Limited,中国香港,加密现货,T1,7.32,BBB,8.0,2.0,10.0,0.0,8.5,10.0,plat,1,1,中国香港,,false,true,SFC 公众纪录册,https://paipaifx.com/b/sfc-but670.html
@@ -51,82 +51,82 @@ sfc-buy578,獵豹交易(香港)有限公司,Panthertrade (Hong Kong) Limited,中
 sfc-bua970,雲賬戶大灣區科技(香港)有限公司,"Accumulus GBA Technology (Hongkong) Co., Limited",中国香港,加密现货,T1,7.32,BBB,8.0,2.0,10.0,0.0,8.5,10.0,plat,1,1,中国香港,,false,true,SFC 公众纪录册,https://paipaifx.com/b/sfc-bua970.html
 sfc-bpo721,香港數字資產交易集團有限公司,Hong Kong Digital Asset EX Limited,中国香港,加密现货,T1,7.32,BBB,8.0,2.0,10.0,0.0,8.5,10.0,plat,1,1,中国香港,,false,true,SFC 公众纪录册,https://paipaifx.com/b/sfc-bpo721.html
 sfc-bpw549,香港虛擬資產交易所有限公司,Hong Kong Virtual Asset Exchange Limited,中国香港,加密现货,T1,7.32,BBB,8.0,2.0,10.0,0.0,8.5,10.0,plat,1,1,中国香港,,false,true,SFC 公众纪录册,https://paipaifx.com/b/sfc-bpw549.html
-fortrade,Fortrade,Fortrade Ltd,英国,零售CFD,T1,7.27,BBB,8.3,3.0,8.4,5.75,10.0,10.0,,1,2,英国|塞浦路斯,MT4|自有平台|自有,false,true,监管注册表/官网,https://paipaifx.com/b/fortrade.html
-hfm,HFM,HF Markets (Europe) Ltd,塞浦路斯,零售CFD,T2,7.24,BBB,5.9,5.0,9.2,8.25,10.0,10.0,,2,4,塞浦路斯|南非|塞舌尔|肯尼亚,MT4|MT5|自有平台|自有,true,true,监管注册表/官网,https://paipaifx.com/b/hfm.html
-one-financial,One Financial,Axi Financial Services (UK) Ltd,英国,零售CFD,T1,7.23,BBB,8.0,2,10.0,5.25,10.0,10.0,,1,1,英国,MT4|MT5,false,true,监管注册表/官网,https://paipaifx.com/b/one-financial.html
-d-prime,D Prime,D Prime Group,澳大利亚,零售CFD,T2,7.19,BBB,5.8,6.0,9.2,8.25,10.0,7.0,,1,5,澳大利亚|毛里求斯|瓦努阿图|塞舌尔|马来西亚纳闽,MT4|MT5|自有平台|自有,false,true,行业目录 + 官网披露,https://paipaifx.com/b/d-prime.html
-central-tanshi-fx,Central Tanshi FX,Central Tanshi Co.,日本,零售CFD,T1,7.16,BBB,8.0,2.0,9.2,8.25,10.0,7.0,,0,1,日本,MT4|MT5|自有平台|自有,false,true,行业目录 + 官网披露,https://paipaifx.com/b/central-tanshi-fx.html
-core-spreads,Core Spreads,Core Spreads Ltd,英国,零售CFD,T1,7.16,BBB,8.0,2.0,9.2,8.25,10.0,7.0,,1,1,英国,MT4|MT5|自有平台|自有,false,true,行业目录 + 官网披露,https://paipaifx.com/b/core-spreads.html
-fxflat,FXFlat,FXFlat Bank AG,德国,零售CFD,T1,7.16,BBB,8.0,2.0,9.2,8.25,10.0,7.0,,0,1,德国,MT4|MT5|自有平台|自有,false,true,行业目录 + 官网披露,https://paipaifx.com/b/fxflat.html
-fxtf,FXTF,FXTF Inc.,日本,零售CFD,T1,7.16,BBB,8.0,2.0,9.2,8.25,10.0,7.0,,0,1,日本,MT4|MT5|自有平台|自有,false,true,行业目录 + 官网披露,https://paipaifx.com/b/fxtf.html
-intertrader,Intertrader,Intertrader Ltd,英国,零售CFD,T1,7.16,BBB,8.0,2.0,9.2,8.25,10.0,7.0,,1,1,英国,MT4|MT5|自有平台|自有,false,true,行业目录 + 官网披露,https://paipaifx.com/b/intertrader.html
-invast-securities,Invast Securities,Invast Securities Co.,日本,零售CFD,T1,7.16,BBB,8.0,2.0,9.2,8.25,10.0,7.0,,0,1,日本,MT4|MT5|自有平台|自有,false,true,行业目录 + 官网披露,https://paipaifx.com/b/invast-securities.html
-matsui-fx,Matsui FX,Matsui Securities,日本,零售CFD,T1,7.16,BBB,8.0,2.0,9.2,8.25,10.0,7.0,,0,1,日本,MT4|MT5|自有平台|自有,false,true,行业目录 + 官网披露,https://paipaifx.com/b/matsui-fx.html
-monex,Monex,Monex Inc.,日本,零售CFD,T1,7.16,BBB,8.0,2.0,9.2,8.25,10.0,7.0,,0,1,日本,MT4|MT5|自有平台|自有,false,true,行业目录 + 官网披露,https://paipaifx.com/b/monex.html
-money-square-japan,Money Square Japan,Money Square Japan Inc.,日本,零售CFD,T1,7.16,BBB,8.0,2.0,9.2,8.25,10.0,7.0,,0,1,日本,MT4|MT5|自有平台|自有,false,true,行业目录 + 官网披露,https://paipaifx.com/b/money-square-japan.html
+fortrade,Fortrade,Fortrade Ltd,英国,零售CFD,T1,8.83,AA,9.9,8.0,8.4,5.75,10.0,10.0,,7,7,英国|澳大利亚|加拿大|塞浦路斯|马耳他|阿联酋|毛里求斯,MT4|自有平台|自有,false,true,监管注册表/官网,https://paipaifx.com/b/fortrade.html
+hfm,HFM,HF Markets (Europe) Ltd,塞浦路斯,零售CFD,T1,8.89,AA,8.9,8.0,9.2,8.25,10.0,10.0,,7,7,英国|塞浦路斯|南非|肯尼亚|阿联酋|塞舌尔|毛里求斯,MT4|MT5|自有平台|自有,true,true,监管注册表/官网,https://paipaifx.com/b/hfm.html
+one-financial,One Financial,Axi Financial Services (UK) Ltd,英国,零售CFD,T1,7.84,BBB,8.6,4.0,10.0,5.25,10.0,10.0,,3,3,英国|南非|阿联酋,MT4|MT5,false,true,监管注册表/官网,https://paipaifx.com/b/one-financial.html
+d-prime,D Prime,D Prime Group,澳大利亚,零售CFD,T3,5.64,B,2.5,4.0,9.2,8.25,10.0,7.0,,3,3,毛里求斯|瓦努阿图|塞舌尔,MT4|MT5|自有平台|自有,false,true,行业目录 + 官网披露,https://paipaifx.com/b/d-prime.html
+central-tanshi-fx,Central Tanshi FX,Central Tanshi Co.,日本,零售CFD,T1,7.16,BBB,8.0,2.0,9.2,8.25,10.0,7.0,,1,1,日本,MT4|MT5|自有平台|自有,false,true,行业目录 + 官网披露,https://paipaifx.com/b/central-tanshi-fx.html
+core-spreads,Core Spreads,Core Spreads Ltd,英国,零售CFD,T1,8.24,A,8.8,6.0,9.2,8.25,10.0,7.0,,5,5,英国|澳大利亚|南非|巴哈马|塞舌尔,MT4|MT5|自有平台|自有,false,true,行业目录 + 官网披露,https://paipaifx.com/b/core-spreads.html
+fxflat,FXFlat,FXFlat Bank AG,德国,零售CFD,T1,7.16,BBB,8.0,2.0,9.2,8.25,10.0,7.0,,1,1,德国,MT4|MT5|自有平台|自有,false,true,行业目录 + 官网披露,https://paipaifx.com/b/fxflat.html
+fxtf,FXTF,FXTF Inc.,日本,零售CFD,T1,7.54,BBB,8.5,3.0,9.2,8.25,10.0,7.0,,1,2,日本,MT4|MT5|自有平台|自有,false,true,行业目录 + 官网披露,https://paipaifx.com/b/fxtf.html
+intertrader,Intertrader,Intertrader Ltd,英国,零售CFD,T2,6.42,BB,5.3,3.0,9.2,8.25,10.0,7.0,,1,2,直布罗陀|毛里求斯,MT4|MT5|自有平台|自有,false,true,行业目录 + 官网披露,https://paipaifx.com/b/intertrader.html
+invast-securities,Invast Securities,Invast Securities Co.,日本,零售CFD,T1,7.16,BBB,8.0,2.0,9.2,8.25,10.0,7.0,,1,1,日本,MT4|MT5|自有平台|自有,false,true,行业目录 + 官网披露,https://paipaifx.com/b/invast-securities.html
+matsui-fx,Matsui FX,Matsui Securities,日本,零售CFD,T1,7.16,BBB,8.0,2.0,9.2,8.25,10.0,7.0,,1,1,日本,MT4|MT5|自有平台|自有,false,true,行业目录 + 官网披露,https://paipaifx.com/b/matsui-fx.html
+monex,Monex,Monex Inc.,日本,零售CFD,T1,7.16,BBB,8.0,2.0,9.2,8.25,10.0,7.0,,1,1,日本,MT4|MT5|自有平台|自有,false,true,行业目录 + 官网披露,https://paipaifx.com/b/monex.html
+money-square-japan,Money Square Japan,Money Square Japan Inc.,日本,零售CFD,T1,7.16,BBB,8.0,2.0,9.2,8.25,10.0,7.0,,1,1,日本,MT4|MT5|自有平台|自有,false,true,行业目录 + 官网披露,https://paipaifx.com/b/money-square-japan.html
 qtrade,Qtrade,Qtrade Direct Investing,加拿大,零售CFD,T1,7.16,BBB,8.0,2.0,9.2,8.25,10.0,7.0,,0,1,加拿大,MT4|MT5|自有平台|自有,false,true,行业目录 + 官网披露,https://paipaifx.com/b/qtrade.html
 questrade,Questrade,Questrade Inc.,加拿大,零售CFD,T1,7.16,BBB,8.0,2.0,9.2,8.25,10.0,7.0,,0,1,加拿大,MT4|MT5|自有平台|自有,false,true,行业目录 + 官网披露,https://paipaifx.com/b/questrade.html
-trade-locker,Trade Locker,Trade Locker Ltd,英国,零售CFD,T1,7.16,BBB,8.0,2.0,9.2,8.25,10.0,7.0,,0,1,英国,MT4|MT5|自有平台|自有,false,true,行业目录 + 官网披露,https://paipaifx.com/b/trade-locker.html
-traders-holdings,Traders Holdings,Traders Holdings Co.,日本,零售CFD,T1,7.16,BBB,8.0,2.0,9.2,8.25,10.0,7.0,,0,1,日本,MT4|MT5|自有平台|自有,false,true,行业目录 + 官网披露,https://paipaifx.com/b/traders-holdings.html
+trade-locker,Trade Locker,Trade Locker Ltd,英国,零售CFD,T3,4.41,C,1.0,0.5,9.2,8.25,10.0,7.0,,0,0,,MT4|MT5|自有平台|自有,false,true,行业目录 + 官网披露,https://paipaifx.com/b/trade-locker.html
+traders-holdings,Traders Holdings,Traders Holdings Co.,日本,零售CFD,T1,7.16,BBB,8.0,2.0,9.2,8.25,10.0,7.0,,1,1,日本,MT4|MT5|自有平台|自有,false,true,行业目录 + 官网披露,https://paipaifx.com/b/traders-holdings.html
 lcg,LCG,London Capital Group,英国,零售CFD,T1,7.12,BBB,8.0,2.0,9.2,5.75,10.0,10.0,,1,1,英国,MT4|自有平台|自有,false,true,监管注册表/官网,https://paipaifx.com/b/lcg.html
-ovalx,OvalX,OvalX Limited,英国,零售CFD,T1,7.12,BBB,8.0,2.0,9.2,5.75,10.0,10.0,,0,1,英国,MT4|自有平台|自有,false,true,监管注册表/官网,https://paipaifx.com/b/ovalx.html
-xs-com,XS.com,XS Ltd,塞浦路斯/塞舌尔,零售CFD,T2,7.10,BBB,6.1,5.0,9.2,8.25,10.0,7.0,,1,4,塞浦路斯|巴哈马|塞舌尔|澳大利亚,MT4|MT5|自有平台|自有,false,true,行业目录 + 官网披露,https://paipaifx.com/b/xs-com.html
-gtcfx,GTCFX,GTC Global Trading,阿联酋/瓦努阿图,零售CFD,T2,7.06,BBB,6.0,5.0,9.2,8.25,10.0,7.0,,2,4,瓦努阿图|未标明辖区|英国|澳大利亚,MT4|MT5|自有平台|自有,false,true,行业目录 + 官网披露,https://paipaifx.com/b/gtcfx.html
-easymarkets,easyMarkets,easyMarkets Group,塞浦路斯,零售CFD,T2,7.00,BBB,5.8,4.0,9.2,8.25,10.0,10.0,,2,3,塞浦路斯|澳大利亚|塞舌尔,MT4|MT5|自有平台|自有,false,true,监管注册表/官网,https://paipaifx.com/b/easymarkets.html
-vantage,Vantage,Vantage Global Prime Pty Ltd,澳大利亚,零售CFD,T2,7.00,BBB,5.8,4.0,9.2,8.25,10.0,10.0,,3,3,澳大利亚|南非|开曼群岛,MT4|MT5|自有平台|自有,true,true,监管注册表/官网,https://paipaifx.com/b/vantage.html
-iux-markets,IUX Markets,IUX Markets (MU) Ltd,毛里求斯,零售CFD,T2,6.99,BB,5.8,5.0,9.2,8.25,10.0,7.0,,1,4,毛里求斯|南非|澳大利亚|圣文森特,MT4|MT5|自有平台|自有,false,true,行业目录 + 官网披露,https://paipaifx.com/b/iux-markets.html
-oneroyal,OneRoyal,Royal Financial Trading (CY) Ltd,塞浦路斯/澳大利亚,零售CFD,T2,6.99,BB,5.8,5.0,9.2,8.25,10.0,7.0,,3,4,塞浦路斯|澳大利亚|圣文森特|瓦努阿图,MT4|MT5|自有平台|自有,false,true,监管注册表/官网,https://paipaifx.com/b/oneroyal.html
-deriv,Deriv,Deriv Group,马耳他,零售CFD,T2,6.96,BB,5.6,7.0,9.2,2.5,10.0,10.0,,0,6,马耳他|英属维尔京|瓦努阿图|毛里求斯|开曼群岛|马来西亚纳闽,MT5|Deriv平台,false,true,监管注册表/官网,https://paipaifx.com/b/deriv.html
+ovalx,OvalX,OvalX Limited,英国,零售CFD,T1,7.12,BBB,8.0,2.0,9.2,5.75,10.0,10.0,,1,1,英国,MT4|自有平台|自有,false,true,监管注册表/官网,https://paipaifx.com/b/ovalx.html
+xs-com,XS.com,XS Ltd,塞浦路斯/塞舌尔,零售CFD,T1,8.88,AA,8.9,9.0,9.2,8.25,10.0,7.0,,8,8,澳大利亚|塞浦路斯|南非|阿联酋|塞舌尔|纳闽|毛里求斯|科威特,MT4|MT5|自有平台|自有,false,true,行业目录 + 官网披露,https://paipaifx.com/b/xs-com.html
+gtcfx,GTCFX,GTC Global Trading,阿联酋/瓦努阿图,零售CFD,T1,9.15,AAA,9.1,10.0,9.2,8.25,10.0,7.0,,9,9,英国|澳大利亚|阿联酋|南非|毛里求斯|瓦努阿图|科摩罗|柬埔寨,MT4|MT5|自有平台|自有,false,true,行业目录 + 官网披露,https://paipaifx.com/b/gtcfx.html
+easymarkets,easyMarkets,easyMarkets Group,塞浦路斯,零售CFD,T1,8.38,A,8.6,6.0,9.2,8.25,10.0,10.0,,5,5,澳大利亚|塞浦路斯|南非|塞舌尔|英属维尔京,MT4|MT5|自有平台|自有,false,true,监管注册表/官网,https://paipaifx.com/b/easymarkets.html
+vantage,Vantage,Vantage Global Prime Pty Ltd,澳大利亚,零售CFD,T1,8.76,AA,9.1,7.0,9.2,8.25,10.0,10.0,,6,6,英国|澳大利亚|开曼群岛|南非|毛里求斯|瓦努阿图,MT4|MT5|自有平台|自有,true,true,监管注册表/官网,https://paipaifx.com/b/vantage.html
+iux-markets,IUX Markets,IUX Markets (MU) Ltd,毛里求斯,零售CFD,T1,7.67,BBB,8.3,4.0,9.2,8.25,10.0,7.0,,3,3,澳大利亚|南非|毛里求斯,MT4|MT5|自有平台|自有,false,true,行业目录 + 官网披露,https://paipaifx.com/b/iux-markets.html
+oneroyal,OneRoyal,Royal Financial Trading (CY) Ltd,塞浦路斯/澳大利亚,零售CFD,T1,7.67,BBB,8.3,4.0,9.2,8.25,10.0,7.0,,3,3,澳大利亚|塞浦路斯|瓦努阿图,MT4|MT5|自有平台|自有,false,true,监管注册表/官网,https://paipaifx.com/b/oneroyal.html
+deriv,Deriv,Deriv Group,马耳他,零售CFD,T2,6.96,BB,5.6,7.0,9.2,2.5,10.0,10.0,,1,6,马耳他|英属维尔京|开曼群岛|毛里求斯|瓦努阿图|纳闽,MT5|Deriv平台,false,true,监管注册表/官网,https://paipaifx.com/b/deriv.html
 phillip-cfd,Phillip CFD,Phillip Securities Pte Ltd,新加坡,零售CFD,T1,6.96,BB,8.0,2.0,8.4,5.75,10.0,10.0,,0,1,新加坡,MT5|自有平台|自有,false,true,监管注册表/官网,https://paipaifx.com/b/phillip-cfd.html
-xtb,XTB,XTB S.A.,波兰,零售CFD,T2,6.91,BB,6.4,5.0,9.2,3.25,10.0,10.0,,2,4,波兰|英国|塞浦路斯|南非,自有平台|xStation,true,true,监管注册表/官网,https://paipaifx.com/b/xtb.html
-trade-com,Trade.com,Trade.com Markets Ltd,塞浦路斯,零售CFD,T2,6.90,BB,6.1,4.0,9.2,8.25,10.0,7.0,,2,3,塞浦路斯|英国|南非,MT4|MT5|自有平台|自有,false,true,行业目录 + 官网披露,https://paipaifx.com/b/trade-com.html
-trive,Trive,Trive Financial Services,澳大利亚/南非,零售CFD,T2,6.90,BB,6.1,4.0,9.2,8.25,10.0,7.0,,2,3,澳大利亚|南非|塞浦路斯,MT4|MT5|自有平台|自有,false,true,行业目录 + 官网披露,https://paipaifx.com/b/trive.html
-hantec-markets,Hantec Markets,Hantec Markets Ltd,英国,零售CFD,T1,6.89,BB,8.0,2.0,8.4,5.0,10.0,10.0,,1,1,英国,MT4|MT5,false,true,监管注册表/官网,https://paipaifx.com/b/hantec-markets.html
-dukascopy,Dukascopy,Dukascopy Bank SA,瑞士,零售CFD,T1,6.87,BB,8.0,2.0,9.2,3.25,10.0,10.0,,0,1,瑞士,JForex,false,true,监管注册表/官网,https://paipaifx.com/b/dukascopy.html
+xtb,XTB,XTB S.A.,波兰,零售CFD,T1,9.14,AAA,9.9,10.0,9.2,3.25,10.0,10.0,,9,9,英国|波兰|西班牙|塞浦路斯|阿联酋|南非|智利|伯利兹|印尼,自有平台|xStation,true,true,监管注册表/官网,https://paipaifx.com/b/xtb.html
+trade-com,Trade.com,Trade.com Markets Ltd,塞浦路斯,零售CFD,T1,8.22,A,9.3,5.0,9.2,8.25,10.0,7.0,,4,5,美国|英国|塞浦路斯|毛里求斯,MT4|MT5|自有平台|自有,false,true,行业目录 + 官网披露,https://paipaifx.com/b/trade-com.html
+trive,Trive,Trive Financial Services,澳大利亚/南非,零售CFD,T1,9.23,AAA,9.9,9.0,9.2,8.25,10.0,7.0,,7,9,美国|匈牙利|马耳他|土耳其|南非|英属维尔京|毛里求斯|印尼,MT4|MT5|自有平台|自有,false,true,行业目录 + 官网披露,https://paipaifx.com/b/trive.html
+hantec-markets,Hantec Markets,Hantec Markets Ltd,英国,零售CFD,T1,8.06,A,8.5,7.0,8.4,5.0,10.0,10.0,,6,6,英国|澳大利亚|中国香港|毛里求斯|瓦努阿图|塞舌尔,MT4|MT5,false,true,监管注册表/官网,https://paipaifx.com/b/hantec-markets.html
+dukascopy,Dukascopy,Dukascopy Bank SA,瑞士,零售CFD,T1,7.62,BBB,9.0,4.0,9.2,3.25,10.0,10.0,,2,3,瑞士|拉脱维亚|日本,JForex,false,true,监管注册表/官网,https://paipaifx.com/b/dukascopy.html
 mex-exchange,MEX Exchange,MEX Australia Pty Ltd,澳大利亚,机构ECN,T1,6.83,BB,8.0,2,10.0,5.25,5.0,10.0,,1,1,澳大利亚,MT4|MT5,false,true,监管注册表/官网,https://paipaifx.com/b/mex-exchange.html
-roboforex,RoboForex,RoboForex Ltd,伯利兹,零售CFD,T2,6.80,BB,5.3,3.0,9.2,10.0,10.0,10.0,,0,2,塞浦路斯|伯利兹,MT4|MT5|cTrader|自有平台,false,true,监管注册表/官网,https://paipaifx.com/b/roboforex.html
-vt-markets,VT Markets,VT Markets Group,澳大利亚,零售CFD,T2,6.80,BB,5.8,3.0,9.2,8.25,10.0,10.0,,2,2,澳大利亚|南非,MT4|MT5|自有平台|自有,false,true,监管注册表/官网,https://paipaifx.com/b/vt-markets.html
-blackwell-global,Blackwell Global,Blackwell Global Investments,香港/英国,零售CFD,T2,6.79,BB,5.8,4.0,9.2,8.25,10.0,7.0,,1,3,英国|阿联酋迪拜|瓦努阿图,MT4|MT5|自有平台|自有,false,true,行业目录 + 官网披露,https://paipaifx.com/b/blackwell-global.html
-moneta-markets,Moneta Markets,Moneta Markets Ltd,澳大利亚/塞舌尔,零售CFD,T2,6.79,BB,5.8,4.0,9.2,8.25,10.0,7.0,,2,3,澳大利亚|南非|塞舌尔,MT4|MT5|自有平台|自有,false,true,行业目录 + 官网披露,https://paipaifx.com/b/moneta-markets.html
-scope-markets,Scope Markets,Scope Markets Ltd,英国/伯利兹,零售CFD,T2,6.79,BB,5.8,4.0,9.2,8.25,10.0,7.0,,0,3,英国|伯利兹|塞浦路斯,MT4|MT5|自有平台|自有,false,true,行业目录 + 官网披露,https://paipaifx.com/b/scope-markets.html
-go-markets,GO Markets,GO Markets Pty Ltd,澳大利亚,零售CFD,T2,6.78,BB,6.1,4.0,9.2,5.0,10.0,10.0,,1,3,澳大利亚|塞浦路斯|南非,MT4|MT5,false,true,监管注册表/官网,https://paipaifx.com/b/go-markets.html
-xm,XM,XM Group（Trading Point）,塞浦路斯,零售CFD,T2,6.78,BB,6.1,4.0,9.2,5.0,10.0,10.0,,2,3,塞浦路斯|澳大利亚|南非,MT4|MT5,true,true,监管注册表/官网,https://paipaifx.com/b/xm.html
-multibank,MultiBank,MultiBank Group,阿联酋/香港,零售CFD,T2,6.73,BB,5.6,3.0,9.2,8.25,10.0,10.0,,0,2,阿联酋迪拜|阿联酋,MT4|MT5|自有平台|自有,false,true,监管注册表/官网,https://paipaifx.com/b/multibank.html
+roboforex,RoboForex,RoboForex Ltd,伯利兹,零售CFD,T2,6.80,BB,5.3,3.0,9.2,10.0,10.0,10.0,,2,2,塞浦路斯|伯利兹,MT4|MT5|cTrader|自有平台,false,true,监管注册表/官网,https://paipaifx.com/b/roboforex.html
+vt-markets,VT Markets,VT Markets Group,澳大利亚,零售CFD,T1,7.88,BBB,8.3,4.0,9.2,8.25,10.0,10.0,,3,3,澳大利亚|南非|毛里求斯,MT4|MT5|自有平台|自有,false,true,监管注册表/官网,https://paipaifx.com/b/vt-markets.html
+blackwell-global,Blackwell Global,Blackwell Global Investments,香港/英国,零售CFD,T1,7.94,BBB,8.5,5.0,9.2,8.25,10.0,7.0,,4,4,英国|中国香港|巴哈马|毛里求斯,MT4|MT5|自有平台|自有,false,true,行业目录 + 官网披露,https://paipaifx.com/b/blackwell-global.html
+moneta-markets,Moneta Markets,Moneta Markets Ltd,澳大利亚/塞舌尔,零售CFD,T1,7.67,BBB,8.3,4.0,9.2,8.25,10.0,7.0,,3,3,南非|英国|毛里求斯,MT4|MT5|自有平台|自有,false,true,行业目录 + 官网披露,https://paipaifx.com/b/moneta-markets.html
+scope-markets,Scope Markets,Scope Markets Ltd,英国/伯利兹,零售CFD,T2,7.43,BBB,5.9,7.0,9.2,8.25,10.0,7.0,,6,6,塞浦路斯|南非|肯尼亚|伯利兹|毛里求斯|塞舌尔,MT4|MT5|自有平台|自有,false,true,行业目录 + 官网披露,https://paipaifx.com/b/scope-markets.html
+go-markets,GO Markets,GO Markets Pty Ltd,澳大利亚,零售CFD,T1,7.75,BBB,8.3,5.0,9.2,5.0,10.0,10.0,,4,4,澳大利亚|塞浦路斯|毛里求斯|塞舌尔,MT4|MT5,false,true,监管注册表/官网,https://paipaifx.com/b/go-markets.html
+xm,XM,XM Group（Trading Point）,塞浦路斯,零售CFD,T1,8.16,A,8.9,6.0,9.2,5.0,10.0,10.0,,5,5,澳大利亚|塞浦路斯|阿联酋|南非|伯利兹,MT4|MT5,true,true,监管注册表/官网,https://paipaifx.com/b/xm.html
+multibank,MultiBank,MultiBank Group,阿联酋/香港,零售CFD,T1,9.64,AAA,9.9,10.0,9.2,8.25,10.0,10.0,,11,11,澳大利亚|新加坡|德国|塞浦路斯|奥地利|阿联酋|开曼群岛|英属维尔京|毛里求斯|塞舌尔|瓦努阿图,MT4|MT5|自有平台|自有,false,true,监管注册表/官网,https://paipaifx.com/b/multibank.html
 kraken,Kraken,Payward Inc.,美国,加密衍生品,T2,6.71,BB,6.1,4.0,10.0,5.25,8.5,8.0,,1,3,美国（州级）|英国|百慕大,自有平台|FIX/API|API,false,true,公司公开资料,https://paipaifx.com/b/kraken.html
 sfc-aaj160,Barclays Bank PLC,Barclays Bank PLC,中国香港,证券经纪,T1,6.70,BB,8.3,3.0,0.0,0.0,6.0,10.0,prod|plat,1,2,中国香港|卡塔尔,,false,true,SFC 公众纪录册,https://paipaifx.com/b/sfc-aaj160.html
-windsor-brokers,Windsor Brokers,Windsor Brokers Ltd,塞浦路斯,零售CFD,T2,6.70,BB,5.3,5.0,9.2,5.0,10.0,10.0,,0,4,塞浦路斯|英属维尔京|伯利兹|塞舌尔,MT4|MT5,false,true,监管注册表/官网,https://paipaifx.com/b/windsor-brokers.html
-doo-prime,Doo Prime,Doo Prime Group,塞舌尔/澳大利亚,零售CFD,T2,6.69,BB,5.5,4.0,9.2,8.25,10.0,7.0,,1,3,塞舌尔|澳大利亚|毛里求斯,MT4|MT5|自有平台|自有,false,true,行业目录 + 官网披露,https://paipaifx.com/b/doo-prime.html
-startrader,STARTRADER,STARTRADER Ltd,澳大利亚/毛里求斯,零售CFD,T2,6.69,BB,5.5,4.0,9.2,8.25,10.0,7.0,,2,3,澳大利亚|毛里求斯|瓦努阿图,MT4|MT5|自有平台|自有,false,true,行业目录 + 官网披露,https://paipaifx.com/b/startrader.html
-acy-securities,ACY Securities,ACY Capital Australia,澳大利亚,零售CFD,T2,6.67,BB,5.5,2.0,9.2,10.0,10.0,10.0,,1,1,澳大利亚,MT4|MT5|cTrader|自有平台,false,true,监管注册表/官网,https://paipaifx.com/b/acy-securities.html
-blackbull-markets,BlackBull Markets,Black Bull Group Ltd,新西兰,零售CFD,T2,6.67,BB,5.5,2.0,9.2,10.0,10.0,10.0,,0,1,新西兰,MT4|MT5|cTrader|自有平台,false,true,监管注册表/官网,https://paipaifx.com/b/blackbull-markets.html
-anzo-capital,Anzo Capital,Anzo Capital Ltd,英国,零售CFD,T2,6.66,BB,6.0,3.0,9.2,8.25,10.0,7.0,,2,2,英国|澳大利亚,MT4|MT5|自有平台|自有,false,true,行业目录 + 官网披露,https://paipaifx.com/b/anzo-capital.html
-kvb-kunlun,KVB Kunlun,KVB Kunlun Group,新西兰/香港,零售CFD,T2,6.66,BB,6.0,3.0,9.2,8.25,10.0,7.0,,1,2,澳大利亚|新西兰,MT4|MT5|自有平台|自有,false,true,行业目录 + 官网披露,https://paipaifx.com/b/kvb-kunlun.html
-darwinex,Darwinex,Darwinex Ltd,英国,零售CFD,T1,6.64,BB,8.0,2.0,8.4,2.5,10.0,10.0,,1,1,英国,MT4|Darwinex,false,true,监管注册表/官网,https://paipaifx.com/b/darwinex.html
-octa,Octa,Octa Markets Ltd,塞浦路斯,零售CFD,T2,6.63,BB,5.3,3.0,9.2,8.25,10.0,10.0,,0,2,塞浦路斯|塞舌尔,MT4|MT5|自有平台|自有,false,true,监管注册表/官网,https://paipaifx.com/b/octa.html
-fxgt,FXGT,FXGT.com,塞舌尔,零售CFD,T2,6.62,BB,5.3,4.0,9.2,8.25,10.0,7.0,,0,3,塞浦路斯|塞舌尔|瓦努阿图,MT4|MT5|自有平台|自有,false,true,行业目录 + 官网披露,https://paipaifx.com/b/fxgt.html
-m4markets,M4Markets,M4Markets Ltd,塞舌尔,零售CFD,T2,6.62,BB,5.3,4.0,9.2,8.25,10.0,7.0,,0,3,塞浦路斯|塞舌尔|毛里求斯,MT4|MT5|自有平台|自有,false,true,行业目录 + 官网披露,https://paipaifx.com/b/m4markets.html
-afterprime,AfterPrime,AfterPrime Ltd,塞浦路斯,零售CFD,T2,6.59,BB,5.8,3.0,9.2,8.25,10.0,7.0,,1,2,塞浦路斯|澳大利亚,MT4|MT5|自有平台|自有,false,true,行业目录 + 官网披露,https://paipaifx.com/b/afterprime.html
-jfd,JFD,JFD Group Ltd,塞浦路斯,零售CFD,T2,6.59,BB,5.8,3.0,9.2,8.25,10.0,7.0,,0,2,塞浦路斯|英国,MT4|MT5|自有平台|自有,false,true,行业目录 + 官网披露,https://paipaifx.com/b/jfd.html
-quadcode-markets,Quadcode Markets,Quadcode Markets Ltd,塞浦路斯,零售CFD,T2,6.59,BB,5.8,3.0,9.2,8.25,10.0,7.0,,1,2,塞浦路斯|澳大利亚,MT4|MT5|自有平台|自有,false,true,行业目录 + 官网披露,https://paipaifx.com/b/quadcode-markets.html
+windsor-brokers,Windsor Brokers,Windsor Brokers Ltd,塞浦路斯,零售CFD,T2,7.01,BBB,5.6,6.0,9.2,5.0,10.0,10.0,,4,5,塞浦路斯|约旦|肯尼亚|英属维尔京|塞舌尔,MT4|MT5,false,true,监管注册表/官网,https://paipaifx.com/b/windsor-brokers.html
+doo-prime,Doo Prime,Doo Prime Group,塞舌尔/澳大利亚,零售CFD,T3,5.64,B,2.5,4.0,9.2,8.25,10.0,7.0,,3,3,毛里求斯|瓦努阿图|塞舌尔,MT4|MT5|自有平台|自有,false,true,行业目录 + 官网披露,https://paipaifx.com/b/doo-prime.html
+startrader,STARTRADER,STARTRADER Ltd,澳大利亚/毛里求斯,零售CFD,T1,7.87,BBB,8.3,5.0,9.2,8.25,10.0,7.0,,4,4,澳大利亚|南非|毛里求斯|塞舌尔,MT4|MT5|自有平台|自有,false,true,行业目录 + 官网披露,https://paipaifx.com/b/startrader.html
+acy-securities,ACY Securities,ACY Capital Australia,澳大利亚,零售CFD,T1,7.85,BBB,8.3,3.0,9.2,10.0,10.0,10.0,,2,2,澳大利亚|南非,MT4|MT5|cTrader|自有平台,false,true,监管注册表/官网,https://paipaifx.com/b/acy-securities.html
+blackbull-markets,BlackBull Markets,Black Bull Group Ltd,新西兰,零售CFD,T2,6.80,BB,5.3,3.0,9.2,10.0,10.0,10.0,,2,2,新西兰|塞舌尔,MT4|MT5|cTrader|自有平台,false,true,监管注册表/官网,https://paipaifx.com/b/blackbull-markets.html
+anzo-capital,Anzo Capital,Anzo Capital Ltd,英国,零售CFD,T1,7.67,BBB,8.3,4.0,9.2,8.25,10.0,7.0,,3,3,澳大利亚|伯利兹|肯尼亚,MT4|MT5|自有平台|自有,false,true,行业目录 + 官网披露,https://paipaifx.com/b/anzo-capital.html
+kvb-kunlun,KVB Kunlun,KVB Kunlun Group,新西兰/香港,零售CFD,T2,6.42,BB,5.3,3.0,9.2,8.25,10.0,7.0,,4,2,印尼|科摩罗,MT4|MT5|自有平台|自有,false,true,行业目录 + 官网披露,https://paipaifx.com/b/kvb-kunlun.html
+darwinex,Darwinex,Darwinex Ltd,英国,零售CFD,T1,7.21,BBB,8.5,4.0,8.4,2.5,10.0,10.0,,3,3,英国|西班牙|塞舌尔,MT4|Darwinex,false,true,监管注册表/官网,https://paipaifx.com/b/darwinex.html
+octa,Octa,Octa Markets Ltd,塞浦路斯,零售CFD,T2,7.13,BBB,5.6,5.0,9.2,8.25,10.0,10.0,,4,4,塞浦路斯|南非|毛里求斯|科摩罗,MT4|MT5|自有平台|自有,false,true,监管注册表/官网,https://paipaifx.com/b/octa.html
+fxgt,FXGT,FXGT.com,塞舌尔,零售CFD,T2,6.42,BB,5.3,3.0,9.2,8.25,10.0,7.0,,4,2,南非|塞舌尔,MT4|MT5|自有平台|自有,false,true,行业目录 + 官网披露,https://paipaifx.com/b/fxgt.html
+m4markets,M4Markets,M4Markets Ltd,塞舌尔,零售CFD,T2,6.72,BB,5.6,4.0,9.2,8.25,10.0,7.0,,3,3,塞浦路斯|阿联酋|塞舌尔,MT4|MT5|自有平台|自有,false,true,行业目录 + 官网披露,https://paipaifx.com/b/m4markets.html
+afterprime,AfterPrime,AfterPrime Ltd,塞浦路斯,零售CFD,T1,7.36,BBB,8.0,3.0,9.2,8.25,10.0,7.0,,2,2,塞舌尔|澳大利亚,MT4|MT5|自有平台|自有,false,true,行业目录 + 官网披露,https://paipaifx.com/b/afterprime.html
+jfd,JFD,JFD Group Ltd,塞浦路斯,零售CFD,T2,6.22,BB,5.3,2.0,9.2,8.25,10.0,7.0,,1,1,塞浦路斯,MT4|MT5|自有平台|自有,false,true,行业目录 + 官网披露,https://paipaifx.com/b/jfd.html
+quadcode-markets,Quadcode Markets,Quadcode Markets Ltd,塞浦路斯,零售CFD,T1,7.67,BBB,8.3,4.0,9.2,8.25,10.0,7.0,,3,3,澳大利亚|塞浦路斯|巴哈马,MT4|MT5|自有平台|自有,false,true,行业目录 + 官网披露,https://paipaifx.com/b/quadcode-markets.html
 safecap,Safecap,Safecap Investments Ltd,塞浦路斯,零售CFD,T2,6.59,BB,5.6,3,10.0,5.25,10.0,10.0,,2,2,塞浦路斯|南非,自有平台|MT5,false,true,监管注册表/官网,https://paipaifx.com/b/safecap.html
-zfx,ZFX,Zeal Capital Market,英国/塞浦路斯,零售CFD,T2,6.59,BB,5.8,3.0,9.2,8.25,10.0,7.0,,1,2,英国|塞浦路斯,MT4|MT5|自有平台|自有,false,true,行业目录 + 官网披露,https://paipaifx.com/b/zfx.html
-tmgm,TMGM,Trademax Australia Limited,澳大利亚,零售CFD,T2,6.57,BB,5.5,4.0,9.2,5.0,10.0,10.0,,2,3,澳大利亚|瓦努阿图|塞舌尔,MT4|MT5|TV,false,true,监管注册表/官网,https://paipaifx.com/b/tmgm.html
+zfx,ZFX,Zeal Capital Market,英国/塞浦路斯,零售CFD,T1,7.36,BBB,8.0,3.0,9.2,8.25,10.0,7.0,,2,2,英国|塞舌尔,MT4|MT5|自有平台|自有,false,true,行业目录 + 官网披露,https://paipaifx.com/b/zfx.html
+tmgm,TMGM,Trademax Australia Limited,澳大利亚,零售CFD,T1,8.56,AA,8.9,8.0,9.2,5.0,10.0,10.0,,1,7,澳大利亚|新西兰|南非|肯尼亚|毛里求斯|塞舌尔|瓦努阿图,MT4|MT5|TV,false,true,监管注册表/官网,https://paipaifx.com/b/tmgm.html
 lmax-group,LMAX Group,LMAX Ltd,英国,机构ECN,T1,6.56,BB,9.0,4.0,5.6,5.25,5.0,8.0,,1,3,英国|澳大利亚|日本,自有平台|FIX/API|FIX|自有,false,true,公司公开资料,https://paipaifx.com/b/lmax-group.html
-e-trade,E*TRADE,Morgan Stanley,美国,零售CFD,T1,6.55,BB,9.5,2.0,5.6,2.0,10.0,10.0,,0,4,美国,E*TRADE平台,false,true,监管注册表/官网,https://paipaifx.com/b/e-trade.html
-bdswiss,BDSwiss,BDSwiss Holding Ltd,塞浦路斯,零售CFD,T2,6.50,BB,5.3,4.0,9.2,5.0,10.0,10.0,,1,3,塞浦路斯|毛里求斯|塞舌尔,MT4|MT5,false,true,监管注册表/官网,https://paipaifx.com/b/bdswiss.html
-acg-markets,ACG Markets,ACG Markets Ltd,英国,零售CFD,T2,6.49,BB,5.5,3.0,9.2,8.25,10.0,7.0,,0,2,英国|毛里求斯,MT4|MT5|自有平台|自有,false,true,行业目录 + 官网披露,https://paipaifx.com/b/acg-markets.html
-dbg-markets,DBG Markets,DBG Markets Ltd,澳大利亚/毛里求斯,零售CFD,T2,6.49,BB,5.5,3.0,9.2,8.25,10.0,7.0,,1,2,澳大利亚|毛里求斯,MT4|MT5|自有平台|自有,false,true,行业目录 + 官网披露,https://paipaifx.com/b/dbg-markets.html
-doo-financial,Doo Financial,Doo Financial Group,澳大利亚/塞舌尔,零售CFD,T2,6.49,BB,5.5,3.0,9.2,8.25,10.0,7.0,,1,2,澳大利亚|塞舌尔,MT4|MT5|自有平台|自有,false,true,行业目录 + 官网披露,https://paipaifx.com/b/doo-financial.html
+e-trade,E*TRADE,Morgan Stanley,美国,零售CFD,T1,6.38,BB,9.0,2.0,5.6,2.0,10.0,10.0,,2,3,美国,E*TRADE平台,false,true,监管注册表/官网,https://paipaifx.com/b/e-trade.html
+bdswiss,BDSwiss,BDSwiss Holding Ltd,塞浦路斯,零售CFD,T2,6.50,BB,5.3,4.0,9.2,5.0,10.0,10.0,,3,3,毛里求斯|南非|塞舌尔,MT4|MT5,false,true,监管注册表/官网,https://paipaifx.com/b/bdswiss.html
+acg-markets,ACG Markets,ACG Markets Ltd,英国,零售CFD,T3,5.24,B,2.5,2.0,9.2,8.25,10.0,7.0,,1,1,塞舌尔,MT4|MT5|自有平台|自有,false,true,行业目录 + 官网披露,https://paipaifx.com/b/acg-markets.html
+dbg-markets,DBG Markets,DBG Markets Ltd,澳大利亚/毛里求斯,零售CFD,T1,7.47,BBB,8.3,3.0,9.2,8.25,10.0,7.0,,2,2,澳大利亚|南非,MT4|MT5|自有平台|自有,false,true,行业目录 + 官网披露,https://paipaifx.com/b/dbg-markets.html
+doo-financial,Doo Financial,Doo Financial Group,澳大利亚/塞舌尔,零售CFD,T1,7.36,BBB,8.0,3.0,9.2,8.25,10.0,7.0,,1,2,澳大利亚|塞舌尔,MT4|MT5|自有平台|自有,false,true,行业目录 + 官网披露,https://paipaifx.com/b/doo-financial.html
 finalto,Finalto,Finalto (UK) Ltd,英国,机构B2B,T1,6.49,BB,8.8,4.0,5.6,5.25,5.0,8.0,,0,3,英国|澳大利亚|塞浦路斯,自有平台|FIX/API|FIX|自有,false,true,公司公开资料,https://paipaifx.com/b/finalto.html
-fxprimus,FXPrimus,FXPrimus Ltd,澳大利亚/毛里求斯,零售CFD,T2,6.49,BB,5.5,3.0,9.2,8.25,10.0,7.0,,0,2,澳大利亚|毛里求斯,MT4|MT5|自有平台|自有,false,true,行业目录 + 官网披露,https://paipaifx.com/b/fxprimus.html
-titan-fx,Titan FX,Titan FX Ltd,瓦努阿图,零售CFD,T2,6.49,BB,5.5,3.0,9.2,8.25,10.0,7.0,,0,2,瓦努阿图|新西兰,MT4|MT5|自有平台|自有,false,true,行业目录 + 官网披露,https://paipaifx.com/b/titan-fx.html
-skilling,Skilling,Skilling Ltd,塞浦路斯,零售CFD,T2,6.48,BB,5.6,3.0,9.2,5.75,10.0,10.0,,0,2,塞浦路斯|巴哈马,cTrader|自有平台|自有,false,true,监管注册表/官网,https://paipaifx.com/b/skilling.html
-spreadex,Spreadex,Spreadex Ltd,英国,零售CFD,T1,6.47,BB,8.0,2.0,7.2,3.25,10.0,10.0,,1,1,英国,自有平台,false,true,监管注册表/官网,https://paipaifx.com/b/spreadex.html
-charles-schwab,Charles Schwab,Charles Schwab Corp.,美国,零售CFD,T1,6.44,BB,9.5,2.0,4.4,3.25,10.0,10.0,,0,4,美国,Schwab平台,false,true,监管注册表/官网,https://paipaifx.com/b/charles-schwab.html
+fxprimus,FXPrimus,FXPrimus Ltd,澳大利亚/毛里求斯,零售CFD,T2,6.42,BB,5.3,3.0,9.2,8.25,10.0,7.0,,2,2,塞浦路斯|瓦努阿图,MT4|MT5|自有平台|自有,false,true,行业目录 + 官网披露,https://paipaifx.com/b/fxprimus.html
+titan-fx,Titan FX,Titan FX Ltd,瓦努阿图,零售CFD,T3,5.84,B,2.5,5.0,9.2,8.25,10.0,7.0,,0,4,瓦努阿图|毛里求斯|塞舌尔|英属维尔京,MT4|MT5|自有平台|自有,false,true,行业目录 + 官网披露,https://paipaifx.com/b/titan-fx.html
+skilling,Skilling,Skilling Ltd,塞浦路斯,零售CFD,T2,6.38,BB,5.3,3.0,9.2,5.75,10.0,10.0,,2,2,塞浦路斯|塞舌尔,cTrader|自有平台|自有,false,true,监管注册表/官网,https://paipaifx.com/b/skilling.html
+spreadex,Spreadex,Spreadex Ltd,英国,零售CFD,T1,6.47,BB,8.0,2.0,7.2,3.25,10.0,10.0,,2,1,英国,自有平台,false,true,监管注册表/官网,https://paipaifx.com/b/spreadex.html
+charles-schwab,Charles Schwab,Charles Schwab Corp.,美国,零售CFD,T1,6.44,BB,9.5,2.0,4.4,3.25,10.0,10.0,,2,4,美国,Schwab平台,false,true,监管注册表/官网,https://paipaifx.com/b/charles-schwab.html
 oxsecurities,OX Securities,Ox Securities Pty Ltd,澳大利亚,机构ECN,T1,6.43,BB,8.0,2,8,5.25,5.0,10.0,,1,1,澳大利亚,MT4|MT5,false,true,监管注册表/官网,https://paipaifx.com/b/oxsecurities.html
-squaredfinancial,SquaredFinancial,SquaredFinancial,塞浦路斯,零售CFD,T2,6.43,BB,5.3,2.0,9.2,8.25,10.0,10.0,,0,1,塞浦路斯,MT4|MT5|自有平台|自有,false,true,监管注册表/官网,https://paipaifx.com/b/squaredfinancial.html
-iforex,iFOREX,iFOREX Group,塞浦路斯,零售CFD,T2,6.42,BB,5.3,3.0,9.2,8.25,10.0,7.0,,0,2,塞浦路斯|英属维尔京,MT4|MT5|自有平台|自有,false,true,行业目录 + 官网披露,https://paipaifx.com/b/iforex.html
-primexbt,PrimeXBT,PrimeXBT Trading Services,塞舌尔,零售CFD,T2,6.42,BB,5.3,3.0,9.2,8.25,10.0,7.0,,1,2,南非|塞舌尔,MT4|MT5|自有平台|自有,false,true,行业目录 + 官网披露,https://paipaifx.com/b/primexbt.html
+squaredfinancial,SquaredFinancial,SquaredFinancial,塞浦路斯,零售CFD,T2,6.63,BB,5.3,3.0,9.2,8.25,10.0,10.0,,2,2,塞浦路斯|塞舌尔,MT4|MT5|自有平台|自有,false,true,监管注册表/官网,https://paipaifx.com/b/squaredfinancial.html
+iforex,iFOREX,iFOREX Group,塞浦路斯,零售CFD,T2,6.42,BB,5.3,3.0,9.2,8.25,10.0,7.0,,2,2,塞浦路斯|英属维尔京,MT4|MT5|自有平台|自有,false,true,行业目录 + 官网披露,https://paipaifx.com/b/iforex.html
+primexbt,PrimeXBT,PrimeXBT Trading Services,塞舌尔,零售CFD,T2,6.62,BB,5.3,4.0,9.2,8.25,10.0,7.0,,3,3,南非|塞舌尔|毛里求斯,MT4|MT5|自有平台|自有,false,true,行业目录 + 官网披露,https://paipaifx.com/b/primexbt.html
 sfc-abs015,元大證券(香港)有限公司,Yuanta Securities (Hong Kong) Company Limited,中国香港,期货经纪,T1,6.40,BB,8.0,2.0,0.0,0.0,7.2,10.0,prod|plat,1,1,中国香港,,false,true,SFC 公众纪录册,https://paipaifx.com/b/sfc-abs015.html
 sfc-bgd825,浙商國際金融控股有限公司,"Zheshang International Financial Holdings Co., Limited",中国香港,期货经纪,T1,6.40,BB,8.0,2.0,0.0,0.0,7.2,10.0,prod|plat,1,1,中国香港,,false,true,SFC 公众纪录册,https://paipaifx.com/b/sfc-bgd825.html
 sfc-aji614,渣打銀行(香港)有限公司,Standard Chartered Bank (Hong Kong) Limited,中国香港,期货经纪,T1,6.40,BB,8.0,2.0,0.0,0.0,7.2,10.0,prod|plat,1,1,中国香港,,false,true,SFC 公众纪录册,https://paipaifx.com/b/sfc-aji614.html
@@ -134,7 +134,7 @@ sfc-bja907,盈立證券有限公司,uSmart Securities Limited,中国香港,期�
 sfc-aaa137,花旗環球金融亞洲有限公司,Citigroup Global Markets Asia Limited,中国香港,期货经纪,T1,6.40,BB,8.0,2.0,0.0,0.0,7.2,10.0,prod|plat,1,1,中国香港,,false,true,SFC 公众纪录册,https://paipaifx.com/b/sfc-aaa137.html
 sfc-aaa523,香港上海滙豐銀行有限公司,"Hongkong and Shanghai Banking Corporation Limited, The",中国香港,期货经纪,T1,6.40,BB,8.0,2.0,0.0,0.0,7.2,10.0,prod|plat,1,1,中国香港,,false,true,SFC 公众纪录册,https://paipaifx.com/b/sfc-aaa523.html
 advanced-markets,Advanced Markets,Advanced Markets LLC,美国,机构B2B,T1,6.36,BB,9.0,3.0,5.6,5.25,5.0,8.0,,0,3,美国|英国,自有平台|FIX/API|FIX|自有,false,true,公司公开资料,https://paipaifx.com/b/advanced-markets.html
-fxoro,FXORO,MCA Intelifunds Ltd,塞浦路斯,零售CFD,T2,6.36,BB,5.4,3,9.2,5.25,10.0,10.0,,2,2,塞浦路斯|塞舌尔,MT4|MT5,false,true,监管注册表/官网,https://paipaifx.com/b/fxoro.html
+fxoro,FXORO,MCA Intelifunds Ltd,塞浦路斯,零售CFD,T2,6.33,BB,5.3,3.0,9.2,5.25,10.0,10.0,,2,2,塞浦路斯|塞舌尔,MT4|MT5,false,true,监管注册表/官网,https://paipaifx.com/b/fxoro.html
 marex,Marex,Marex Group plc,英国,机构经纪,T1,6.36,BB,9.0,3.0,5.6,5.25,5.0,8.0,,0,3,英国|美国,自有平台|FIX/API|FIX|自有,false,true,公司公开资料,https://paipaifx.com/b/marex.html
 stonex-financial,StoneX Financial,StoneX Financial Ltd,英国/美国,机构经纪,T1,6.36,BB,9.0,3.0,5.6,5.25,5.0,8.0,,1,3,美国|英国,自有平台|FIX/API|FIX|自有,false,true,公司公开资料,https://paipaifx.com/b/stonex-financial.html
 sfc-aaf684,HSBC Global Asset Management (Hong Kong),HSBC Global Asset Management (Hong Kong) Limited,中国香港,期货经纪,T1,6.35,BB,8.0,2.0,0.0,0.0,6.8,10.0,prod|plat,1,1,中国香港,,false,true,SFC 公众纪录册,https://paipaifx.com/b/sfc-aaf684.html
@@ -193,9 +193,9 @@ coinmena,CoinMENA,CoinMENA B.S.C. (c),巴林,加密现货,T2,6.34,BB,5.8,2.0,10.
 cex-luno,Luno,Luno Malaysia Sdn. Bhd.,新加坡,加密现货,T2,6.34,BB,5.8,2.0,10.0,5.25,8.5,10.0,,0,1,马来西亚,自有平台|API,false,true,SC 官方注册册,https://paipaifx.com/b/cex-luno.html
 uphold,Uphold,"Uphold Digital Assets Europe, Unipessoal, Lda",美国,加密现货,T2,6.34,BB,5.8,2.0,10.0,5.25,8.5,10.0,,0,1,葡萄牙,自有平台|API,false,true,监管注册表/官网,https://paipaifx.com/b/uphold.html
 bgc-group,BGC Group,BGC Partners Inc.,美国,交易商间经纪,T1,6.32,BB,9.0,3.0,5.6,5.25,4.5,8.0,,0,3,美国|英国,自有平台|FIX/API|FIX|自有,false,true,公司公开资料,https://paipaifx.com/b/bgc-group.html
-simplefx,SimpleFX,8TECH LTD,毛里求斯,零售CFD,T3,6.32,BB,5.4,3,10.0,3.25,10.0,10.0,,2,2,南非|毛里求斯,自有平台,false,true,监管注册表/官网,https://paipaifx.com/b/simplefx.html
-swissquote,Swissquote,Swissquote Group Holding Ltd,瑞士,零售CFD,T1,6.32,BB,5.0,2.0,9.2,8.25,10.0,10.0,,2,1,卢森堡,MT4|MT5|自有平台,false,true,监管注册表/官网,https://paipaifx.com/b/swissquote.html
-wegolden,WeGolden,WeGolden Group,南非,零售CFD,T2,6.32,BB,5.6,2.0,9.2,8.25,10.0,7.0,,1,2,南非,MT4|MT5|自有平台|自有,false,true,行业目录 + 官网披露,https://paipaifx.com/b/wegolden.html
+simplefx,SimpleFX,8TECH LTD,毛里求斯,零售CFD,T2,6.29,BB,5.3,3.0,10.0,3.25,10.0,10.0,,3,2,毛里求斯|南非,自有平台,false,true,监管注册表/官网,https://paipaifx.com/b/simplefx.html
+swissquote,Swissquote,Swissquote Group Holding Ltd,瑞士,零售CFD,T1,9.67,AAA,10.0,10.0,9.2,8.25,10.0,10.0,,5,9,瑞士|英国|卢森堡|新加坡|中国香港|塞浦路斯|阿联酋|南非|马耳他,MT4|MT5|自有平台,false,true,监管注册表/官网,https://paipaifx.com/b/swissquote.html
+wegolden,WeGolden,WeGolden Group,南非,零售CFD,T2,6.42,BB,5.3,3.0,9.2,8.25,10.0,7.0,,2,2,南非|科摩罗,MT4|MT5|自有平台|自有,false,true,行业目录 + 官网披露,https://paipaifx.com/b/wegolden.html
 sfc-abf168,313資本管理有限公司,313 Capital Management Limited,中国香港,期货经纪,T1,6.31,BB,8.0,2.0,0.0,0.0,6.4,10.0,prod|plat,1,1,中国香港,,false,true,SFC 公众纪录册,https://paipaifx.com/b/sfc-abf168.html
 sfc-ane045,CC SIF Advisory,CC SIF Advisory Limited,中国香港,证券经纪,T1,6.31,BB,8.0,2.0,0.0,0.0,6.4,10.0,prod|plat,1,1,中国香港,,false,true,SFC 公众纪录册,https://paipaifx.com/b/sfc-ane045.html
 sfc-aac212,DBS Bank,DBS Bank Ltd.,中国香港,期货经纪,T1,6.31,BB,8.0,2.0,0.0,0.0,6.4,10.0,prod|plat,1,1,中国香港,,false,true,SFC 公众纪录册,https://paipaifx.com/b/sfc-aac212.html
@@ -320,20 +320,20 @@ sfc-bli059,香港匯金證券有限公司,Hong Kong Huijin Securities Limited,�
 sfc-aad284,馬銀證券(香港)有限公司,MIB Securities (Hong Kong) Limited,中国香港,期货经纪,T1,6.31,BB,8.0,2.0,0.0,0.0,6.4,10.0,prod|plat,1,1,中国香港,,false,true,SFC 公众纪录册,https://paipaifx.com/b/sfc-aad284.html
 sfc-avh546,高原証券有限公司,Pamirs Capital (H.K.) Limited,中国香港,证券经纪,T1,6.31,BB,8.0,2.0,0.0,0.0,6.4,10.0,prod|plat,1,1,中国香港,,false,true,SFC 公众纪录册,https://paipaifx.com/b/sfc-avh546.html
 sfc-bap681,高誠證券有限公司,Crosby Securities Limited,中国香港,证券经纪,T1,6.31,BB,8.0,2.0,0.0,0.0,6.4,10.0,prod|plat,1,1,中国香港,,false,true,SFC 公众纪录册,https://paipaifx.com/b/sfc-bap681.html
-capital-com,Capital.com,Capital Com (UK) Ltd,英国,零售CFD,T1,6.30,BB,5.3,3.0,9.2,5.0,10.0,10.0,,6,2,塞浦路斯|百慕大,TradingView|自有平台,true,true,监管注册表/官网,https://paipaifx.com/b/capital-com.html
-errante,Errante,Errante Trading Ltd,塞浦路斯,零售CFD,T2,6.30,BB,5.3,3.0,9.2,5.0,10.0,10.0,,0,2,塞浦路斯|塞舌尔,MT4|MT5,false,true,监管注册表/官网,https://paipaifx.com/b/errante.html
-fbs,FBS,FBS Markets Inc.,伯利兹,零售CFD,T2,6.30,BB,5.3,3.0,9.2,5.0,10.0,10.0,,1,2,塞浦路斯|伯利兹,MT4|MT5,false,true,监管注册表/官网,https://paipaifx.com/b/fbs.html
-fxtm,FXTM,FXTM Group,塞浦路斯,零售CFD,T2,6.30,BB,5.3,3.0,9.2,5.0,10.0,10.0,,1,2,塞浦路斯|英属维尔京,MT4|MT5,true,true,监管注册表/官网,https://paipaifx.com/b/fxtm.html
-fxview,Fxview,Fxview Group,塞浦路斯,零售CFD,T2,6.30,BB,5.3,3.0,9.2,5.0,10.0,10.0,,0,2,塞浦路斯|毛里求斯,MT4|MT5,false,true,监管注册表/官网,https://paipaifx.com/b/fxview.html
-ironfx,IronFX,IronFX Global,塞浦路斯,零售CFD,T2,6.30,BB,5.3,3.0,9.2,5.0,10.0,10.0,,1,2,塞浦路斯|英属维尔京,MT4|MT5,false,true,监管注册表/官网,https://paipaifx.com/b/ironfx.html
-aims-fx,AIMS FX,AIMS FX Pty Ltd,澳大利亚,零售CFD,T2,6.29,BB,5.5,2.0,9.2,8.25,10.0,7.0,,1,1,澳大利亚,MT4|MT5|自有平台|自有,false,true,行业目录 + 官网披露,https://paipaifx.com/b/aims-fx.html
-aus-global,AUS Global,AUS Global Financial (AU) Pty Ltd,澳大利亚,零售CFD,T2,6.29,BB,5.5,2.0,9.2,8.25,10.0,7.0,,1,1,澳大利亚,MT4|MT5|自有平台|自有,false,true,行业目录 + 官网披露,https://paipaifx.com/b/aus-global.html
-ausprime,Ausprime,AUS PRIME EUROPE LIMITED,澳大利亚,零售CFD,T2,6.29,BB,5.5,2.0,9.2,8.25,10.0,7.0,,1,1,塞浦路斯,MT4|MT5|自有平台|自有,false,true,行业目录 + 官网披露,https://paipaifx.com/b/ausprime.html
-bcr,BCR,Bacera Co Pty Ltd,澳大利亚,零售CFD,T2,6.29,BB,5.5,2.0,9.2,8.25,10.0,7.0,,1,1,澳大利亚,MT4|MT5|自有平台|自有,false,true,行业目录 + 官网披露,https://paipaifx.com/b/bcr.html
-blueberry-markets,Blueberry Markets,Blueberry Markets Pty Ltd,澳大利亚,零售CFD,T2,6.29,BB,5.5,2.0,9.2,8.25,10.0,7.0,,1,1,澳大利亚,MT4|MT5|自有平台|自有,false,true,行业目录 + 官网披露,https://paipaifx.com/b/blueberry-markets.html
-capex,Capex,Key Way Investments Ltd,塞浦路斯,零售CFD,T2,6.29,BB,5.3,2,10.0,5.25,10.0,10.0,,1,1,塞浦路斯,MT5|自有平台,false,true,监管注册表/官网,https://paipaifx.com/b/capex.html
-cjc-markets,CJC Markets,CJC Markets Ltd,新西兰,零售CFD,T2,6.29,BB,5.5,2.0,9.2,8.25,10.0,7.0,,0,1,新西兰,MT4|MT5|自有平台|自有,false,true,行业目录 + 官网披露,https://paipaifx.com/b/cjc-markets.html
-global-prime,Global Prime,Global Prime Pty Ltd,澳大利亚,零售CFD,T2,6.29,BB,5.5,2.0,9.2,8.25,10.0,7.0,,1,1,澳大利亚,MT4|MT5|自有平台|自有,false,true,行业目录 + 官网披露,https://paipaifx.com/b/global-prime.html
+capital-com,Capital.com,Capital Com (UK) Ltd,英国,零售CFD,T1,8.94,AA,9.4,9.0,9.2,5.0,10.0,10.0,,9,8,英国|澳大利亚|塞浦路斯|阿联酋|南非|肯尼亚|百慕大|巴哈马,TradingView|自有平台,true,true,监管注册表/官网,https://paipaifx.com/b/capital-com.html
+errante,Errante,Errante Trading Ltd,塞浦路斯,零售CFD,T2,6.30,BB,5.3,3.0,9.2,5.0,10.0,10.0,,2,2,塞浦路斯|塞舌尔,MT4|MT5,false,true,监管注册表/官网,https://paipaifx.com/b/errante.html
+fbs,FBS,FBS Markets Inc.,伯利兹,零售CFD,T1,7.86,BBB,8.6,5.0,9.2,5.0,10.0,10.0,,2,4,澳大利亚|塞浦路斯|南非|伯利兹,MT4|MT5,false,true,监管注册表/官网,https://paipaifx.com/b/fbs.html
+fxtm,FXTM,FXTM Group,塞浦路斯,零售CFD,T1,7.86,BBB,8.6,5.0,9.2,5.0,10.0,10.0,,4,4,毛里求斯|南非|肯尼亚|英国,MT4|MT5,true,true,监管注册表/官网,https://paipaifx.com/b/fxtm.html
+fxview,Fxview,Fxview Group,塞浦路斯,零售CFD,T2,7.11,BBB,5.9,6.0,9.2,5.0,10.0,10.0,,5,5,塞浦路斯|南非|阿联酋|毛里求斯|科摩罗,MT4|MT5,false,true,监管注册表/官网,https://paipaifx.com/b/fxview.html
+ironfx,IronFX,IronFX Global,塞浦路斯,零售CFD,T1,7.86,BBB,8.6,5.0,9.2,5.0,10.0,10.0,,4,4,英国|塞浦路斯|南非|英属维尔京,MT4|MT5,false,true,监管注册表/官网,https://paipaifx.com/b/ironfx.html
+aims-fx,AIMS FX,AIMS FX Pty Ltd,澳大利亚,零售CFD,T1,7.56,BBB,8.0,4.0,9.2,8.25,10.0,7.0,,2,3,澳大利亚|纳闽|印尼,MT4|MT5|自有平台|自有,false,true,行业目录 + 官网披露,https://paipaifx.com/b/aims-fx.html
+aus-global,AUS Global,AUS Global Financial (AU) Pty Ltd,澳大利亚,零售CFD,T1,8.68,AA,8.9,8.0,9.2,8.25,10.0,7.0,,5,7,澳大利亚|塞浦路斯|南非|阿联酋|毛里求斯|圣文森特|科摩罗,MT4|MT5|自有平台|自有,false,true,行业目录 + 官网披露,https://paipaifx.com/b/aus-global.html
+ausprime,Ausprime,AUS PRIME EUROPE LIMITED,澳大利亚,零售CFD,T2,6.22,BB,5.3,2.0,9.2,8.25,10.0,7.0,,1,1,塞浦路斯,MT4|MT5|自有平台|自有,false,true,行业目录 + 官网披露,https://paipaifx.com/b/ausprime.html
+bcr,BCR,Bacera Co Pty Ltd,澳大利亚,零售CFD,T1,7.36,BBB,8.0,3.0,9.2,8.25,10.0,7.0,,2,2,澳大利亚|英属维尔京,MT4|MT5|自有平台|自有,false,true,行业目录 + 官网披露,https://paipaifx.com/b/bcr.html
+blueberry-markets,Blueberry Markets,Blueberry Markets Pty Ltd,澳大利亚,零售CFD,T1,7.56,BBB,8.0,4.0,9.2,8.25,10.0,7.0,,3,3,澳大利亚|瓦努阿图|毛里求斯,MT4|MT5|自有平台|自有,false,true,行业目录 + 官网披露,https://paipaifx.com/b/blueberry-markets.html
+capex,Capex,Key Way Investments Ltd,塞浦路斯,零售CFD,T1,8.04,A,8.6,5.0,10.0,5.25,10.0,10.0,,4,4,塞浦路斯|阿联酋|南非|塞舌尔,MT5|自有平台,false,true,监管注册表/官网,https://paipaifx.com/b/capex.html
+cjc-markets,CJC Markets,CJC Markets Ltd,新西兰,零售CFD,T2,4.41,C,1.0,0.5,9.2,8.25,10.0,7.0,,0,0,,MT4|MT5|自有平台|自有,false,true,行业目录 + 官网披露,https://paipaifx.com/b/cjc-markets.html
+global-prime,Global Prime,Global Prime Pty Ltd,澳大利亚,零售CFD,T1,7.36,BBB,8.0,3.0,9.2,8.25,10.0,7.0,,1,2,澳大利亚|瓦努阿图,MT4|MT5|自有平台|自有,false,true,行业目录 + 官网披露,https://paipaifx.com/b/global-prime.html
 currenex,Currenex,State Street,美国,电子交易平台,T1,6.27,BB,8.5,3.0,5.6,5.25,6.0,8.0,,0,2,美国|英国,自有平台|FIX/API|FIX|自有,false,true,公司公开资料,https://paipaifx.com/b/currenex.html
 sfc-bqm922,Admiralty Asset Management,Admiralty Asset Management Limited,中国香港,证券经纪,T1,6.26,BB,8.0,2.0,0.0,0.0,6.0,10.0,prod|plat,1,1,中国香港,,false,true,SFC 公众纪录册,https://paipaifx.com/b/sfc-bqm922.html
 sfc-bbx134,All-Stars Investment,All-Stars Investment Limited,中国香港,证券经纪,T1,6.26,BB,8.0,2.0,0.0,0.0,6.0,10.0,prod|plat,1,1,中国香港,,false,true,SFC 公众纪录册,https://paipaifx.com/b/sfc-bbx134.html
@@ -990,13 +990,13 @@ sfc-bos734,鼎鑫(證券)有限公司,Dingxin (Securities) Limited,中国香港,
 sfc-bni791,齊格飛資產管理有限公司,Siegfried Asset Management Limited,中国香港,证券经纪,T1,6.26,BB,8.0,2.0,0.0,0.0,6.0,10.0,prod|plat,1,1,中国香港,,false,true,SFC 公众纪录册,https://paipaifx.com/b/sfc-bni791.html
 sfc-bgm303,龍石資本管理有限公司,Dragonstone Capital Management Limited,中国香港,证券经纪,T1,6.26,BB,8.0,2.0,0.0,0.0,6.0,10.0,prod|plat,1,1,中国香港,,false,true,SFC 公众纪录册,https://paipaifx.com/b/sfc-bgm303.html
 sfc-brt396,龍譽資本有限公司,Dragon Legend Capital Limited,中国香港,证券经纪,T1,6.26,BB,8.0,2.0,0.0,0.0,6.0,10.0,prod|plat,1,1,中国香港,,false,true,SFC 公众纪录册,https://paipaifx.com/b/sfc-brt396.html
-axpm,AXPM,AXEL PRIVATE MARKET PTY LTD（ASIC AFSL 529733 当前持牌主体；2026-11-27 官方登记册核验）,澳大利亚（ASIC 登记地址为阿德莱德；FSCA 另列南非实体）,零售CFD,T2,6.25,BB,5.8,3.0,8.4,8.25,6.0,9.0,,2,2,澳大利亚|南非,MT4|MT5|自有|自有平台,false,true,ASIC Professional Registers Search + FSCA 官方 FSP registry 直接查询（2026-11-27）；产品与平台维度取自 AXPM 官网 axpmprime.com 页面自述（2026-11-27 抓取，HTTP 200；官网域名与持牌主体的对应关系未获官方登记册确认，ASIC 登记官网字段为 No website supplied）,https://paipaifx.com/b/axpm.html
+axpm,AXPM,AXEL PRIVATE MARKET PTY LTD（ASIC AFSL 529733 当前持牌主体；2026-11-27 官方登记册核验）,澳大利亚（ASIC 登记地址为阿德莱德；FSCA 另列南非实体）,零售CFD,T1,7.13,BBB,8.3,3.0,8.4,8.25,6.0,9.0,,2,2,澳大利亚|南非,MT4|MT5|自有|自有平台,false,true,ASIC Professional Registers Search + FSCA 官方 FSP registry 直接查询（2026-11-27）；产品与平台维度取自 AXPM 官网 axpmprime.com 页面自述（2026-11-27 抓取，HTTP 200；官网域名与持牌主体的对应关系未获官方登记册确认，ASIC 登记官网字段为 No website supplied）,https://paipaifx.com/b/axpm.html
 degiro,DEGIRO,flatexDEGIRO Bank AG（荷兰分行）,荷兰,证券经纪,T1,6.23,BB,8.3,3,0.0,3.25,5.6,10.0,prod,0,2,德国|荷兰,自有平台,false,true,监管注册表/官网,https://paipaifx.com/b/degiro.html
-gaitame-com,Gaitame.com,Gaitame Finest,日本,零售CFD,T1,6.23,BB,8.0,2.0,6.0,3.25,10.0,10.0,,0,1,日本,自有平台,false,true,监管注册表/官网,https://paipaifx.com/b/gaitame-com.html
-gmo-click,GMO Click,GMO Financial Holdings,日本,零售CFD,T1,6.23,BB,8.0,2.0,6.0,3.25,10.0,10.0,,0,1,日本,自有平台,false,true,监管注册表/官网,https://paipaifx.com/b/gmo-click.html
-hirose-fx,Hirose FX,Hirose Tusyo,日本,零售CFD,T1,6.23,BB,8.0,2.0,6.0,3.25,10.0,10.0,,0,1,日本,自有平台,false,true,监管注册表/官网,https://paipaifx.com/b/hirose-fx.html
-money-partners,Money Partners,Money Partners Group,日本,零售CFD,T1,6.23,BB,8.0,2.0,6.0,3.25,10.0,10.0,,0,1,日本,自有平台,false,true,监管注册表/官网,https://paipaifx.com/b/money-partners.html
-rakuten-fx,Rakuten FX,Rakuten Securities,日本,零售CFD,T1,6.23,BB,8.0,2.0,6.0,3.25,10.0,10.0,,0,1,日本,自有平台,false,true,监管注册表/官网,https://paipaifx.com/b/rakuten-fx.html
+gaitame-com,Gaitame.com,Gaitame Finest,日本,零售CFD,T1,6.23,BB,8.0,2.0,6.0,3.25,10.0,10.0,,1,1,日本,自有平台,false,true,监管注册表/官网,https://paipaifx.com/b/gaitame-com.html
+gmo-click,GMO Click,GMO Financial Holdings,日本,零售CFD,T1,6.23,BB,8.0,2.0,6.0,3.25,10.0,10.0,,1,1,日本,自有平台,false,true,监管注册表/官网,https://paipaifx.com/b/gmo-click.html
+hirose-fx,Hirose FX,Hirose Tusyo,日本,零售CFD,T1,6.23,BB,8.0,2.0,6.0,3.25,10.0,10.0,,1,1,日本,自有平台,false,true,监管注册表/官网,https://paipaifx.com/b/hirose-fx.html
+money-partners,Money Partners,Money Partners Group,日本,零售CFD,T1,6.23,BB,8.0,2.0,6.0,3.25,10.0,10.0,,1,1,日本,自有平台,false,true,监管注册表/官网,https://paipaifx.com/b/money-partners.html
+rakuten-fx,Rakuten FX,Rakuten Securities,日本,零售CFD,T1,6.23,BB,8.0,2.0,6.0,3.25,10.0,10.0,,1,1,日本,自有平台,false,true,监管注册表/官网,https://paipaifx.com/b/rakuten-fx.html
 sfc-bar474,(以曼睿資本名義經營業務),MCM Asia Limited (trading as MCM Partners),中国香港,证券经纪,T1,6.22,BB,8.0,2.0,0.0,0.0,5.6,10.0,prod|plat,1,1,中国香港,,false,true,SFC 公众纪录册,https://paipaifx.com/b/sfc-bar474.html
 sfc-bxp851,ABN AMRO Clearing Bank N.V.,ABN AMRO Clearing Bank N.V.,中国香港,期货经纪,T1,6.22,BB,8.0,2.0,0.0,0.0,5.6,10.0,prod|plat,1,1,中国香港,,false,true,SFC 公众纪录册,https://paipaifx.com/b/sfc-bxp851.html
 sfc-acu526,ABN AMRO Clearing Hong Kong,ABN AMRO Clearing Hong Kong Limited,中国香港,期货经纪,T1,6.22,BB,8.0,2.0,0.0,0.0,5.6,10.0,prod|plat,1,1,中国香港,,false,true,SFC 公众纪录册,https://paipaifx.com/b/sfc-acu526.html
@@ -1004,10 +1004,10 @@ sfc-bwz002,Adams Street Hong Kong,Adams Street Hong Kong Limited,中国香港,�
 sfc-bnu944,ADV Partners,ADV Partners Limited,中国香港,证券经纪,T1,6.22,BB,8.0,2.0,0.0,0.0,5.6,10.0,prod|plat,1,1,中国香港,,false,true,SFC 公众纪录册,https://paipaifx.com/b/sfc-bnu944.html
 sfc-bwe337,AegisLink Consulting,AegisLink Consulting Limited,中国香港,证券经纪,T1,6.22,BB,8.0,2.0,0.0,0.0,5.6,10.0,prod|plat,1,1,中国香港,,false,true,SFC 公众纪录册,https://paipaifx.com/b/sfc-bwe337.html
 sfc-bwa638,AFT HK Treasury,AFT HK Treasury Limited,中国香港,证券经纪,T1,6.22,BB,8.0,2.0,0.0,0.0,5.6,10.0,prod|plat,1,1,中国香港,,false,true,SFC 公众纪录册,https://paipaifx.com/b/sfc-bwa638.html
-alfa-forex,Alfa-Forex,Alfa Capital Holdings,塞浦路斯,零售CFD,T2,6.22,BB,5.3,2.0,9.2,8.25,10.0,7.0,,0,1,塞浦路斯,MT4|MT5|自有平台|自有,false,true,行业目录 + 官网披露,https://paipaifx.com/b/alfa-forex.html
+alfa-forex,Alfa-Forex,Alfa Capital Holdings,塞浦路斯,零售CFD,T2,6.22,BB,5.3,2.0,9.2,8.25,10.0,7.0,,1,1,俄罗斯,MT4|MT5|自有平台|自有,false,true,行业目录 + 官网披露,https://paipaifx.com/b/alfa-forex.html
 sfc-bou468,Allfunds Hong Kong,Allfunds Hong Kong Limited,中国香港,证券经纪,T1,6.22,BB,8.0,2.0,0.0,0.0,5.6,10.0,prod|plat,1,1,中国香港,,false,true,SFC 公众纪录册,https://paipaifx.com/b/sfc-bou468.html
 sfc-bsw181,Allspring Global Investments (Hong Kong),Allspring Global Investments (Hong Kong) Limited,中国香港,证券经纪,T1,6.22,BB,8.0,2.0,0.0,0.0,5.6,10.0,prod|plat,1,1,中国香港,,false,true,SFC 公众纪录册,https://paipaifx.com/b/sfc-bsw181.html
-amega,Amega,Amega Global Ltd,塞浦路斯,零售CFD,T2,6.22,BB,5.3,2.0,9.2,8.25,10.0,7.0,,0,1,塞浦路斯,MT4|MT5|自有平台|自有,false,true,行业目录 + 官网披露,https://paipaifx.com/b/amega.html
+amega,Amega,Amega Global Ltd,塞浦路斯,零售CFD,T3,5.24,B,2.5,2.0,9.2,8.25,10.0,7.0,,1,1,塞舌尔,MT4|MT5|自有平台|自有,false,true,行业目录 + 官网披露,https://paipaifx.com/b/amega.html
 sfc-atw644,American Century Investment Management (Asia Pacific),American Century Investment Management (Asia Pacific) Limited,中国香港,证券经纪,T1,6.22,BB,8.0,2.0,0.0,0.0,5.6,10.0,prod|plat,1,1,中国香港,,false,true,SFC 公众纪录册,https://paipaifx.com/b/sfc-atw644.html
 sfc-bop619,Ampere Partners,Ampere Partners Limited,中国香港,证券经纪,T1,6.22,BB,8.0,2.0,0.0,0.0,5.6,10.0,prod|plat,1,1,中国香港,,false,true,SFC 公众纪录册,https://paipaifx.com/b/sfc-bop619.html
 sfc-blo833,AngelHub,AngelHub Limited,中国香港,证券经纪,T1,6.22,BB,8.0,2.0,0.0,0.0,5.6,10.0,prod|plat,1,1,中国香港,,false,true,SFC 公众纪录册,https://paipaifx.com/b/sfc-blo833.html
@@ -1016,7 +1016,7 @@ sfc-bqw394,Artisan Partners Hong Kong,Artisan Partners Hong Kong Limited,中国�
 sfc-blv220,Asymmetric Advisors,Asymmetric Advisors Limited,中国香港,证券经纪,T1,6.22,BB,8.0,2.0,0.0,0.0,5.6,10.0,prod|plat,1,1,中国香港,,false,true,SFC 公众纪录册,https://paipaifx.com/b/sfc-blv220.html
 sfc-ahx499,Bank J. Safra Sarasin AG,Bank J. Safra Sarasin AG,中国香港,证券经纪,T1,6.22,BB,8.0,2.0,0.0,0.0,5.6,10.0,prod|plat,1,1,中国香港,,false,true,SFC 公众纪录册,https://paipaifx.com/b/sfc-ahx499.html
 sfc-aig365,"Bank of New York Mellon, The","Bank of New York Mellon, The",中国香港,证券经纪,T1,6.22,BB,8.0,2.0,0.0,0.0,5.6,10.0,prod|plat,1,1,中国香港,,false,true,SFC 公众纪录册,https://paipaifx.com/b/sfc-aig365.html
-banxso,Banxso,Banxso Ltd,南非,零售CFD,T2,6.22,BB,5.3,2.0,9.2,8.25,10.0,7.0,,1,1,南非,MT4|MT5|自有平台|自有,false,true,行业目录 + 官网披露,https://paipaifx.com/b/banxso.html
+banxso,Banxso,Banxso Ltd,南非,零售CFD,T2,4.41,C,1.0,0.5,9.2,8.25,10.0,7.0,,0,0,,MT4|MT5|自有平台|自有,false,true,行业目录 + 官网披露,https://paipaifx.com/b/banxso.html
 sfc-bei198,Barrenjoey Asia,Barrenjoey Asia Limited,中国香港,证券经纪,T1,6.22,BB,8.0,2.0,0.0,0.0,5.6,10.0,prod|plat,1,1,中国香港,,false,true,SFC 公众纪录册,https://paipaifx.com/b/sfc-bei198.html
 sfc-bgi441,BDA Partners (HK),BDA Partners (HK) Limited,中国香港,证券经纪,T1,6.22,BB,8.0,2.0,0.0,0.0,5.6,10.0,prod|plat,1,1,中国香港,,false,true,SFC 公众纪录册,https://paipaifx.com/b/sfc-bgi441.html
 sfc-ads177,BGC Securities (Hong Kong) LLC,BGC Securities (Hong Kong) LLC,中国香港,期货经纪,T1,6.22,BB,8.0,2.0,0.0,0.0,5.6,10.0,prod|plat,1,1,中国香港,,false,true,SFC 公众纪录册,https://paipaifx.com/b/sfc-ads177.html
@@ -1037,7 +1037,7 @@ sfc-bor627,COS-Capital Hong Kong International Co.,COS-Capital Hong Kong Interna
 sfc-arq101,Davidson Kempner Asia,Davidson Kempner Asia Limited,中国香港,证券经纪,T1,6.22,BB,8.0,2.0,0.0,0.0,5.6,10.0,prod|plat,1,1,中国香港,,false,true,SFC 公众纪录册,https://paipaifx.com/b/sfc-arq101.html
 sfc-bow930,DCP Investment Advisors,DCP Investment Advisors Limited,中国香港,证券经纪,T1,6.22,BB,8.0,2.0,0.0,0.0,5.6,10.0,prod|plat,1,1,中国香港,,false,true,SFC 公众纪录册,https://paipaifx.com/b/sfc-bow930.html
 sfc-atn568,De Riva Asia,De Riva Asia Limited,中国香港,期货经纪,T1,6.22,BB,8.0,2.0,0.0,0.0,5.6,10.0,prod|plat,1,1,中国香港,,false,true,SFC 公众纪录册,https://paipaifx.com/b/sfc-atn568.html
-didimax-berjangka,Didimax Berjangka,PT Didimax Bestway Futures,印度尼西亚,零售CFD,T2,6.22,BB,5.3,2.0,9.2,8.25,10.0,7.0,,0,1,印尼,MT4|MT5|自有平台|自有,false,true,行业目录 + 官网披露,https://paipaifx.com/b/didimax-berjangka.html
+didimax-berjangka,Didimax Berjangka,PT Didimax Bestway Futures,印度尼西亚,零售CFD,T3,5.24,B,2.5,2.0,9.2,8.25,10.0,7.0,,2,2,印尼,MT4|MT5|自有平台|自有,false,true,行业目录 + 官网披露,https://paipaifx.com/b/didimax-berjangka.html
 sfc-bve194,DigiFT Tech (Hong Kong),DigiFT Tech (Hong Kong) Limited,中国香港,证券经纪,T1,6.22,BB,8.0,2.0,0.0,0.0,5.6,10.0,prod|plat,1,1,中国香港,,false,true,SFC 公众纪录册,https://paipaifx.com/b/sfc-bve194.html
 sfc-bvb027,Digital Climate Securities HK,Digital Climate Securities HK Limited,中国香港,证券经纪,T1,6.22,BB,8.0,2.0,0.0,0.0,5.6,10.0,prod|plat,1,1,中国香港,,false,true,SFC 公众纪录册,https://paipaifx.com/b/sfc-bvb027.html
 sfc-baz386,Direxion Asia,Direxion Asia Limited,中国香港,证券经纪,T1,6.22,BB,8.0,2.0,0.0,0.0,5.6,10.0,prod|plat,1,1,中国香港,,false,true,SFC 公众纪录册,https://paipaifx.com/b/sfc-baz386.html
@@ -1048,43 +1048,43 @@ sfc-ayv588,DST Investment Management,DST Investment Management Limited,中国香
 sfc-axf752,Dymon Asia Capital (HK),Dymon Asia Capital (HK) Limited,中国香港,证券经纪,T1,6.22,BB,8.0,2.0,0.0,0.0,5.6,10.0,prod|plat,1,1,中国香港,,false,true,SFC 公众纪录册,https://paipaifx.com/b/sfc-axf752.html
 sfc-bpx011,E&P Asia (HK),E&P Asia (HK) Limited,中国香港,证券经纪,T1,6.22,BB,8.0,2.0,0.0,0.0,5.6,10.0,prod|plat,1,1,中国香港,,false,true,SFC 公众纪录册,https://paipaifx.com/b/sfc-bpx011.html
 sfc-aop087,Eclipse Options (HK),Eclipse Options (HK) Limited,中国香港,期货经纪,T1,6.22,BB,8.0,2.0,0.0,0.0,5.6,10.0,prod|plat,1,1,中国香港,,false,true,SFC 公众纪录册,https://paipaifx.com/b/sfc-aop087.html
-evest,Evest,Evest Ltd,塞浦路斯,零售CFD,T2,6.22,BB,5.3,2.0,9.2,8.25,10.0,7.0,,0,1,塞浦路斯,MT4|MT5|自有平台|自有,false,true,行业目录 + 官网披露,https://paipaifx.com/b/evest.html
-finex,Finex,PT Finex Bisnis Solusi,印度尼西亚,零售CFD,T2,6.22,BB,5.3,2.0,9.2,8.25,10.0,7.0,,0,1,印尼,MT4|MT5|自有平台|自有,false,true,行业目录 + 官网披露,https://paipaifx.com/b/finex.html
+evest,Evest,Evest Ltd,塞浦路斯,零售CFD,T2,6.62,BB,5.3,4.0,9.2,8.25,10.0,7.0,,3,3,南非|瓦努阿图|科摩罗,MT4|MT5|自有平台|自有,false,true,行业目录 + 官网披露,https://paipaifx.com/b/evest.html
+finex,Finex,PT Finex Bisnis Solusi,印度尼西亚,零售CFD,T3,5.24,B,2.5,2.0,9.2,8.25,10.0,7.0,,0,2,印尼,MT4|MT5|自有平台|自有,false,true,行业目录 + 官网披露,https://paipaifx.com/b/finex.html
 sfc-bjq859,Flow Traders Hong Kong,Flow Traders Hong Kong Limited,中国香港,期货经纪,T1,6.22,BB,8.0,2.0,0.0,0.0,5.6,10.0,prod|plat,1,1,中国香港,,false,true,SFC 公众纪录册,https://paipaifx.com/b/sfc-bjq859.html
-fondex,Fondex,Fondex Ltd,塞浦路斯,零售CFD,T2,6.22,BB,5.3,2.0,9.2,8.25,10.0,7.0,,0,1,塞浦路斯,MT4|MT5|自有平台|自有,false,true,行业目录 + 官网披露,https://paipaifx.com/b/fondex.html
-foreaxa,Foreaxa,Foreaxa Ltd,塞浦路斯,零售CFD,T2,6.22,BB,5.3,2.0,9.2,8.25,10.0,7.0,,0,1,塞浦路斯,MT4|MT5|自有平台|自有,false,true,行业目录 + 官网披露,https://paipaifx.com/b/foreaxa.html
+fondex,Fondex,Fondex Ltd,塞浦路斯,零售CFD,T2,4.41,C,1.0,0.5,9.2,8.25,10.0,7.0,,0,0,,MT4|MT5|自有平台|自有,false,true,行业目录 + 官网披露,https://paipaifx.com/b/fondex.html
+foreaxa,Foreaxa,Foreaxa Ltd,塞浦路斯,零售CFD,T2,4.41,C,1.0,0.5,9.2,8.25,10.0,7.0,,0,0,,MT4|MT5|自有平台|自有,false,true,行业目录 + 官网披露,https://paipaifx.com/b/foreaxa.html
 sfc-bpt361,Forte Securities (Asia),Forte Securities (Asia) Limited,中国香港,期货经纪,T1,6.22,BB,8.0,2.0,0.0,0.0,5.6,10.0,prod|plat,1,1,中国香港,,false,true,SFC 公众纪录册,https://paipaifx.com/b/sfc-bpt361.html
 sfc-bxb670,Fortress Investment Group (HK),Fortress Investment Group (HK) Limited,中国香港,证券经纪,T1,6.22,BB,8.0,2.0,0.0,0.0,5.6,10.0,prod|plat,1,1,中国香港,,false,true,SFC 公众纪录册,https://paipaifx.com/b/sfc-bxb670.html
 sfc-axh284,Fund Genesis,Fund Genesis Limited,中国香港,证券经纪,T1,6.22,BB,8.0,2.0,0.0,0.0,5.6,10.0,prod|plat,1,1,中国香港,,false,true,SFC 公众纪录册,https://paipaifx.com/b/sfc-axh284.html
-fxcc,FXCC,FX Central Clearing Ltd,塞浦路斯,零售CFD,T2,6.22,BB,5.3,2.0,9.2,8.25,10.0,7.0,,0,1,塞浦路斯,MT4|MT5|自有平台|自有,false,true,行业目录 + 官网披露,https://paipaifx.com/b/fxcc.html
-fxcentrum,FXCentrum,FXCentrum Ltd,塞浦路斯,零售CFD,T2,6.22,BB,5.3,2.0,9.2,8.25,10.0,7.0,,0,1,塞浦路斯,MT4|MT5|自有平台|自有,false,true,行业目录 + 官网披露,https://paipaifx.com/b/fxcentrum.html
-fxgrow,FxGrow,FxGrow Ltd,塞浦路斯,零售CFD,T2,6.22,BB,5.3,2.0,9.2,8.25,10.0,7.0,,0,1,塞浦路斯,MT4|MT5|自有平台|自有,false,true,行业目录 + 官网披露,https://paipaifx.com/b/fxgrow.html
+fxcc,FXCC,FX Central Clearing Ltd,塞浦路斯,零售CFD,T2,6.42,BB,5.3,3.0,9.2,8.25,10.0,7.0,,4,2,塞浦路斯|科摩罗,MT4|MT5|自有平台|自有,false,true,行业目录 + 官网披露,https://paipaifx.com/b/fxcc.html
+fxcentrum,FXCentrum,FXCentrum Ltd,塞浦路斯,零售CFD,T3,5.24,B,2.5,2.0,9.2,8.25,10.0,7.0,,1,1,塞舌尔,MT4|MT5|自有平台|自有,false,true,行业目录 + 官网披露,https://paipaifx.com/b/fxcentrum.html
+fxgrow,FxGrow,FxGrow Ltd,塞浦路斯,零售CFD,T2,6.42,BB,5.3,3.0,9.2,8.25,10.0,7.0,,2,2,塞浦路斯|圣卢西亚,MT4|MT5|自有平台|自有,false,true,行业目录 + 官网披露,https://paipaifx.com/b/fxgrow.html
 fxnovus,FXNovus,FXNovus Ltd,南非,零售CFD,T2,6.22,BB,5.3,2.0,9.2,8.25,10.0,7.0,,1,1,南非,MT4|MT5|自有平台|自有,false,true,行业目录 + 官网披露,https://paipaifx.com/b/fxnovus.html
-fxpesa,FXPesa,FXPesa (Eglobe Capital),肯尼亚,零售CFD,T2,6.22,BB,5.3,2.0,9.2,8.25,10.0,7.0,,0,1,肯尼亚,MT4|MT5|自有平台|自有,false,true,行业目录 + 官网披露,https://paipaifx.com/b/fxpesa.html
+fxpesa,FXPesa,FXPesa (Eglobe Capital),肯尼亚,零售CFD,T2,6.22,BB,5.3,2.0,9.2,8.25,10.0,7.0,,1,1,肯尼亚,MT4|MT5|自有平台|自有,false,true,行业目录 + 官网披露,https://paipaifx.com/b/fxpesa.html
 sfc-bue120,Galaxy Digital HK,Galaxy Digital HK Limited,中国香港,期货经纪,T1,6.22,BB,8.0,2.0,0.0,0.0,5.6,10.0,prod|plat,1,1,中国香港,,false,true,SFC 公众纪录册,https://paipaifx.com/b/sfc-bue120.html
 sfc-bof598,Gateway Private Markets (HK),Gateway Private Markets (HK) Limited,中国香港,证券经纪,T1,6.22,BB,8.0,2.0,0.0,0.0,5.6,10.0,prod|plat,1,1,中国香港,,false,true,SFC 公众纪录册,https://paipaifx.com/b/sfc-bof598.html
-gcm-forex,GCM Forex,GCM Yatırım Menkul Değerler,土耳其,零售CFD,T2,6.22,BB,5.3,2.0,9.2,8.25,10.0,7.0,,0,1,土耳其,MT4|MT5|自有平台|自有,false,true,行业目录 + 官网披露,https://paipaifx.com/b/gcm-forex.html
+gcm-forex,GCM Forex,GCM Yatırım Menkul Değerler,土耳其,零售CFD,T2,6.22,BB,5.3,2.0,9.2,8.25,10.0,7.0,,1,1,土耳其,MT4|MT5|自有平台|自有,false,true,行业目录 + 官网披露,https://paipaifx.com/b/gcm-forex.html
 sfc-bcn276,GCM Investments Hong Kong,GCM Investments Hong Kong Limited,中国香港,证券经纪,T1,6.22,BB,8.0,2.0,0.0,0.0,5.6,10.0,prod|plat,1,1,中国香港,,false,true,SFC 公众纪录册,https://paipaifx.com/b/sfc-bcn276.html
-gedik-forex,Gedik Forex,Gedik Yatırım Menkul Değerler,土耳其,零售CFD,T2,6.22,BB,5.3,2.0,9.2,8.25,10.0,7.0,,0,1,土耳其,MT4|MT5|自有平台|自有,false,true,行业目录 + 官网披露,https://paipaifx.com/b/gedik-forex.html
+gedik-forex,Gedik Forex,Gedik Yatırım Menkul Değerler,土耳其,零售CFD,T2,6.22,BB,5.3,2.0,9.2,8.25,10.0,7.0,,1,1,土耳其,MT4|MT5|自有平台|自有,false,true,行业目录 + 官网披露,https://paipaifx.com/b/gedik-forex.html
 sfc-bdo930,Global Prime Partners (Asia),Global Prime Partners (Asia) Limited,中国香港,期货经纪,T1,6.22,BB,8.0,2.0,0.0,0.0,5.6,10.0,prod|plat,1,1,中国香港,,false,true,SFC 公众纪录册,https://paipaifx.com/b/sfc-bdo930.html
 sfc-bij477,Golden K2 Securities,Golden K2 Securities Limited,中国香港,证券经纪,T1,6.22,BB,8.0,2.0,0.0,0.0,5.6,10.0,prod|plat,1,1,中国香港,,false,true,SFC 公众纪录册,https://paipaifx.com/b/sfc-bij477.html
 sfc-ass782,Grand Fire Securities,Grand Fire Securities Limited,中国香港,证券经纪,T1,6.22,BB,8.0,2.0,0.0,0.0,5.6,10.0,prod|plat,1,1,中国香港,,false,true,SFC 公众纪录册,https://paipaifx.com/b/sfc-ass782.html
-gulf-brokers,Gulf Brokers,Gulf Brokers Ltd,阿联酋,零售CFD,T2,6.22,BB,5.3,2.0,9.2,8.25,10.0,7.0,,0,1,阿联酋,MT4|MT5|自有平台|自有,false,true,行业目录 + 官网披露,https://paipaifx.com/b/gulf-brokers.html
+gulf-brokers,Gulf Brokers,Gulf Brokers Ltd,阿联酋,零售CFD,T3,5.24,B,2.5,2.0,9.2,8.25,10.0,7.0,,1,1,塞舌尔,MT4|MT5|自有平台|自有,false,true,行业目录 + 官网披露,https://paipaifx.com/b/gulf-brokers.html
 sfc-aun967,Hamilton Lane (Hong Kong),Hamilton Lane (Hong Kong) Limited,中国香港,证券经纪,T1,6.22,BB,8.0,2.0,0.0,0.0,5.6,10.0,prod|plat,1,1,中国香港,,false,true,SFC 公众纪录册,https://paipaifx.com/b/sfc-aun967.html
 sfc-bps791,HBS (Hong Kong),HBS (Hong Kong) Limited,中国香港,证券经纪,T1,6.22,BB,8.0,2.0,0.0,0.0,5.6,10.0,prod|plat,1,1,中国香港,,false,true,SFC 公众纪录册,https://paipaifx.com/b/sfc-bps791.html
-hsb-investasi,HSB Investasi,PT HSB Investasi,印度尼西亚,零售CFD,T2,6.22,BB,5.3,2.0,9.2,8.25,10.0,7.0,,0,1,印尼,MT4|MT5|自有平台|自有,false,true,行业目录 + 官网披露,https://paipaifx.com/b/hsb-investasi.html
+hsb-investasi,HSB Investasi,PT HSB Investasi,印度尼西亚,零售CFD,T3,5.24,B,2.5,2.0,9.2,8.25,10.0,7.0,,1,2,印尼,MT4|MT5|自有平台|自有,false,true,行业目录 + 官网披露,https://paipaifx.com/b/hsb-investasi.html
 sfc-afj824,HSBC Bank plc,HSBC Bank plc,中国香港,证券经纪,T1,6.22,BB,8.0,2.0,0.0,0.0,5.6,10.0,prod|plat,1,1,中国香港,,false,true,SFC 公众纪录册,https://paipaifx.com/b/sfc-afj824.html
 sfc-btm925,iCapital Hong Kong,iCapital Hong Kong Limited,中国香港,证券经纪,T1,6.22,BB,8.0,2.0,0.0,0.0,5.6,10.0,prod|plat,1,1,中国香港,,false,true,SFC 公众纪录册,https://paipaifx.com/b/sfc-btm925.html
 sfc-agn053,iMarkets,iMarkets Limited,中国香港,证券经纪,T1,6.22,BB,8.0,2.0,0.0,0.0,5.6,10.0,prod|plat,1,1,中国香港,,false,true,SFC 公众纪录册,https://paipaifx.com/b/sfc-agn053.html
 sfc-anr402,IMC Asia Pacific,IMC Asia Pacific Limited,中国香港,期货经纪,T1,6.22,BB,8.0,2.0,0.0,0.0,5.6,10.0,prod|plat,1,1,中国香港,,false,true,SFC 公众纪录册,https://paipaifx.com/b/sfc-anr402.html
-investous,Investous,Investous Ltd,塞浦路斯,零售CFD,T2,6.22,BB,5.3,2.0,9.2,8.25,10.0,7.0,,0,1,塞浦路斯,MT4|MT5|自有平台|自有,false,true,行业目录 + 官网披露,https://paipaifx.com/b/investous.html
+investous,Investous,Investous Ltd,塞浦路斯,零售CFD,T3,5.24,B,2.5,2.0,9.2,8.25,10.0,7.0,,1,1,伯利兹,MT4|MT5|自有平台|自有,false,true,行业目录 + 官网披露,https://paipaifx.com/b/investous.html
 sfc-bps930,ISP Financial Services (Hong Kong),ISP Financial Services (Hong Kong) Limited,中国香港,证券经纪,T1,6.22,BB,8.0,2.0,0.0,0.0,5.6,10.0,prod|plat,1,1,中国香港,,false,true,SFC 公众纪录册,https://paipaifx.com/b/sfc-bps930.html
 sfc-bpl628,Jane Street Asia Pacific,Jane Street Asia Pacific Limited,中国香港,期货经纪,T1,6.22,BB,8.0,2.0,0.0,0.0,5.6,10.0,prod|plat,1,1,中国香港,,false,true,SFC 公众纪录册,https://paipaifx.com/b/sfc-bpl628.html
 sfc-bal548,Jane Street Hong Kong,Jane Street Hong Kong Limited,中国香港,期货经纪,T1,6.22,BB,8.0,2.0,0.0,0.0,5.6,10.0,prod|plat,1,1,中国香港,,false,true,SFC 公众纪录册,https://paipaifx.com/b/sfc-bal548.html
 jp-markets,JP Markets,JP Markets Pty Ltd,南非,零售CFD,T2,6.22,BB,5.3,2.0,9.2,8.25,10.0,7.0,,1,1,南非,MT4|MT5|自有平台|自有,false,true,行业目录 + 官网披露,https://paipaifx.com/b/jp-markets.html
 sfc-brg604,Jump Trading Hong Kong,Jump Trading Hong Kong Limited,中国香港,期货经纪,T1,6.22,BB,8.0,2.0,0.0,0.0,5.6,10.0,prod|plat,1,1,中国香港,,false,true,SFC 公众纪录册,https://paipaifx.com/b/sfc-brg604.html
 sfc-abc833,Kexim Asia,Kexim Asia Limited,中国香港,证券经纪,T1,6.22,BB,8.0,2.0,0.0,0.0,5.6,10.0,prod|plat,1,1,中国香港,,false,true,SFC 公众纪录册,https://paipaifx.com/b/sfc-abc833.html
-khwezi-trade,Khwezi Trade,Khwezi Trade Pty Ltd,南非,零售CFD,T2,6.22,BB,5.3,2.0,9.2,8.25,10.0,7.0,,0,1,南非,MT4|MT5|自有平台|自有,false,true,行业目录 + 官网披露,https://paipaifx.com/b/khwezi-trade.html
+khwezi-trade,Khwezi Trade,Khwezi Trade Pty Ltd,南非,零售CFD,T2,6.22,BB,5.3,2.0,9.2,8.25,10.0,7.0,,1,1,南非,MT4|MT5|自有平台|自有,false,true,行业目录 + 官网披露,https://paipaifx.com/b/khwezi-trade.html
 sfc-bte120,KKR Capital Markets Asia II,KKR Capital Markets Asia II Limited,中国香港,证券经纪,T1,6.22,BB,8.0,2.0,0.0,0.0,5.6,10.0,prod|plat,1,1,中国香港,,false,true,SFC 公众纪录册,https://paipaifx.com/b/sfc-bte120.html
 sfc-asd782,Kookmin Bank,Kookmin Bank,中国香港,证券经纪,T1,6.22,BB,8.0,2.0,0.0,0.0,5.6,10.0,prod|plat,1,1,中国香港,,false,true,SFC 公众纪录册,https://paipaifx.com/b/sfc-asd782.html
 sfc-aha296,KuCoin Commodity Futures,KuCoin Commodity Futures Limited,中国香港,期货经纪,T1,6.22,BB,8.0,2.0,0.0,0.0,5.6,10.0,prod|plat,1,1,中国香港,,false,true,SFC 公众纪录册,https://paipaifx.com/b/sfc-aha296.html
@@ -1115,8 +1115,8 @@ sfc-bnx794,QuadReal HK Services,QuadReal HK Services Limited,中国香港,证券
 sfc-bjj249,Qube Research & Technologies Hong Kong,Qube Research & Technologies Hong Kong Limited,中国香港,证券经纪,T1,6.22,BB,8.0,2.0,0.0,0.0,5.6,10.0,prod|plat,1,1,中国香港,,false,true,SFC 公众纪录册,https://paipaifx.com/b/sfc-bjj249.html
 sfc-bui319,Quester Securities (HK),Quester Securities (HK) Limited,中国香港,证券经纪,T1,6.22,BB,8.0,2.0,0.0,0.0,5.6,10.0,prod|plat,1,1,中国香港,,false,true,SFC 公众纪录册,https://paipaifx.com/b/sfc-bui319.html
 sfc-als046,RaffAello Securities (HK),RaffAello Securities (HK) Limited,中国香港,证券经纪,T1,6.22,BB,8.0,2.0,0.0,0.0,5.6,10.0,prod|plat,1,1,中国香港,,false,true,SFC 公众纪录册,https://paipaifx.com/b/sfc-als046.html
-robomarkets,RoboMarkets,RoboMarkets Ltd,塞浦路斯,零售CFD,T2,6.22,BB,5.3,2.0,9.2,8.25,10.0,7.0,,0,1,塞浦路斯,MT4|MT5|自有平台|自有,false,true,行业目录 + 官网披露,https://paipaifx.com/b/robomarkets.html
-rockglobal,RockGlobal,RockGlobal Ltd,新西兰,零售CFD,T2,6.22,BB,5.3,2.0,9.2,8.25,10.0,7.0,,0,1,新西兰,MT4|MT5|自有平台|自有,false,true,行业目录 + 官网披露,https://paipaifx.com/b/rockglobal.html
+robomarkets,RoboMarkets,RoboMarkets Ltd,塞浦路斯,零售CFD,T1,7.47,BBB,8.3,3.0,9.2,8.25,10.0,7.0,,2,2,塞浦路斯|德国,MT4|MT5|自有平台|自有,false,true,行业目录 + 官网披露,https://paipaifx.com/b/robomarkets.html
+rockglobal,RockGlobal,RockGlobal Ltd,新西兰,零售CFD,T1,7.67,BBB,8.3,4.0,9.2,8.25,10.0,7.0,,3,3,澳大利亚|新西兰|圣文森特,MT4|MT5|自有平台|自有,false,true,行业目录 + 官网披露,https://paipaifx.com/b/rockglobal.html
 sfc-ati431,SC Lowy Financial (HK),SC Lowy Financial (HK) Limited,中国香港,证券经纪,T1,6.22,BB,8.0,2.0,0.0,0.0,5.6,10.0,prod|plat,1,1,中国香港,,false,true,SFC 公众纪录册,https://paipaifx.com/b/sfc-ati431.html
 sfc-bhp486,Schonfeld Strategic Advisors (Hong Kong),Schonfeld Strategic Advisors (Hong Kong) Limited,中国香港,证券经纪,T1,6.22,BB,8.0,2.0,0.0,0.0,5.6,10.0,prod|plat,1,1,中国香港,,false,true,SFC 公众纪录册,https://paipaifx.com/b/sfc-bhp486.html
 sfc-aor964,SFGHK,SFGHK Limited,中国香港,证券经纪,T1,6.22,BB,8.0,2.0,0.0,0.0,5.6,10.0,prod|plat,1,1,中国香港,,false,true,SFC 公众纪录册,https://paipaifx.com/b/sfc-aor964.html
@@ -1128,17 +1128,17 @@ sfc-bku889,Starlight Securities,Starlight Securities Limited,中国香港,证券
 sfc-bcq152,StoneX Financial HK,StoneX Financial (HK) Limited,中国香港,期货经纪,T1,6.22,BB,8.0,2.0,0.0,0.0,5.6,10.0,prod|plat,1,1,中国香港,,false,true,SFC 公众纪录册,https://paipaifx.com/b/sfc-bcq152.html
 sfc-atr661,Sunrise Brokers (Hong Kong),Sunrise Brokers (Hong Kong) Limited,中国香港,期货经纪,T1,6.22,BB,8.0,2.0,0.0,0.0,5.6,10.0,prod|plat,1,1,中国香港,,false,true,SFC 公众纪录册,https://paipaifx.com/b/sfc-atr661.html
 sfc-ase218,T.F.S. Derivatives HK,T.F.S. Derivatives HK Limited,中国香港,期货经纪,T1,6.22,BB,8.0,2.0,0.0,0.0,5.6,10.0,prod|plat,1,1,中国香港,,false,true,SFC 公众纪录册,https://paipaifx.com/b/sfc-ase218.html
-teletrade,TeleTrade,TeleTrade Group,塞浦路斯,零售CFD,T2,6.22,BB,5.3,2.0,9.2,8.25,10.0,7.0,,0,1,塞浦路斯,MT4|MT5|自有平台|自有,false,true,行业目录 + 官网披露,https://paipaifx.com/b/teletrade.html
-tera-yat-r-m,Tera Yatırım,Tera Yatırım Menkul Değerler,土耳其,零售CFD,T2,6.22,BB,5.3,2.0,9.2,8.25,10.0,7.0,,0,1,土耳其,MT4|MT5|自有平台|自有,false,true,行业目录 + 官网披露,https://paipaifx.com/b/tera-yat-r-m.html
-the-crib-market,The Crib Market,The Crib Market Ltd,南非,零售CFD,T2,6.22,BB,5.3,2.0,9.2,8.25,10.0,7.0,,0,1,南非,MT4|MT5|自有平台|自有,false,true,行业目录 + 官网披露,https://paipaifx.com/b/the-crib-market.html
-tms-brokers,TMS Brokers,Dom Maklerski TMS Brokers,波兰,零售CFD,T1,6.22,BB,5.3,2.0,9.2,8.25,10.0,7.0,,0,1,波兰,MT4|MT5|自有平台|自有,false,true,行业目录 + 官网披露,https://paipaifx.com/b/tms-brokers.html
-topfx,TopFX,TopFX Ltd,塞浦路斯,零售CFD,T2,6.22,BB,5.3,2.0,9.2,8.25,10.0,7.0,,0,1,塞浦路斯,MT4|MT5|自有平台|自有,false,true,行业目录 + 官网披露,https://paipaifx.com/b/topfx.html
+teletrade,TeleTrade,TeleTrade Group,塞浦路斯,零售CFD,T3,4.41,C,1.0,0.5,9.2,8.25,10.0,7.0,,0,0,,MT4|MT5|自有平台|自有,false,true,行业目录 + 官网披露,https://paipaifx.com/b/teletrade.html
+tera-yat-r-m,Tera Yatırım,Tera Yatırım Menkul Değerler,土耳其,零售CFD,T2,4.41,C,1.0,0.5,9.2,8.25,10.0,7.0,,0,0,,MT4|MT5|自有平台|自有,false,true,行业目录 + 官网披露,https://paipaifx.com/b/tera-yat-r-m.html
+the-crib-market,The Crib Market,The Crib Market Ltd,南非,零售CFD,T3,5.24,B,2.5,2.0,9.2,8.25,10.0,7.0,,1,1,毛里求斯,MT4|MT5|自有平台|自有,false,true,行业目录 + 官网披露,https://paipaifx.com/b/the-crib-market.html
+tms-brokers,TMS Brokers,Dom Maklerski TMS Brokers,波兰,零售CFD,T2,6.22,BB,5.3,2.0,9.2,8.25,10.0,7.0,,1,1,波兰,MT4|MT5|自有平台|自有,false,true,行业目录 + 官网披露,https://paipaifx.com/b/tms-brokers.html
+topfx,TopFX,TopFX Ltd,塞浦路斯,零售CFD,T2,6.42,BB,5.3,3.0,9.2,8.25,10.0,7.0,,2,2,塞浦路斯|塞舌尔,MT4|MT5|自有平台|自有,false,true,行业目录 + 官网披露,https://paipaifx.com/b/topfx.html
 sfc-bai946,Tor Investment Management (Hong Kong),Tor Investment Management (Hong Kong) Limited,中国香港,证券经纪,T1,6.22,BB,8.0,2.0,0.0,0.0,5.6,10.0,prod|plat,1,1,中国香港,,false,true,SFC 公众纪录册,https://paipaifx.com/b/sfc-bai946.html
 sfc-aqs127,Tora Trading Services,Tora Trading Services Limited,中国香港,期货经纪,T1,6.22,BB,8.0,2.0,0.0,0.0,5.6,10.0,prod|plat,1,1,中国香港,,false,true,SFC 公众纪录册,https://paipaifx.com/b/sfc-aqs127.html
 sfc-buh311,TPC HK Investments,TPC HK Investments Limited,中国香港,证券经纪,T1,6.22,BB,8.0,2.0,0.0,0.0,5.6,10.0,prod|plat,1,1,中国香港,,false,true,SFC 公众纪录册,https://paipaifx.com/b/sfc-buh311.html
-trade360,Trade360,Trade360 Ltd,塞浦路斯,零售CFD,T2,6.22,BB,5.3,2.0,9.2,8.25,10.0,7.0,,0,1,塞浦路斯,MT4|MT5|自有平台|自有,false,true,行业目录 + 官网披露,https://paipaifx.com/b/trade360.html
+trade360,Trade360,Trade360 Ltd,塞浦路斯,零售CFD,T2,6.42,BB,5.3,3.0,9.2,8.25,10.0,7.0,,1,2,塞浦路斯|马绍尔群岛,MT4|MT5|自有平台|自有,false,true,行业目录 + 官网披露,https://paipaifx.com/b/trade360.html
 sfc-bro637,TradeGo Markets,TradeGo Markets Limited,中国香港,证券经纪,T1,6.22,BB,8.0,2.0,0.0,0.0,5.6,10.0,prod|plat,1,1,中国香港,,false,true,SFC 公众纪录册,https://paipaifx.com/b/sfc-bro637.html
-triple-a-trading,Triple-A Trading,Triple-A Trading Ltd,塞浦路斯,零售CFD,T2,6.22,BB,5.3,2.0,9.2,8.25,10.0,7.0,,0,1,塞浦路斯,MT4|MT5|自有平台|自有,false,true,行业目录 + 官网披露,https://paipaifx.com/b/triple-a-trading.html
+triple-a-trading,Triple-A Trading,Triple-A Trading Ltd,塞浦路斯,零售CFD,T2,4.41,C,1.0,0.5,9.2,8.25,10.0,7.0,,0,0,,MT4|MT5|自有平台|自有,false,true,行业目录 + 官网披露,https://paipaifx.com/b/triple-a-trading.html
 sfc-bwg267,TS Capital Partners (Hong Kong),TS Capital Partners (Hong Kong) Limited,中国香港,证券经纪,T1,6.22,BB,8.0,2.0,0.0,0.0,5.6,10.0,prod|plat,1,1,中国香港,,false,true,SFC 公众纪录册,https://paipaifx.com/b/sfc-bwg267.html
 sfc-bon951,TSSP Hong Kong (A),TSSP Hong Kong (A) Limited,中国香港,证券经纪,T1,6.22,BB,8.0,2.0,0.0,0.0,5.6,10.0,prod|plat,1,1,中国香港,,false,true,SFC 公众纪录册,https://paipaifx.com/b/sfc-bon951.html
 sfc-bje870,TTB Partners,TTB Partners Limited,中国香港,证券经纪,T1,6.22,BB,8.0,2.0,0.0,0.0,5.6,10.0,prod|plat,1,1,中国香港,,false,true,SFC 公众纪录册,https://paipaifx.com/b/sfc-bje870.html
@@ -1502,9 +1502,9 @@ sfc-ask527,麻省金融服務國際(香港)有限公司,MFS International (Hong 
 sfc-arh147,黑石集團(香港)有限公司,"Blackstone Group (HK) Limited, The",中国香港,证券经纪,T1,6.22,BB,8.0,2.0,0.0,0.0,5.6,10.0,prod|plat,1,1,中国香港,,false,true,SFC 公众纪录册,https://paipaifx.com/b/sfc-arh147.html
 sfc-bvn247,黑翼資產管理有限公司,"BlackWing Asset Management Co., Limited",中国香港,证券经纪,T1,6.22,BB,8.0,2.0,0.0,0.0,5.6,10.0,prod|plat,1,1,中国香港,,false,true,SFC 公众纪录册,https://paipaifx.com/b/sfc-bvn247.html
 sfc-axs019,齊榮金號有限公司,Charleswin Bullion Limited,中国香港,期货经纪,T1,6.22,BB,8.0,2.0,0.0,0.0,5.6,10.0,prod|plat,1,1,中国香港,,false,true,SFC 公众纪录册,https://paipaifx.com/b/sfc-axs019.html
-mitrade,Mitrade,Mitrade Group,澳大利亚,零售CFD,T2,6.20,BB,5.5,3.0,9.2,3.25,10.0,10.0,,2,2,澳大利亚|开曼群岛,自有平台,false,true,监管注册表/官网,https://paipaifx.com/b/mitrade.html
-adss,ADSS,ADSS（Abu Dhabi Securities）,阿联酋,零售CFD,T2,6.18,BB,5.3,2.0,9.2,5.75,10.0,10.0,,0,1,阿联酋,MT4|自有平台|自有,false,true,监管注册表/官网,https://paipaifx.com/b/adss.html
-naga,Naga,Naga Markets,塞浦路斯,零售CFD,T2,6.18,BB,5.3,2.0,9.2,5.75,10.0,10.0,,1,1,塞浦路斯,MT4|自有平台|自有,false,true,监管注册表/官网,https://paipaifx.com/b/naga.html
+mitrade,Mitrade,Mitrade Group,澳大利亚,零售CFD,T1,8.36,A,9.4,7.0,9.2,3.25,10.0,10.0,,6,6,澳大利亚|塞浦路斯|开曼群岛|南非|毛里求斯|阿联酋,自有平台,false,true,监管注册表/官网,https://paipaifx.com/b/mitrade.html
+adss,ADSS,ADSS（Abu Dhabi Securities）,阿联酋,零售CFD,T1,7.73,BBB,8.6,4.0,9.2,5.75,10.0,10.0,,3,3,阿联酋|英国|中国香港,MT4|自有平台|自有,false,true,监管注册表/官网,https://paipaifx.com/b/adss.html
+naga,Naga,Naga Markets,塞浦路斯,零售CFD,T1,7.93,BBB,8.6,5.0,9.2,5.75,10.0,10.0,,4,4,塞浦路斯|阿联酋|南非|塞舌尔,MT4|自有平台|自有,false,true,监管注册表/官网,https://paipaifx.com/b/naga.html
 sfc-bhk725,AAA Securities Co.,AAA Securities Co. Limited,中国香港,证券经纪,T1,6.17,BB,8.0,2.0,0.0,0.0,5.2,10.0,prod|plat,1,1,中国香港,,false,true,SFC 公众纪录册,https://paipaifx.com/b/sfc-bhk725.html
 sfc-amf572,Aetas Global Markets,Aetas Global Markets Limited,中国香港,证券经纪,T1,6.17,BB,8.0,2.0,0.0,0.0,5.2,10.0,prod|plat,1,1,中国香港,,false,true,SFC 公众纪录册,https://paipaifx.com/b/sfc-amf572.html
 sfc-alg044,Altus Investments,Altus Investments Limited,中国香港,证券经纪,T1,6.17,BB,8.0,2.0,0.0,0.0,5.2,10.0,prod|plat,1,1,中国香港,,false,true,SFC 公众纪录册,https://paipaifx.com/b/sfc-alg044.html
@@ -1860,49 +1860,49 @@ sfc-bgn336,鼎新證券有限公司,"Innovation Securities Co., Limited",中国�
 sfc-aac621,鼎珮證券有限公司,VMS Securities Limited,中国香港,证券经纪,T1,6.17,BB,8.0,2.0,0.0,0.0,5.2,10.0,prod|plat,1,1,中国香港,,false,true,SFC 公众纪录册,https://paipaifx.com/b/sfc-aac621.html
 sfc-azt866,鼎石證券有限公司,Pinestone Securities Limited,中国香港,证券经纪,T1,6.17,BB,8.0,2.0,0.0,0.0,5.2,10.0,prod|plat,1,1,中国香港,,false,true,SFC 公众纪录册,https://paipaifx.com/b/sfc-azt866.html
 sfc-alk068,齊榮證券有限公司,Sunrise Securities Limited,中国香港,证券经纪,T1,6.17,BB,8.0,2.0,0.0,0.0,5.2,10.0,prod|plat,1,1,中国香港,,false,true,SFC 公众纪录册,https://paipaifx.com/b/sfc-alk068.html
-austex-markets,Austex Markets,Austex Capital Pty Ltd；Austex Markets (Pty) Ltd,未披露,零售CFD,T2,6.16,BB,5.5,2.0,10.0,5.0,10.0,7.5,,1,1,澳大利亚,MT4|MT5,false,true,行业目录+官网披露,https://paipaifx.com/b/austex-markets.html
-cpt-markets-limited,CPT Markets Limited,CPT Markets Limited,英国伦敦,零售CFD,T2,6.16,BB,5.5,2.0,10.0,5.0,10.0,7.5,,1,1,英国,MT4|MT5,false,true,行业目录+官网披露,https://paipaifx.com/b/cpt-markets-limited.html
-eto-markets,ETO Markets,ETO Markets Limited；受 ASIC（AFSL 420224）、塞舌尔 FSA（SD062）、毛里求斯 FSC（C119023893）监管,澳大利亚,零售CFD,T2,6.16,BB,5.5,2.0,10.0,5.0,10.0,7.5,,1,1,澳大利亚,MT4|MT5,false,true,行业目录+官网披露,https://paipaifx.com/b/eto-markets.html
-fxt,FXT 格伦外汇,FXT（原 FXTRADING.com）为 Gleneagle Group 旗下品牌，持澳大利亚 AFSL 337985 与瓦努阿图 VFSC 40256 牌照,澳大利亚,零售CFD,T2,6.16,BB,5.5,2.0,10.0,5.0,10.0,7.5,,1,1,澳大利亚,MT4|MT5,false,true,行业目录+官网披露,https://paipaifx.com/b/fxt.html
-iexs,IEXS 盈十证券,IEXS LLC（注册号 282 LLC 2020，St. Vincent & the Grenadines）,未披露,零售CFD,T2,6.16,BB,5.5,2.0,10.0,5.0,10.0,7.5,,1,1,澳大利亚,MT4|MT5,false,true,行业目录+官网披露,https://paipaifx.com/b/iexs.html
+austex-markets,Austex Markets,Austex Capital Pty Ltd；Austex Markets (Pty) Ltd,未披露,零售CFD,T1,7.34,BBB,8.3,3.0,10.0,5.0,10.0,7.5,,0,2,南非|澳大利亚,MT4|MT5,false,true,行业目录+官网披露,https://paipaifx.com/b/austex-markets.html
+cpt-markets-limited,CPT Markets Limited,CPT Markets Limited,英国伦敦,零售CFD,T1,7.74,BBB,8.3,5.0,10.0,5.0,10.0,7.5,,3,4,英国|南非|伯利兹|科摩罗,MT4|MT5,false,true,行业目录+官网披露,https://paipaifx.com/b/cpt-markets-limited.html
+eto-markets,ETO Markets,ETO Markets Limited；受 ASIC（AFSL 420224）、塞舌尔 FSA（SD062）、毛里求斯 FSC（C119023893）监管,澳大利亚,零售CFD,T1,7.43,BBB,8.0,4.0,10.0,5.0,10.0,7.5,,3,3,澳大利亚|毛里求斯|塞舌尔,MT4|MT5,false,true,行业目录+官网披露,https://paipaifx.com/b/eto-markets.html
+fxt,FXT 格伦外汇,FXT（原 FXTRADING.com）为 Gleneagle Group 旗下品牌，持澳大利亚 AFSL 337985 与瓦努阿图 VFSC 40256 牌照,澳大利亚,零售CFD,T1,7.23,BBB,8.0,3.0,10.0,5.0,10.0,7.5,,2,2,澳大利亚|瓦努阿图,MT4|MT5,false,true,行业目录+官网披露,https://paipaifx.com/b/fxt.html
+iexs,IEXS 盈十证券,IEXS LLC（注册号 282 LLC 2020，St. Vincent & the Grenadines）,未披露,零售CFD,T1,7.61,BBB,8.5,4.0,10.0,5.0,10.0,7.5,,2,3,英国|澳大利亚|圣文森特,MT4|MT5,false,true,行业目录+官网披露,https://paipaifx.com/b/iexs.html
 tp-icap,TP ICAP,TP ICAP Group plc,英国,交易商间经纪,T1,6.15,BB,8.5,3.0,5.6,5.25,4.5,8.0,,0,2,英国|美国,自有平台|FIX/API|FIX|自有,false,true,公司公开资料,https://paipaifx.com/b/tp-icap.html
-instaforex,InstaForex,InstaForex Group,英属维尔京,零售CFD,T2,6.14,BB,5.3,3.0,8.4,5.0,10.0,10.0,,0,2,塞浦路斯|英属维尔京,MT4|MT5,false,true,监管注册表/官网,https://paipaifx.com/b/instaforex.html
+instaforex,InstaForex,InstaForex Group,英属维尔京,零售CFD,T2,6.14,BB,5.3,3.0,8.4,5.0,10.0,10.0,,2,2,塞浦路斯|英属维尔京,MT4|MT5,false,true,监管注册表/官网,https://paipaifx.com/b/instaforex.html
 fxnet,FXNet,FXNET Limited,塞浦路斯,零售CFD,T2,6.13,BB,5.3,2,9.2,5.25,10.0,10.0,,1,1,塞浦路斯,MT4|MT5,false,true,监管注册表/官网,https://paipaifx.com/b/fxnet.html
 tier1fx,Tier1FX,Hogg Capital Investments Ltd,马耳他,零售CFD,T2,6.13,BB,5.3,2,9.2,5.25,10.0,10.0,,1,1,马耳他,MT4|MT5,false,true,监管注册表/官网,https://paipaifx.com/b/tier1fx.html
-trading-212,Trading 212,Trading 212 UK Ltd,英国,零售CFD,T1,6.11,BB,5.0,2.0,9.2,8.25,10.0,7.0,,2,1,塞浦路斯,MT4|MT5|自有平台|自有,false,true,行业目录 + 官网披露,https://paipaifx.com/b/trading-212.html
-trading-com,Trading.com,Trading.com Markets Inc.,美国,零售CFD,T1,6.11,BB,5.0,2.0,9.2,8.25,10.0,7.0,,1,1,塞浦路斯,MT4|MT5|自有平台|自有,false,true,行业目录 + 官网披露,https://paipaifx.com/b/trading-com.html
-litefinance,LiteFinance,LiteFinance Global LLC,塞浦路斯,零售CFD,T2,6.10,BB,5.3,2.0,9.2,5.0,10.0,10.0,,0,1,塞浦路斯,MT4|MT5,false,true,监管注册表/官网,https://paipaifx.com/b/litefinance.html
+trading-212,Trading 212,Trading 212 UK Ltd,英国,零售CFD,T1,8.52,AA,9.6,6.0,9.2,8.25,10.0,7.0,,5,5,英国|德国|塞浦路斯|澳大利亚|保加利亚,MT4|MT5|自有平台|自有,false,true,行业目录 + 官网披露,https://paipaifx.com/b/trading-212.html
+trading-com,Trading.com,Trading.com Markets Inc.,美国,零售CFD,T1,8.22,A,9.3,5.0,9.2,8.25,10.0,7.0,,4,4,英国|塞浦路斯|美国|澳大利亚,MT4|MT5|自有平台|自有,false,true,行业目录 + 官网披露,https://paipaifx.com/b/trading-com.html
+litefinance,LiteFinance,LiteFinance Global LLC,塞浦路斯,零售CFD,T2,6.50,BB,5.3,4.0,9.2,5.0,10.0,10.0,,3,3,塞浦路斯|毛里求斯|圣文森特,MT4|MT5,false,true,监管注册表/官网,https://paipaifx.com/b/litefinance.html
 tradeweb,Tradeweb,Tradeweb Markets Inc.,美国,电子交易平台,T1,6.07,BB,8.5,2.0,5.6,5.25,6.0,8.0,,0,2,美国,自有平台|FIX/API|FIX|自有,false,true,公司公开资料,https://paipaifx.com/b/tradeweb.html
-trade-24-7,Trade 24/7,Trade 24/7,阿联酋,零售CFD,T2,6.05,BB,5.3,3.0,9.2,2.5,10.0,10.0,,0,2,毛里求斯|阿联酋,MT5,false,true,监管注册表/官网,https://paipaifx.com/b/trade-24-7.html
+trade-24-7,Trade 24/7,Trade 24/7,阿联酋,零售CFD,T2,6.05,BB,5.3,3.0,9.2,2.5,10.0,10.0,,2,2,毛里求斯|阿联酋,MT5,false,true,监管注册表/官网,https://paipaifx.com/b/trade-24-7.html
 deribit,Deribit,Deribit,迪拜,加密衍生品,T2,6.03,BB,5.3,2.0,10.0,5.25,8.5,8.0,,0,1,阿联酋迪拜,自有平台|FIX/API|API,false,true,公司公开资料,https://paipaifx.com/b/deribit.html
-tastytfx,Tastytfx,IG Group（美国实体）,美国,零售CFD,T1,6.01,BB,8.5,2.0,4.0,3.25,10.0,10.0,,0,2,美国,自有平台,false,true,监管注册表/官网,https://paipaifx.com/b/tastytfx.html
+tastytfx,Tastytfx,IG Group（美国实体）,美国,零售CFD,T1,6.01,BB,8.5,2.0,4.0,3.25,10.0,10.0,,1,2,美国,自有平台,false,true,监管注册表/官网,https://paipaifx.com/b/tastytfx.html
 clear-street,Clear Street,Clear Street LLC,美国,清算/机构,T1,5.99,B,8.5,2.0,5.6,5.25,5.0,8.0,,0,2,美国,自有平台|FIX/API|FIX|自有,false,true,公司公开资料,https://paipaifx.com/b/clear-street.html
 coinbase,Coinbase,"Coinbase Global, Inc.",旧金山,加密衍生品,T2,5.99,B,5.3,3.0,10.0,3.25,8.5,7.5,,2,2,卢森堡|百慕大,自有平台,false,true,行业目录+官网披露,https://paipaifx.com/b/coinbase.html
 finalto-asia,Finalto Asia,Finalto Asia Pte. Ltd.,新加坡,机构B2B,T1,5.99,B,8.0,2.0,5.0,6.0,6.0,10.0,,0,1,新加坡,自有平台|FIX/API,false,true,监管机构官方注册表,https://paipaifx.com/b/finalto-asia.html
 instinet,Instinet,Instinet LLC,美国,机构经纪,T1,5.99,B,8.5,2.0,5.6,5.25,5.0,8.0,,0,2,美国,自有平台|FIX/API|FIX|自有,false,true,公司公开资料,https://paipaifx.com/b/instinet.html
 ocbc-securities,OCBC Securities,OCBC Securities Private Limited,新加坡,零售CFD,T1,5.99,B,8.0,2.0,5.0,6.0,6.0,10.0,,0,1,新加坡,自有平台,false,true,监管机构官方注册表,https://paipaifx.com/b/ocbc-securities.html
-ec-markets,EC Markets,EC Markets Limited（塞舌尔 FSA SD009，公司号 8413793-1）；EC Markets Group Ltd（英国 FCA FRN 571881，公司号 07601714）；EC Markets Limited（,未披露,零售CFD,T2,5.98,B,5.5,2.0,10.0,3.25,10.0,7.5,,1,1,澳大利亚,自有平台,false,true,行业目录+官网披露,https://paipaifx.com/b/ec-markets.html
-etoro,eToro,eToro Group Ltd.,塞浦路斯,零售CFD,T2,5.98,B,5.0,2.0,10.0,3.25,10.0,10.0,,3,1,塞浦路斯,自有平台,false,true,监管注册表/官网,https://paipaifx.com/b/etoro.html
-dupoin,Dupoin,Dupoin Futures,印度尼西亚,零售CFD,T2,5.94,B,5.3,2.0,8.4,5.0,10.0,10.0,,0,1,印尼,MT4|MT5,false,true,监管注册表/官网,https://paipaifx.com/b/dupoin.html
-just2trade,Just2Trade,Just2Trade Group,塞浦路斯,零售CFD,T2,5.94,B,5.3,2.0,8.4,5.0,10.0,10.0,,0,1,塞浦路斯,MT4|MT5,false,true,监管注册表/官网,https://paipaifx.com/b/just2trade.html
-mifx,MIFX,Monex Investindo Futures,印度尼西亚,零售CFD,T2,5.94,B,5.3,2.0,8.4,5.0,10.0,10.0,,0,1,印尼,MT4|MT5,false,true,监管注册表/官网,https://paipaifx.com/b/mifx.html
-tpfx,TPFx,TPFx,印度尼西亚,零售CFD,T2,5.94,B,5.3,2.0,8.4,5.0,10.0,10.0,,0,1,印尼,MT4|MT5,false,true,监管注册表/官网,https://paipaifx.com/b/tpfx.html
-libertex,Libertex,Libertex Group,塞浦路斯,零售CFD,T2,5.93,B,5.3,2.0,9.2,3.25,10.0,10.0,,0,1,塞浦路斯,自有平台,false,true,监管注册表/官网,https://paipaifx.com/b/libertex.html
-ltg,LTG,LTG,澳大利亚,零售CFD,T2,5.91,B,5.5,2.0,10.0,2.5,10.0,7.5,,1,1,澳大利亚,MT5,false,true,行业目录+官网披露,https://paipaifx.com/b/ltg.html
+ec-markets,EC Markets,EC Markets Limited（塞舌尔 FSA SD009，公司号 8413793-1）；EC Markets Group Ltd（英国 FCA FRN 571881，公司号 07601714）；EC Markets Limited（,未披露,零售CFD,T1,8.55,AA,9.4,8.0,10.0,3.25,10.0,7.5,,7,7,英国|澳大利亚|新西兰|南非|阿联酋|毛里求斯|塞舌尔,自有平台,false,true,行业目录+官网披露,https://paipaifx.com/b/ec-markets.html
+etoro,eToro,eToro Group Ltd.,塞浦路斯,零售CFD,T1,8.59,AA,9.6,7.0,10.0,3.25,10.0,10.0,,6,6,英国|塞浦路斯|澳大利亚|美国|马耳他|塞舌尔,自有平台,false,true,监管注册表/官网,https://paipaifx.com/b/etoro.html
+dupoin,Dupoin,Dupoin Futures,印度尼西亚,零售CFD,T1,7.69,BBB,8.0,6.0,8.4,5.0,10.0,10.0,,5,6,印尼|毛里求斯|澳大利亚|纳闽|科摩罗,MT4|MT5,false,true,监管注册表/官网,https://paipaifx.com/b/dupoin.html
+just2trade,Just2Trade,Just2Trade Group,塞浦路斯,零售CFD,T2,6.14,BB,5.3,3.0,8.4,5.0,10.0,10.0,,2,2,塞浦路斯|圣文森特,MT4|MT5,false,true,监管注册表/官网,https://paipaifx.com/b/just2trade.html
+mifx,MIFX,Monex Investindo Futures,印度尼西亚,零售CFD,T3,4.96,C,2.5,2.0,8.4,5.0,10.0,10.0,,3,4,印尼,MT4|MT5,false,true,监管注册表/官网,https://paipaifx.com/b/mifx.html
+tpfx,TPFx,TPFx,印度尼西亚,零售CFD,T3,4.96,C,2.5,2.0,8.4,5.0,10.0,10.0,,1,2,印尼,MT4|MT5,false,true,监管注册表/官网,https://paipaifx.com/b/tpfx.html
+libertex,Libertex,Libertex Group,塞浦路斯,零售CFD,T2,6.33,BB,5.3,4.0,9.2,3.25,10.0,10.0,,1,3,塞浦路斯|圣卢西亚|圣文森特,自有平台,false,true,监管注册表/官网,https://paipaifx.com/b/libertex.html
+ltg,LTG,LTG,澳大利亚,零售CFD,T1,6.98,BB,8.0,3.0,10.0,2.5,10.0,7.5,,2,2,澳大利亚|塞舌尔,MT5,false,true,行业目录+官网披露,https://paipaifx.com/b/ltg.html
 360t,360T,360T Group,德国,电子交易平台,T1,5.89,B,8.0,2.0,5.6,5.25,6.0,8.0,,0,1,德国,自有平台|FIX/API|FIX|自有,false,true,公司公开资料,https://paipaifx.com/b/360t.html
-dmm-fx,DMM FX,DMM.com,日本,零售CFD,T1,5.83,B,8.0,2.0,4.0,3.25,10.0,10.0,,0,1,日本,自有平台,false,true,监管注册表/官网,https://paipaifx.com/b/dmm-fx.html
-sbi-fx-trade,SBI FX Trade,SBI Holdings,日本,零售CFD,T1,5.83,B,8.0,2.0,4.0,3.25,10.0,10.0,,0,1,日本,自有平台,false,true,监管注册表/官网,https://paipaifx.com/b/sbi-fx-trade.html
+dmm-fx,DMM FX,DMM.com,日本,零售CFD,T1,5.83,B,8.0,2.0,4.0,3.25,10.0,10.0,,1,1,日本,自有平台,false,true,监管注册表/官网,https://paipaifx.com/b/dmm-fx.html
+sbi-fx-trade,SBI FX Trade,SBI Holdings,日本,零售CFD,T1,5.83,B,8.0,2.0,4.0,3.25,10.0,10.0,,1,1,日本,自有平台,false,true,监管注册表/官网,https://paipaifx.com/b/sbi-fx-trade.html
 gbe-prime,GBE Prime,GBE Prime Ltd,德国,机构B2B,T1,5.81,B,8.0,2.0,5.6,5.25,5.0,8.0,,0,1,德国,自有平台|FIX/API|FIX|自有,false,true,公司公开资料,https://paipaifx.com/b/gbe-prime.html
 invast-global,Invast Global,Invast Global Pty Ltd,澳大利亚,机构B2B,T1,5.81,B,8.0,2.0,5.6,5.25,5.0,8.0,,1,1,澳大利亚,自有平台|FIX/API|FIX|自有,false,true,公司公开资料,https://paipaifx.com/b/invast-global.html
 is-prime,IS Prime,IS Prime Ltd,英国,机构B2B,T1,5.81,B,8.0,2.0,5.6,5.25,5.0,8.0,,0,1,英国,自有平台|FIX/API|FIX|自有,false,true,公司公开资料,https://paipaifx.com/b/is-prime.html
 sucden-financial,Sucden Financial,Sucden Financial Ltd,英国,机构经纪,T1,5.81,B,8.0,2.0,5.6,5.25,5.0,8.0,,0,1,英国,自有平台|FIX/API|FIX|自有,false,true,公司公开资料,https://paipaifx.com/b/sucden-financial.html
-accm,ACCM,ACCM,澳大利亚,零售CFD,T2,5.76,B,5.5,2.0,8.0,5.0,10.0,7.5,,1,1,澳大利亚,MT4|MT5,false,true,行业目录+官网披露,https://paipaifx.com/b/accm.html
-kcm-trade,KCM Trade,Kohle Capital Markets Limited（毛里求斯 FSC 牌照 C117022600；母公司 KCM Group Holdings Limited）；另有 Kohle Capital Markets Pty Limite,毛里求斯,零售CFD,T2,5.76,B,5.5,2.0,8.0,5.0,10.0,7.5,,1,1,澳大利亚,MT4|MT5,false,true,行业目录+官网披露,https://paipaifx.com/b/kcm-trade.html
-neex,Neex,Neex,澳大利亚,零售CFD,T2,5.76,B,5.5,2.0,8.0,5.0,10.0,7.5,,1,1,澳大利亚,MT4|MT5,false,true,行业目录+官网披露,https://paipaifx.com/b/neex.html
+accm,ACCM,ACCM,澳大利亚,零售CFD,T1,7.34,BBB,8.3,5.0,8.0,5.0,10.0,7.5,,4,4,澳大利亚|南非|塞舌尔|瓦努阿图,MT4|MT5,false,true,行业目录+官网披露,https://paipaifx.com/b/accm.html
+kcm-trade,KCM Trade,Kohle Capital Markets Limited（毛里求斯 FSC 牌照 C117022600；母公司 KCM Group Holdings Limited）；另有 Kohle Capital Markets Pty Limite,毛里求斯,零售CFD,T1,6.83,BB,8.0,3.0,8.0,5.0,10.0,7.5,,2,2,澳大利亚|毛里求斯,MT4|MT5,false,true,行业目录+官网披露,https://paipaifx.com/b/kcm-trade.html
+neex,Neex,Neex,澳大利亚,零售CFD,T1,7.34,BBB,8.3,5.0,8.0,5.0,10.0,7.5,,1,4,澳大利亚|南非|毛里求斯|圣卢西亚,MT4|MT5,false,true,行业目录+官网披露,https://paipaifx.com/b/neex.html
 bitstamp,Bitstamp,Bitstamp Ltd.,卢森堡,加密衍生品,T2,5.69,B,5.0,2.0,10.0,3.25,8.5,7.5,,1,1,卢森堡,自有平台,false,true,行业目录+官网披露,https://paipaifx.com/b/bitstamp.html
-cm-trading,CM Trading,CM Trading,南非,零售CFD,T2,5.69,B,5.3,2.0,8.4,2.5,10.0,10.0,,1,1,南非,MT4,false,true,监管注册表/官网,https://paipaifx.com/b/cm-trading.html
-oexn-limited,OEXN Limited,OEXN Limited,塞浦路斯,零售CFD,T2,5.69,B,5.3,2.0,8.0,5.0,10.0,7.5,,1,1,塞浦路斯,MT4|MT5,false,true,行业目录+官网披露,https://paipaifx.com/b/oexn-limited.html
-prorealtime,ProRealTime,ProRealTime SAS,法国,零售CFD,T2,5.69,B,5.3,2,8,3.25,10.0,10.0,,1,1,法国,自有平台,false,true,监管注册表/官网,https://paipaifx.com/b/prorealtime.html
+cm-trading,CM Trading,CM Trading,南非,零售CFD,T2,5.89,B,5.3,3.0,8.4,2.5,10.0,10.0,,2,2,南非|塞舌尔,MT4,false,true,监管注册表/官网,https://paipaifx.com/b/cm-trading.html
+oexn-limited,OEXN Limited,OEXN Limited,塞浦路斯,零售CFD,T1,7.64,BBB,8.6,6.0,8.0,5.0,10.0,7.5,,4,5,塞浦路斯|澳大利亚|阿联酋|毛里求斯|圣卢西亚,MT4|MT5,false,true,行业目录+官网披露,https://paipaifx.com/b/oexn-limited.html
+prorealtime,ProRealTime,ProRealTime SAS,法国,零售CFD,T2,5.79,B,5.6,2.0,8,3.25,10.0,10.0,,1,2,法国,自有平台,false,true,监管注册表/官网,https://paipaifx.com/b/prorealtime.html
 sfc-auq298,AlphaGold Securities,AlphaGold Securities Limited,中国香港,零售CFD,T1,5.67,B,8.0,2.0,2.0,0.0,10.0,10.0,plat,1,1,中国香港,,false,true,SFC 公众纪录册,https://paipaifx.com/b/sfc-auq298.html
 sfc-bum667,AT Global Financial Services (HK),AT Global Financial Services (HK) Limited,中国香港,零售CFD,T1,5.67,B,8.0,2.0,2.0,0.0,10.0,10.0,plat,1,1,中国香港,,false,true,SFC 公众纪录册,https://paipaifx.com/b/sfc-bum667.html
 sfc-aaf778,Brown Brothers Harriman (Hong Kong),Brown Brothers Harriman (Hong Kong) Limited,中国香港,零售CFD,T1,5.67,B,8.0,2.0,2.0,0.0,10.0,10.0,plat,1,1,中国香港,,false,true,SFC 公众纪录册,https://paipaifx.com/b/sfc-aaf778.html
@@ -1978,12 +1978,12 @@ hkgx-145,领峰贵金属有限公司,领峰贵金属有限公司,中国香港,�
 hkgx-129,香港金祥国际有限公司,香港金祥国际有限公司,中国香港,贵金属现货,T3,5.66,B,4.5,2.0,10.0,2.0,6.0,9.0,plat,0,1,中国香港,,false,true,交易所官方行员名册,https://paipaifx.com/b/hkgx-129.html
 hkgx-061,黄沙有限公司,黄沙有限公司,中国香港,贵金属现货,T3,5.66,B,4.5,2.0,10.0,2.0,6.0,9.0,plat,0,1,中国香港,,false,true,交易所官方行员名册,https://paipaifx.com/b/hkgx-061.html
 hkgx-125,黄金宝金业有限公司,黄金宝金业有限公司,中国香港,贵金属现货,T3,5.66,B,4.5,2.0,10.0,2.0,6.0,9.0,plat,0,1,中国香港,,false,true,交易所官方行员名册,https://paipaifx.com/b/hkgx-125.html
-macro,MACRO,MACRO 为 MACRO Group 内多家金融公司使用的业务品牌；旗下实体含 Macro Global Markets Pty Ltd（澳，ASIC 363972）、Macro Global Markets NZ Limited（新，F,塞舌尔,零售CFD,T2,5.64,B,5.0,2.0,8.0,0.0,10.0,7.5,plat,0,1,中国香港,未披露,false,true,行业目录+官网披露,https://paipaifx.com/b/macro.html
+macro,MACRO,MACRO 为 MACRO Group 内多家金融公司使用的业务品牌；旗下实体含 Macro Global Markets Pty Ltd（澳，ASIC 363972）、Macro Global Markets NZ Limited（新，F,塞舌尔,零售CFD,T1,7.59,BBB,8.3,5.0,8.0,0.0,10.0,7.5,plat,4,4,澳大利亚|塞舌尔|中国香港|科摩罗,未披露,false,true,行业目录+官网披露,https://paipaifx.com/b/macro.html
 raw-trading,Raw Trading,Raw Trading Ltd,塞舌尔,零售CFD,T3,5.61,B,2.5,2,10.0,8.25,10.0,10.0,,1,1,塞舌尔,MT4|MT5|cTrader|TradingView,false,true,监管注册表/官网,https://paipaifx.com/b/raw-trading.html
-mega-fusion,MEGA FUSION,Mega Fusion Group Ltd,未披露,零售CFD,T2,5.58,B,5.5,2.0,8.0,3.25,10.0,7.5,,1,1,澳大利亚,自有平台,false,true,行业目录+官网披露,https://paipaifx.com/b/mega-fusion.html
-wetrade,WeTrade众汇,WeTrade众汇,英国,零售CFD,T2,5.51,B,5.5,2.0,8.0,2.5,10.0,7.5,,1,1,澳大利亚,MT4,false,true,行业目录+官网披露,https://paipaifx.com/b/wetrade.html
-fusion-markets,Fusion Markets,Fusion Markets Pty Ltd,瓦努阿图,零售CFD,T3,5.46,B,2.5,2.0,8.4,10.0,10.0,10.0,,0,1,瓦努阿图,MT4|MT5|cTrader|自有平台,false,true,监管注册表/官网,https://paipaifx.com/b/fusion-markets.html
-tradeview,Tradeview,Tradeview Investments,开曼群岛,零售CFD,T3,5.46,B,2.5,2.0,8.4,10.0,10.0,10.0,,0,1,开曼群岛,MT4|MT5|cTrader|自有平台,false,true,监管注册表/官网,https://paipaifx.com/b/tradeview.html
+mega-fusion,MEGA FUSION,Mega Fusion Group Ltd,未披露,零售CFD,T1,6.96,BB,8.3,4.0,8.0,3.25,10.0,7.5,,3,3,澳大利亚|南非|毛里求斯,自有平台,false,true,行业目录+官网披露,https://paipaifx.com/b/mega-fusion.html
+wetrade,WeTrade众汇,WeTrade众汇,英国,零售CFD,T3,4.46,C,2.5,2.0,8.0,2.5,10.0,7.5,,1,1,塞舌尔,MT4,false,true,行业目录+官网披露,https://paipaifx.com/b/wetrade.html
+fusion-markets,Fusion Markets,Fusion Markets Pty Ltd,瓦努阿图,零售CFD,T1,8.09,A,8.3,5.0,8.4,10.0,10.0,10.0,,4,4,澳大利亚|塞浦路斯|塞舌尔|瓦努阿图,MT4|MT5|cTrader|自有平台,false,true,监管注册表/官网,https://paipaifx.com/b/fusion-markets.html
+tradeview,Tradeview,Tradeview Investments,开曼群岛,零售CFD,T2,6.64,BB,5.3,3.0,8.4,10.0,10.0,10.0,,1,2,开曼群岛|马耳他,MT4|MT5|cTrader|自有平台,false,true,监管注册表/官网,https://paipaifx.com/b/tradeview.html
 hkgx-167,利家安金业有限公司,利家安金业有限公司,中国香港,贵金属现货,T3,5.46,B,4.0,2.0,10.0,2.0,6.0,9.0,plat,0,1,中国香港,,false,true,交易所官方行员名册,https://paipaifx.com/b/hkgx-167.html
 hkgx-222,华诚金业有限公司,华诚金业有限公司,中国香港,贵金属现货,T3,5.46,B,4.0,2.0,10.0,2.0,6.0,9.0,plat,0,1,中国香港,,false,true,交易所官方行员名册,https://paipaifx.com/b/hkgx-222.html
 hkgx-242,域能科技有限公司,域能科技有限公司,中国香港,贵金属现货,T3,5.46,B,4.0,2.0,10.0,2.0,6.0,9.0,plat,0,1,中国香港,,false,true,交易所官方行员名册,https://paipaifx.com/b/hkgx-242.html
@@ -1997,16 +1997,16 @@ hkgx-067,香港君安国际金融业有限公司,香港君安国际金融业有�
 hkgx-192,香港高地集团有限公司,香港高地集团有限公司,中国香港,贵金属现货,T3,5.46,B,4.0,2.0,10.0,2.0,6.0,9.0,plat,0,1,中国香港,,false,true,交易所官方行员名册,https://paipaifx.com/b/hkgx-192.html
 hkgx-050,鸿丰金业集团(香港)有限公司,鸿丰金业集团(香港)有限公司,中国香港,贵金属现货,T3,5.46,B,4.0,2.0,10.0,2.0,6.0,9.0,plat,0,1,中国香港,,false,true,交易所官方行员名册,https://paipaifx.com/b/hkgx-050.html
 hkgx-196,黄河控股集团有限公司,黄河控股集团有限公司,中国香港,贵金属现货,T3,5.46,B,4.0,2.0,10.0,2.0,6.0,9.0,plat,0,1,中国香港,,false,true,交易所官方行员名册,https://paipaifx.com/b/hkgx-196.html
-cxm-trading,CXM Trading,CXM Group,圣文森特,零售CFD,T3,5.44,B,2.5,3.0,9.2,8.25,10.0,7.0,,1,2,圣文森特|英国,MT4|MT5|自有平台|自有,false,true,行业目录 + 官网披露,https://paipaifx.com/b/cxm-trading.html
-fxdd,FXDD,FXDD Trading Ltd,毛里求斯,零售CFD,T3,5.44,B,2.5,3.0,9.2,8.25,10.0,7.0,,0,2,毛里求斯|圣文森特,MT4|MT5|自有平台|自有,false,true,行业目录 + 官网披露,https://paipaifx.com/b/fxdd.html
-justmarkets,JustMarkets,JustMarkets Ltd,毛里求斯,零售CFD,T3,5.44,B,2.5,3.0,9.2,8.25,10.0,7.0,,1,2,毛里求斯|塞舌尔,MT4|MT5|自有平台|自有,false,true,行业目录 + 官网披露,https://paipaifx.com/b/justmarkets.html
-valetax,Valetax,Valetax Ltd,毛里求斯,零售CFD,T3,5.44,B,2.5,3.0,9.2,8.25,10.0,7.0,,0,2,毛里求斯|圣文森特,MT4|MT5|自有平台|自有,false,true,行业目录 + 官网披露,https://paipaifx.com/b/valetax.html
-weltrade,Weltrade,Weltrade Ltd,塞舌尔,零售CFD,T3,5.44,B,2.5,3.0,9.2,8.25,10.0,7.0,,0,2,塞舌尔|毛里求斯,MT4|MT5|自有平台|自有,false,true,行业目录 + 官网披露,https://paipaifx.com/b/weltrade.html
-aiprime,AIPRIME,AIPRIME Global,毛里求斯,零售CFD,T2,5.36,B,5.5,2.0,6.0,5.0,10.0,7.5,,1,1,澳大利亚,MT4|MT5,false,true,行业目录+官网披露,https://paipaifx.com/b/aiprime.html
+cxm-trading,CXM Trading,CXM Group,圣文森特,零售CFD,T1,8.37,A,8.6,7.0,9.2,8.25,10.0,7.0,,6,6,英国|塞舌尔|毛里求斯|圣文森特|阿联酋|南非,MT4|MT5|自有平台|自有,false,true,行业目录 + 官网披露,https://paipaifx.com/b/cxm-trading.html
+fxdd,FXDD,FXDD Trading Ltd,毛里求斯,零售CFD,T3,5.64,B,2.5,4.0,9.2,8.25,10.0,7.0,,3,3,毛里求斯|纳闽|秘鲁,MT4|MT5|自有平台|自有,false,true,行业目录 + 官网披露,https://paipaifx.com/b/fxdd.html
+justmarkets,JustMarkets,JustMarkets Ltd,毛里求斯,零售CFD,T2,7.12,BBB,5.6,6.0,9.2,8.25,10.0,7.0,,5,5,塞浦路斯|塞舌尔|南非|毛里求斯|英属维尔京,MT4|MT5|自有平台|自有,false,true,行业目录 + 官网披露,https://paipaifx.com/b/justmarkets.html
+valetax,Valetax,Valetax Ltd,毛里求斯,零售CFD,T3,5.44,B,2.5,3.0,9.2,8.25,10.0,7.0,,2,2,毛里求斯|圣文森特,MT4|MT5|自有平台|自有,false,true,行业目录 + 官网披露,https://paipaifx.com/b/valetax.html
+weltrade,Weltrade,Weltrade Ltd,塞舌尔,零售CFD,T2,6.22,BB,5.3,2.0,9.2,8.25,10.0,7.0,,2,1,南非,MT4|MT5|自有平台|自有,false,true,行业目录 + 官网披露,https://paipaifx.com/b/weltrade.html
+aiprime,AIPRIME,AIPRIME Global,毛里求斯,零售CFD,T1,6.43,BB,8.0,3.0,6.0,5.0,10.0,7.5,,2,2,澳大利亚|毛里求斯,MT4|MT5,false,true,行业目录+官网披露,https://paipaifx.com/b/aiprime.html
 binance,Binance,Binance Holdings,离岸,加密衍生品,T3,5.35,B,2.8,3.0,10.0,5.25,8.5,8.0,,2,2,阿联酋迪拜|日本,自有平台|FIX/API|API,false,true,公司公开资料,https://paipaifx.com/b/binance.html
 bybit,Bybit,Bybit Fintech Ltd,迪拜,加密衍生品,T3,5.35,B,2.8,3.0,10.0,5.25,8.5,8.0,,2,2,奥地利|哈萨克斯坦,自有平台|FIX/API|API,false,true,公司公开资料,https://paipaifx.com/b/bybit.html
 wcg-markets,WCG Markets,WCG Markets,英国,零售CFD,T2,5.33,B,5.0,2.0,8.0,2.5,10.0,7.5,,0,1,中国香港,MT4,false,true,行业目录+官网披露,https://paipaifx.com/b/wcg-markets.html
-mexgroup,MEX Group,MB Group (Seychelles) Ltd,塞舌尔,零售CFD,T3,5.31,B,2.5,2,10.0,5.25,10.0,10.0,,1,1,塞舌尔,MT4|MT5,false,true,监管注册表/官网,https://paipaifx.com/b/mexgroup.html
+mexgroup,MEX Group,MB Group (Seychelles) Ltd,塞舌尔,零售CFD,T1,8.42,A,9.1,6.0,10.0,5.25,10.0,10.0,,3,5,塞浦路斯|新加坡|阿联酋|开曼群岛|澳大利亚,MT4|MT5,false,true,监管注册表/官网,https://paipaifx.com/b/mexgroup.html
 velocity-trade,Velocity Trade,Velocity Trade Ltd,加拿大,机构经纪,T2,5.31,B,6.0,3.0,5.6,5.25,5.0,8.0,,0,2,加拿大|英国,自有平台|FIX/API|FIX|自有,false,true,公司公开资料,https://paipaifx.com/b/velocity-trade.html
 quidax,Quidax,Quidax Technologies Limited,尼日利亚,加密现货,T3,5.29,B,2.8,2.0,10.0,5.25,8.5,10.0,,0,1,尼日利亚,自有平台|API,false,true,监管注册表/官网,https://paipaifx.com/b/quidax.html
 hkgx-116,万洋控股有限公司,万洋控股有限公司,中国香港,贵金属现货,T3,5.27,B,3.5,2.0,10.0,2.0,6.0,9.0,plat,0,1,中国香港,,false,true,交易所官方行员名册,https://paipaifx.com/b/hkgx-116.html
@@ -2041,28 +2041,28 @@ hkgx-044,金腾（香港）有限公司,金腾（香港）有限公司,中国香
 hkgx-251,金铿有限公司,金铿有限公司,中国香港,贵金属现货,T3,5.27,B,3.5,2.0,10.0,2.0,6.0,9.0,plat,0,1,中国香港,,false,true,交易所官方行员名册,https://paipaifx.com/b/hkgx-251.html
 hkgx-131,领福金号有限公司,领福金号有限公司,中国香港,贵金属现货,T3,5.27,B,3.5,2.0,10.0,2.0,6.0,9.0,plat,0,1,中国香港,,false,true,交易所官方行员名册,https://paipaifx.com/b/hkgx-131.html
 hkgx-183,高晟金业集团有限公司,高晟金业集团有限公司,中国香港,贵金属现货,T3,5.27,B,3.5,2.0,10.0,2.0,6.0,9.0,plat,0,1,中国香港,,false,true,交易所官方行员名册,https://paipaifx.com/b/hkgx-183.html
-4xc,4xC,4xC Ltd,圣文森特,零售CFD,T3,5.24,B,2.5,2.0,9.2,8.25,10.0,7.0,,0,1,圣文森特,MT4|MT5|自有平台|自有,false,true,行业目录 + 官网披露,https://paipaifx.com/b/4xc.html
-accuindex,AccuIndex,AccuIndex Ltd,塞舌尔,零售CFD,T3,5.24,B,2.5,2.0,9.2,8.25,10.0,7.0,,0,1,塞舌尔,MT4|MT5|自有平台|自有,false,true,行业目录 + 官网披露,https://paipaifx.com/b/accuindex.html
-adrofx,AdroFx,AdroFx Ltd,圣文森特,零售CFD,T3,5.24,B,2.5,2.0,9.2,8.25,10.0,7.0,,0,1,圣文森特,MT4|MT5|自有平台|自有,false,true,行业目录 + 官网披露,https://paipaifx.com/b/adrofx.html
-cwg-markets,CWG Markets,CWG Markets Ltd,瓦努阿图,零售CFD,T3,5.24,B,2.5,2.0,9.2,8.25,10.0,7.0,,0,1,瓦努阿图,MT4|MT5|自有平台|自有,false,true,行业目录 + 官网披露,https://paipaifx.com/b/cwg-markets.html
-forexmart,ForexMart,ForexMart Ltd,圣文森特,零售CFD,T3,5.24,B,2.5,2.0,9.2,8.25,10.0,7.0,,0,1,圣文森特,MT4|MT5|自有平台|自有,false,true,行业目录 + 官网披露,https://paipaifx.com/b/forexmart.html
-fortfs,FortFS,Fort Financial Services,圣文森特,零售CFD,T3,5.24,B,2.5,2.0,9.2,8.25,10.0,7.0,,0,1,圣文森特,MT4|MT5|自有平台|自有,false,true,行业目录 + 官网披露,https://paipaifx.com/b/fortfs.html
-freshforex,FreshForex,FreshForex Ltd,圣文森特,零售CFD,T3,5.24,B,2.5,2.0,9.2,8.25,10.0,7.0,,0,1,圣文森特,MT4|MT5|自有平台|自有,false,true,行业目录 + 官网披露,https://paipaifx.com/b/freshforex.html
-fxglobe,FxGlobe,FxGlobe Ltd,圣文森特,零售CFD,T3,5.24,B,2.5,2.0,9.2,8.25,10.0,7.0,,0,1,圣文森特,MT4|MT5|自有平台|自有,false,true,行业目录 + 官网披露,https://paipaifx.com/b/fxglobe.html
-fxoptimax,FXOptimax,FXOptimax Ltd,圣文森特,零售CFD,T3,5.24,B,2.5,2.0,9.2,8.25,10.0,7.0,,0,1,圣文森特,MT4|MT5|自有平台|自有,false,true,行业目录 + 官网披露,https://paipaifx.com/b/fxoptimax.html
-grand-capital,Grand Capital,Grand Capital Ltd,圣文森特,零售CFD,T3,5.24,B,2.5,2.0,9.2,8.25,10.0,7.0,,0,1,圣文森特,MT4|MT5|自有平台|自有,false,true,行业目录 + 官网披露,https://paipaifx.com/b/grand-capital.html
-ifc-markets,IFC Markets,IFC Markets Corp,圣文森特,零售CFD,T3,5.24,B,2.5,2.0,9.2,8.25,10.0,7.0,,0,1,圣文森特,MT4|MT5|自有平台|自有,false,true,行业目录 + 官网披露,https://paipaifx.com/b/ifc-markets.html
-investtech,InvestTech,InvestTech Global,圣文森特,零售CFD,T3,5.24,B,2.5,2.0,9.2,8.25,10.0,7.0,,0,1,圣文森特,MT4|MT5|自有平台|自有,false,true,行业目录 + 官网披露,https://paipaifx.com/b/investtech.html
-lqdfx,LQDFX,LQDFX Ltd,塞舌尔,零售CFD,T3,5.24,B,2.5,2.0,9.2,8.25,10.0,7.0,,0,1,塞舌尔,MT4|MT5|自有平台|自有,false,true,行业目录 + 官网披露,https://paipaifx.com/b/lqdfx.html
-npbfx,NPBFX,NPBFX Ltd,圣文森特,零售CFD,T3,5.24,B,2.5,2.0,9.2,8.25,10.0,7.0,,0,1,圣文森特,MT4|MT5|自有平台|自有,false,true,行业目录 + 官网披露,https://paipaifx.com/b/npbfx.html
-orbex,Orbex,Orbex Ltd,塞舌尔,零售CFD,T3,5.24,B,2.5,2.0,9.2,8.25,10.0,7.0,,1,1,塞舌尔,MT4|MT5|自有平台|自有,false,true,行业目录 + 官网披露,https://paipaifx.com/b/orbex.html
+4xc,4xC,4xC Ltd,圣文森特,零售CFD,T3,5.44,B,2.5,3.0,9.2,8.25,10.0,7.0,,2,2,库克群岛|塞舌尔,MT4|MT5|自有平台|自有,false,true,行业目录 + 官网披露,https://paipaifx.com/b/4xc.html
+accuindex,AccuIndex,AccuIndex Ltd,塞舌尔,零售CFD,T1,8.17,A,8.6,6.0,9.2,8.25,10.0,7.0,,4,5,塞浦路斯|毛里求斯|阿联酋|纳闽|塞舌尔,MT4|MT5|自有平台|自有,false,true,行业目录 + 官网披露,https://paipaifx.com/b/accuindex.html
+adrofx,AdroFx,AdroFx Ltd,圣文森特,零售CFD,T3,4.41,C,1.0,0.5,9.2,8.25,10.0,7.0,,0,0,,MT4|MT5|自有平台|自有,false,true,行业目录 + 官网披露,https://paipaifx.com/b/adrofx.html
+cwg-markets,CWG Markets,CWG Markets Ltd,瓦努阿图,零售CFD,T3,5.24,B,2.5,2.0,9.2,8.25,10.0,7.0,,1,1,瓦努阿图,MT4|MT5|自有平台|自有,false,true,行业目录 + 官网披露,https://paipaifx.com/b/cwg-markets.html
+forexmart,ForexMart,ForexMart Ltd,圣文森特,零售CFD,T1,7.36,BBB,8.0,3.0,9.2,8.25,10.0,7.0,,2,2,塞浦路斯|圣文森特,MT4|MT5|自有平台|自有,false,true,行业目录 + 官网披露,https://paipaifx.com/b/forexmart.html
+fortfs,FortFS,Fort Financial Services,圣文森特,零售CFD,T3,4.41,C,1.0,0.5,9.2,8.25,10.0,7.0,,0,0,,MT4|MT5|自有平台|自有,false,true,行业目录 + 官网披露,https://paipaifx.com/b/fortfs.html
+freshforex,FreshForex,FreshForex Ltd,圣文森特,零售CFD,T3,4.41,C,1.0,0.5,9.2,8.25,10.0,7.0,,0,0,,MT4|MT5|自有平台|自有,false,true,行业目录 + 官网披露,https://paipaifx.com/b/freshforex.html
+fxglobe,FxGlobe,FxGlobe Ltd,圣文森特,零售CFD,T3,5.24,B,2.5,2.0,9.2,8.25,10.0,7.0,,2,1,瓦努阿图,MT4|MT5|自有平台|自有,false,true,行业目录 + 官网披露,https://paipaifx.com/b/fxglobe.html
+fxoptimax,FXOptimax,FXOptimax Ltd,圣文森特,零售CFD,T3,4.41,C,1.0,0.5,9.2,8.25,10.0,7.0,,0,0,,MT4|MT5|自有平台|自有,false,true,行业目录 + 官网披露,https://paipaifx.com/b/fxoptimax.html
+grand-capital,Grand Capital,Grand Capital Ltd,圣文森特,零售CFD,T3,5.24,B,2.5,2.0,9.2,8.25,10.0,7.0,,0,1,科摩罗,MT4|MT5|自有平台|自有,false,true,行业目录 + 官网披露,https://paipaifx.com/b/grand-capital.html
+ifc-markets,IFC Markets,IFC Markets Corp,圣文森特,零售CFD,T3,5.24,B,2.5,2.0,9.2,8.25,10.0,7.0,,2,1,英属维尔京,MT4|MT5|自有平台|自有,false,true,行业目录 + 官网披露,https://paipaifx.com/b/ifc-markets.html
+investtech,InvestTech,InvestTech Global,圣文森特,零售CFD,T1,7.16,BBB,8.0,2.0,9.2,8.25,10.0,7.0,,0,1,挪威,MT4|MT5|自有平台|自有,false,true,行业目录 + 官网披露,https://paipaifx.com/b/investtech.html
+lqdfx,LQDFX,LQDFX Ltd,塞舌尔,零售CFD,T3,4.41,C,1.0,0.5,9.2,8.25,10.0,7.0,,0,0,,MT4|MT5|自有平台|自有,false,true,行业目录 + 官网披露,https://paipaifx.com/b/lqdfx.html
+npbfx,NPBFX,NPBFX Ltd,圣文森特,零售CFD,T3,5.44,B,2.5,3.0,9.2,8.25,10.0,7.0,,2,2,科摩罗|圣文森特,MT4|MT5|自有平台|自有,false,true,行业目录 + 官网披露,https://paipaifx.com/b/npbfx.html
+orbex,Orbex,Orbex Ltd,塞舌尔,零售CFD,T3,5.44,B,2.5,3.0,9.2,8.25,10.0,7.0,,0,2,毛里求斯|塞舌尔,MT4|MT5|自有平台|自有,false,true,行业目录 + 官网披露,https://paipaifx.com/b/orbex.html
 q8-trade,Q8 Trade,Q8 Trade Ltd,科威特,零售CFD,T3,5.24,B,2.5,2.0,9.2,8.25,10.0,7.0,,1,1,塞舌尔,MT4|MT5|自有平台|自有,false,false,行业目录 + 官网披露,https://paipaifx.com/b/q8-trade.html
-swiss-markets,Swiss Markets,Swiss Markets Ltd,塞舌尔,零售CFD,T3,5.24,B,2.5,2.0,9.2,8.25,10.0,7.0,,0,1,塞舌尔,MT4|MT5|自有平台|自有,false,true,行业目录 + 官网披露,https://paipaifx.com/b/swiss-markets.html
-trading-sphere,Trading Sphere,Trading Sphere Ltd,塞舌尔,零售CFD,T3,5.24,B,2.5,2.0,9.2,8.25,10.0,7.0,,0,1,塞舌尔,MT4|MT5|自有平台|自有,false,true,行业目录 + 官网披露,https://paipaifx.com/b/trading-sphere.html
-umarkets,UMARKETS,UMARKETS Ltd,塞舌尔,零售CFD,T3,5.24,B,2.5,2.0,9.2,8.25,10.0,7.0,,0,1,塞舌尔,MT4|MT5|自有平台|自有,false,true,行业目录 + 官网披露,https://paipaifx.com/b/umarkets.html
-vpfx,VPFX,VPFX Ltd,瓦努阿图,零售CFD,T3,5.24,B,2.5,2.0,9.2,8.25,10.0,7.0,,0,1,瓦努阿图,MT4|MT5|自有平台|自有,false,true,行业目录 + 官网披露,https://paipaifx.com/b/vpfx.html
+swiss-markets,Swiss Markets,Swiss Markets Ltd,塞舌尔,零售CFD,T1,7.56,BBB,8.0,4.0,9.2,8.25,10.0,7.0,,3,3,塞浦路斯|毛里求斯|塞舌尔,MT4|MT5|自有平台|自有,false,true,行业目录 + 官网披露,https://paipaifx.com/b/swiss-markets.html
+trading-sphere,Trading Sphere,Trading Sphere Ltd,塞舌尔,零售CFD,T3,5.24,B,2.5,2.0,9.2,8.25,10.0,7.0,,1,1,塞舌尔,MT4|MT5|自有平台|自有,false,true,行业目录 + 官网披露,https://paipaifx.com/b/trading-sphere.html
+umarkets,UMARKETS,UMARKETS Ltd,塞舌尔,零售CFD,T3,4.41,C,1.0,0.5,9.2,8.25,10.0,7.0,,0,0,,MT4|MT5|自有平台|自有,false,true,行业目录 + 官网披露,https://paipaifx.com/b/umarkets.html
+vpfx,VPFX,VPFX Ltd,瓦努阿图,零售CFD,T2,6.42,BB,5.3,3.0,9.2,8.25,10.0,7.0,,2,2,纳闽|阿联酋,MT4|MT5|自有平台|自有,false,true,行业目录 + 官网披露,https://paipaifx.com/b/vpfx.html
 huatai-securities,HUATAI SECURITIES 华泰证券,"华泰证券股份有限公司（Huatai Securities Co., Ltd.）",中国江苏省,零售CFD,T2,5.22,B,5.5,2.0,0.0,0.0,10.0,7.5,prod|plat,1,1,中国香港,未披露,false,true,行业目录+官网披露,https://paipaifx.com/b/huatai-securities.html
-b253,亨达国际金融,亨达国际金融,澳大利亚,零售CFD,T2,5.16,B,5.5,3.0,4.0,5.0,10.0,7.5,,1,2,澳大利亚|中国香港,MT4|MT5,false,true,行业目录+官网披露,https://paipaifx.com/b/b253.html
+b253,亨达国际金融,亨达国际金融,澳大利亚,零售CFD,T1,6.03,BB,8.0,3.0,4.0,5.0,10.0,7.5,,1,2,澳大利亚|中国香港,MT4|MT5,false,true,行业目录+官网披露,https://paipaifx.com/b/b253.html
 bingx,BingX,BingX,塞舌尔,加密衍生品,T3,5.15,B,2.8,2.0,10.0,5.25,8.5,8.0,,1,1,奥地利,自有平台|FIX/API|API,false,true,公司公开资料,https://paipaifx.com/b/bingx.html
 myfxmarkets,MyfxMarkets,MYFX GROUP LIMITED,塞舌尔,零售CFD,T3,5.15,B,2.5,2,9.2,5.25,10.0,10.0,,1,1,塞舌尔,MT4|MT5,false,true,监管注册表/官网,https://paipaifx.com/b/myfxmarkets.html
 wise,Wise,Wise plc,英国,外汇支付·转账,T1,5.11,B,8.5,3.0,2.0,3.25,3.0,8.0,,0,2,英国|澳大利亚,自有平台,false,true,公司公开资料,https://paipaifx.com/b/wise.html
@@ -2248,17 +2248,17 @@ ssi-securities,SSI Securities,SSI Securities Corporation,越南,证券经纪,T2,
 xp-investimentos,XP Investimentos,XP Investimentos CCTVM S.A.,巴西,证券经纪,T2,4.97,C,5.8,2.0,0.0,5.25,4.0,10.0,prod,0,1,巴西,自有平台|API,false,true,监管注册表/官网,https://paipaifx.com/b/xp-investimentos.html
 yuanta-securities,Yuanta Securities,"Yuanta Securities Co., Ltd.",中国台湾,证券经纪,T2,4.97,C,5.8,2.0,0.0,5.25,4.0,10.0,prod,0,1,中国台湾,自有平台|API,false,true,监管注册表/官网,https://paipaifx.com/b/yuanta-securities.html
 zerodha,Zerodha,Zerodha Broking Ltd.,印度,证券经纪,T2,4.97,C,5.8,2.0,0.0,5.25,4.0,10.0,prod,0,1,印度,自有平台|API,false,true,监管注册表/官网,https://paipaifx.com/b/zerodha.html
-alpari,Alpari,Alpari Ltd,毛里求斯,零售CFD,T3,4.96,C,2.5,2.0,8.4,5.0,10.0,10.0,,0,1,毛里求斯,MT4|MT5,false,true,监管注册表/官网,https://paipaifx.com/b/alpari.html
-amarkets,Amarkets,Amarkets Group,英属维尔京,零售CFD,T3,4.96,C,2.5,2.0,8.4,5.0,10.0,10.0,,0,1,英属维尔京,MT4|MT5,false,true,监管注册表/官网,https://paipaifx.com/b/amarkets.html
-axiory,Axiory,Axiory Global Ltd,伯利兹,零售CFD,T3,4.96,C,2.5,2.0,8.4,5.0,10.0,10.0,,0,1,伯利兹,MT4|MT5,false,true,监管注册表/官网,https://paipaifx.com/b/axiory.html
-fxchoice,FXChoice,FXChoice Ltd,伯利兹,零售CFD,T3,4.96,C,2.5,2.0,8.4,5.0,10.0,10.0,,0,1,伯利兹,MT4|MT5,false,true,监管注册表/官网,https://paipaifx.com/b/fxchoice.html
-gerchik-and-co,Gerchik & Co,Gerchik & Co,毛里求斯,零售CFD,T3,4.96,C,2.5,2.0,8.4,5.0,10.0,10.0,,0,1,毛里求斯,MT4|MT5,false,true,监管注册表/官网,https://paipaifx.com/b/gerchik-and-co.html
-headway,Headway,Headway,伯利兹,零售CFD,T3,4.96,C,2.5,2.0,8.4,5.0,10.0,10.0,,0,1,伯利兹,MT4|MT5,false,true,监管注册表/官网,https://paipaifx.com/b/headway.html
-nordfx,NordFX,NordFX,英属维尔京,零售CFD,T3,4.96,C,2.5,2.0,8.4,5.0,10.0,10.0,,0,1,英属维尔京,MT4|MT5,false,true,监管注册表/官网,https://paipaifx.com/b/nordfx.html
-worldwide-markets,WorldWide Markets,WorldWide Markets,英属维尔京,零售CFD,T3,4.96,C,2.5,2.0,8.4,5.0,10.0,10.0,,0,1,英属维尔京,MT4|MT5,false,true,监管注册表/官网,https://paipaifx.com/b/worldwide-markets.html
+alpari,Alpari,Alpari Ltd,毛里求斯,零售CFD,T3,4.96,C,2.5,2.0,8.4,5.0,10.0,10.0,,0,1,科摩罗,MT4|MT5,false,true,监管注册表/官网,https://paipaifx.com/b/alpari.html
+amarkets,Amarkets,Amarkets Group,英属维尔京,零售CFD,T3,5.36,B,2.5,4.0,8.4,5.0,10.0,10.0,,3,3,科摩罗|库克群岛|圣文森特,MT4|MT5,false,true,监管注册表/官网,https://paipaifx.com/b/amarkets.html
+axiory,Axiory,Axiory Global Ltd,伯利兹,零售CFD,T3,5.16,B,2.5,3.0,8.4,5.0,10.0,10.0,,2,2,伯利兹|毛里求斯,MT4|MT5,false,true,监管注册表/官网,https://paipaifx.com/b/axiory.html
+fxchoice,FXChoice,FXChoice Ltd,伯利兹,零售CFD,T3,4.96,C,2.5,2.0,8.4,5.0,10.0,10.0,,1,1,伯利兹,MT4|MT5,false,true,监管注册表/官网,https://paipaifx.com/b/fxchoice.html
+gerchik-and-co,Gerchik & Co,Gerchik & Co,毛里求斯,零售CFD,T3,5.16,B,2.5,3.0,8.4,5.0,10.0,10.0,,1,2,毛里求斯|瓦努阿图,MT4|MT5,false,true,监管注册表/官网,https://paipaifx.com/b/gerchik-and-co.html
+headway,Headway,Headway,伯利兹,零售CFD,T2,6.14,BB,5.3,3.0,8.4,5.0,10.0,10.0,,2,2,南非|圣文森特,MT4|MT5,false,true,监管注册表/官网,https://paipaifx.com/b/headway.html
+nordfx,NordFX,NordFX,英属维尔京,零售CFD,T3,5.36,B,2.5,4.0,8.4,5.0,10.0,10.0,,3,3,塞舌尔|毛里求斯|圣文森特,MT4|MT5,false,true,监管注册表/官网,https://paipaifx.com/b/nordfx.html
+worldwide-markets,WorldWide Markets,WorldWide Markets,英属维尔京,零售CFD,T1,7.09,BBB,8.0,3.0,8.4,5.0,10.0,10.0,,1,2,英属维尔京|英国,MT4|MT5,false,true,监管注册表/官网,https://paipaifx.com/b/worldwide-markets.html
 traderstrust,Traders Trust,Traders Trust Ltd,塞舌尔,零售CFD,T3,4.95,C,2.5,2,9.2,3.25,10.0,10.0,,1,1,塞舌尔,MT4,false,true,监管注册表/官网,https://paipaifx.com/b/traderstrust.html
-sgt-markets,SGT Markets,Sterling Gent Trading Ltd,英属维尔京群岛,零售CFD,T3,4.91,C,2.5,2,8,5.25,10.0,10.0,,1,1,英属维尔京群岛,MT4|MT5,false,true,监管注册表/官网,https://paipaifx.com/b/sgt-markets.html
-wmax,WMAX 威马证券,Wmax Broker Ltd（科摩罗联盟注册号 15936；Wmax 为其品牌名）,科摩罗,零售CFD,T2,4.78,C,5.5,2.0,4.0,3.25,10.0,7.5,,1,1,澳大利亚,自有平台,false,true,行业目录+官网披露,https://paipaifx.com/b/wmax.html
+sgt-markets,SGT Markets,Sterling Gent Trading Ltd,英属维尔京群岛,零售CFD,T3,4.91,C,2.5,2,8,5.25,10.0,10.0,,1,1,英属维尔京,MT4|MT5,false,true,监管注册表/官网,https://paipaifx.com/b/sgt-markets.html
+wmax,WMAX 威马证券,Wmax Broker Ltd（科摩罗联盟注册号 15936；Wmax 为其品牌名）,科摩罗,零售CFD,T1,5.86,B,8.0,3.0,4.0,3.25,10.0,7.5,,1,2,澳大利亚|科摩罗,自有平台,false,true,行业目录+官网披露,https://paipaifx.com/b/wmax.html
 currencies-direct,Currencies Direct,Currencies Direct Ltd,英国,外汇支付·转账,T1,4.73,C,8.0,2.0,2.0,3.25,3.0,8.0,,0,1,英国,自有平台,false,true,公司公开资料,https://paipaifx.com/b/currencies-direct.html
 ebury,Ebury,Ebury Partners UK Ltd,英国,外汇支付·转账,T1,4.73,C,8.0,2.0,2.0,3.25,3.0,8.0,,0,1,英国,自有平台,false,true,公司公开资料,https://paipaifx.com/b/ebury.html
 moneycorp,Moneycorp,Moneycorp Group,英国,外汇支付·转账,T1,4.73,C,8.0,2.0,2.0,3.25,3.0,8.0,,0,1,英国,自有平台,false,true,公司公开资料,https://paipaifx.com/b/moneycorp.html
@@ -2267,14 +2267,14 @@ rationalfx,RationalFX,RationalFX Ltd,英国,外汇支付·转账,T1,4.73,C,8.0,2
 worldfirst,WorldFirst,WorldFirst UK Ltd,英国,外汇支付·转账,T1,4.73,C,8.0,2.0,2.0,3.25,3.0,8.0,,0,1,英国,自有平台,false,true,公司公开资料,https://paipaifx.com/b/worldfirst.html
 citivalores,Citivalores,Citivalores S.A. Comisionista de Bolsa,美国,证券经纪,T2,4.72,C,5.8,2.0,0.0,3.25,4.0,10.0,prod,0,1,哥伦比亚,自有平台,false,true,监管注册表/官网,https://paipaifx.com/b/citivalores.html
 keytrade-bank,Keytrade Bank,"Keytrade Bank, Belgian branch of Arkéa Direct Bank SA",比利时,证券经纪,T2,4.72,C,5.8,2.0,0.0,3.25,4.0,10.0,prod,0,1,比利时,自有平台,false,true,监管注册表/官网,https://paipaifx.com/b/keytrade-bank.html
-exoraprime,ExoraPrime,ExoraPrime,圣文森特,零售CFD,T3,4.71,C,2.5,2.0,8.4,2.5,10.0,10.0,,0,1,圣文森特,MT5,false,true,监管注册表/官网,https://paipaifx.com/b/exoraprime.html
-forex4you,Forex4you,Forex4you,英属维尔京,零售CFD,T3,4.71,C,2.5,2.0,8.4,2.5,10.0,10.0,,0,1,英属维尔京,MT4,false,true,监管注册表/官网,https://paipaifx.com/b/forex4you.html
-fortune-prime-global,Fortune Prime Global,Fortune Prime Global Limited,未披露,零售CFD,T2,4.71,C,5.5,2.0,4.0,2.5,10.0,7.5,,1,1,澳大利亚,MT4,false,true,行业目录+官网披露,https://paipaifx.com/b/fortune-prime-global.html
-b266,英皇金融集团,英皇金融集团,中国香港,零售CFD,T2,4.71,C,5.5,2.0,4.0,2.5,10.0,7.5,,1,2,中国香港,MT4,false,true,行业目录+官网披露,https://paipaifx.com/b/b266.html
+exoraprime,ExoraPrime,ExoraPrime,圣文森特,零售CFD,T3,3.89,C,1.0,0.5,8.4,2.5,10.0,10.0,,0,0,,MT5,false,true,监管注册表/官网,https://paipaifx.com/b/exoraprime.html
+forex4you,Forex4you,Forex4you,英属维尔京,零售CFD,T3,4.91,C,2.5,3.0,8.4,2.5,10.0,10.0,,2,2,英属维尔京|毛里求斯,MT4,false,true,监管注册表/官网,https://paipaifx.com/b/forex4you.html
+fortune-prime-global,Fortune Prime Global,Fortune Prime Global Limited,未披露,零售CFD,T1,5.78,B,8.0,3.0,4.0,2.5,10.0,7.5,,2,2,澳大利亚|瓦努阿图,MT4,false,true,行业目录+官网披露,https://paipaifx.com/b/fortune-prime-global.html
+b266,英皇金融集团,英皇金融集团,中国香港,零售CFD,T1,5.58,B,8.0,2.0,4.0,2.5,10.0,7.5,,1,2,中国香港,MT4,false,true,行业目录+官网披露,https://paipaifx.com/b/b266.html
 golday,金盛贵金属GOLDAY,"香港金盛贵金属有限公司 / GOLDAY PRECIOUS METALS CO., LIMITED",中国香港,零售CFD,T2,4.66,C,5.0,2.0,0.0,2.5,10.0,7.5,prod,0,1,中国香港,MT5,false,true,行业目录+官网披露,https://paipaifx.com/b/golday.html
-decode-global,Decode Global,Decode Global,澳大利亚,零售CFD,T2,4.56,C,5.5,2.0,2.0,5.0,10.0,7.5,,1,1,澳大利亚,MT4|MT5,false,true,行业目录+官网披露,https://paipaifx.com/b/decode-global.html
+decode-global,Decode Global,Decode Global,澳大利亚,零售CFD,T1,5.63,B,8.0,3.0,2.0,5.0,10.0,7.5,,2,2,澳大利亚|瓦努阿图,MT4|MT5,false,true,行业目录+官网披露,https://paipaifx.com/b/decode-global.html
 hatc,华安泰昌HATC,Hua An Tai Chang Global Limited（華安泰昌有限公司）,科摩罗,零售CFD,T2,4.53,C,5.0,2.0,4.0,2.5,10.0,7.5,,0,1,中国香港,MT5,false,true,行业目录+官网披露,https://paipaifx.com/b/hatc.html
-gkfx,GKFX,GKFX Financial Services,英国,零售CFD,T3,4.41,C,1.0,0.5,9.2,8.25,10.0,7.0,,0,0,,MT4|MT5|自有平台|自有,false,false,行业目录 + 官网披露,https://paipaifx.com/b/gkfx.html
+gkfx,GKFX,GKFX Financial Services,英国,零售CFD,T1,7.67,BBB,8.3,4.0,9.2,8.25,10.0,7.0,,0,3,马耳他|南非|英属维尔京,MT4|MT5|自有平台|自有,false,false,行业目录 + 官网披露,https://paipaifx.com/b/gkfx.html
 bitget,Bitget,Bitget Ltd,塞舌尔,加密衍生品,T3,4.22,C,1.0,0.5,10.0,5.25,8.5,8.0,,0,0,,自有平台|FIX/API|API,false,false,公司公开资料,https://paipaifx.com/b/bitget.html
 mexc,MEXC,MEXC Global,塞舌尔,加密衍生品,T3,4.22,C,1.0,0.5,10.0,5.25,8.5,8.0,,0,0,,自有平台|FIX/API|API,false,false,公司公开资料,https://paipaifx.com/b/mexc.html
 dex-1inch,1inch,1inch,多链,加密衍生品(DEX),T3,4.15,C,1.0,0.5,10.0,5.25,8.5,7.0,,0,0,,自有平台|API,false,false,公司公开资料/行业榜单,https://paipaifx.com/b/dex-1inch.html
@@ -2350,16 +2350,16 @@ dex-velodrome,Velodrome,Velodrome,Base,加密衍生品(DEX),T3,4.15,C,1.0,0.5,10
 dex-velora-paraswap,Velora (ParaSwap),Velora（原 ParaSwap）,多链,加密衍生品(DEX),T3,4.15,C,1.0,0.5,10.0,5.25,8.5,7.0,,0,0,,自有平台|API,false,false,公司公开资料/行业榜单,https://paipaifx.com/b/dex-velora-paraswap.html
 cex-weex,WEEX,WEEX,未标明,加密衍生品,T3,4.15,C,1.0,0.5,10.0,5.25,8.5,7.0,,0,0,,自有平台|API,false,false,公司公开资料/行业榜单,https://paipaifx.com/b/cex-weex.html
 b249,金利宝环球,Gold Label Global（金利宝环球）,中国香港,零售CFD,T2,4.03,C,1.0,0.5,10.0,2.5,10.0,7.5,,0,0,,MT5,false,false,行业目录+官网披露,https://paipaifx.com/b/b249.html
-fibogroup,FIBOGroup,FIBO GROUP LTD,塞浦路斯,零售CFD,T2,3.98,C,1.0,0.5,6.0,10.0,10.0,7.5,,0,0,,MT4|MT5|cTrader|自有平台,false,false,行业目录+官网披露,https://paipaifx.com/b/fibogroup.html
+fibogroup,FIBOGroup,FIBO GROUP LTD,塞浦路斯,零售CFD,T3,4.81,C,2.5,2.0,6.0,10.0,10.0,7.5,,0,1,英属维尔京,MT4|MT5|cTrader|自有平台,false,false,行业目录+官网披露,https://paipaifx.com/b/fibogroup.html
 cbcx,CBCX,CBCX MARKETS LIMITED,英国,零售CFD,T2,3.88,C,1.0,0.5,8.0,5.0,10.0,7.5,,0,0,,MT4|MT5,false,false,行业目录+官网披露,https://paipaifx.com/b/cbcx.html
-grand-markets,GRAND MARKETS,GRAND MARKETS,未披露,零售CFD,T2,3.88,C,1.0,0.5,8.0,5.0,10.0,7.5,,0,0,,MT4|MT5,false,false,行业目录+官网披露,https://paipaifx.com/b/grand-markets.html
+grand-markets,GRAND MARKETS,GRAND MARKETS,未披露,零售CFD,T1,7.03,BBB,8.0,4.0,8.0,5.0,10.0,7.5,,0,3,科摩罗|澳大利亚|毛里求斯,MT4|MT5,false,false,行业目录+官网披露,https://paipaifx.com/b/grand-markets.html
 torfx,TorFX,TorFX Ltd,英国,外汇支付·转账,T1,3.79,C,5.3,2.0,2.0,3.25,3.0,8.0,,0,1,英国,自有平台,false,true,公司公开资料,https://paipaifx.com/b/torfx.html
-ultima-markets,Ultima Markets,Ultima Markets,澳大利亚,零售CFD,T2,3.48,C,1.0,0.5,6.0,5.0,10.0,7.5,,0,0,,MT4|MT5,false,false,行业目录+官网披露,https://paipaifx.com/b/ultima-markets.html
+ultima-markets,Ultima Markets,Ultima Markets,澳大利亚,零售CFD,T1,6.74,BB,8.3,4.0,6.0,5.0,10.0,7.5,,0,3,英国|毛里求斯|南非,MT4|MT5,false,false,行业目录+官网披露,https://paipaifx.com/b/ultima-markets.html
 equiti-capital,Equiti Capital,Equiti Capital UK Limited,英国,机构B2B,T1,3.24,C,1.0,0.5,5.0,6.0,6.0,10.0,,0,0,,MT4|MT5|自有平台,false,false,监管注册表/官网,https://paipaifx.com/b/equiti-capital.html
 integral,Integral,Integral Development Corp.,美国,技术/平台,T1,2.98,C,1.0,0.5,5.6,5.25,4.0,8.0,,0,0,,自有平台|FIX/API|FIX|自有,false,false,公司公开资料,https://paipaifx.com/b/integral.html
 cg-fintech,CG FinTech,GTrade LC Limited,澳大利亚,零售CFD,T2,2.85,C,1.0,0.5,0.0,5.0,10.0,7.5,prod,0,0,,MT4|MT5,false,false,行业目录+官网披露,https://paipaifx.com/b/cg-fintech.html
 fidelity,Fidelity,Fidelity,未披露,零售CFD,T2,2.54,C,1.0,0.5,0.0,0.0,10.0,7.5,prod|plat,0,0,,未披露,false,false,行业目录+官网披露,https://paipaifx.com/b/fidelity.html
-ace-markets,Ace Markets,Ace Markets,未披露,零售CFD,T2,2.51,C,1.0,0.5,2.0,3.25,10.0,7.5,,0,0,,自有平台,false,false,行业目录+官网披露,https://paipaifx.com/b/ace-markets.html
+ace-markets,Ace Markets,Ace Markets,未披露,零售CFD,T1,5.26,B,8.0,2.0,2.0,3.25,10.0,7.5,,0,1,新西兰,自有平台,false,false,行业目录+官网披露,https://paipaifx.com/b/ace-markets.html
 hkgx-260,万成金号有限公司,万成金号有限公司,中国香港,贵金属现货,T3,2.18,C,1.0,0.5,2.0,2.0,6.0,9.0,plat,0,0,,,false,false,交易所官方行员名册,https://paipaifx.com/b/hkgx-260.html
 hkgx-103,万祥实业有限公司,万祥实业有限公司,中国香港,贵金属现货,T3,2.18,C,1.0,0.5,2.0,2.0,6.0,9.0,plat,0,0,,,false,false,交易所官方行员名册,https://paipaifx.com/b/hkgx-103.html
 hkgx-121,世汇金业有限公司,世汇金业有限公司,中国香港,贵金属现货,T3,2.18,C,1.0,0.5,2.0,2.0,6.0,9.0,plat,0,0,,,false,false,交易所官方行员名册,https://paipaifx.com/b/hkgx-121.html
@@ -2408,82 +2408,82 @@ hkgx-113,钜成金号有限公司,钜成金号有限公司,中国香港,贵金�
 hkgx-224,香港小本买卖珠宝有限公司,香港小本买卖珠宝有限公司 (前称:香港小本买卖珠宝有限公司),中国香港,贵金属现货,T3,2.18,C,1.0,0.5,2.0,2.0,6.0,9.0,plat,0,0,,,false,false,交易所官方行员名册,https://paipaifx.com/b/hkgx-224.html
 hkgx-105,鸿光金业有限公司,鸿光金业有限公司,中国香港,贵金属现货,T3,2.18,C,1.0,0.5,2.0,2.0,6.0,9.0,plat,0,0,,,false,false,交易所官方行员名册,https://paipaifx.com/b/hkgx-105.html
 hkgx-073,齐荣金号有限公司,齐荣金号有限公司,中国香港,贵金属现货,T3,2.18,C,1.0,0.5,2.0,2.0,6.0,9.0,plat,0,0,,,false,false,交易所官方行员名册,https://paipaifx.com/b/hkgx-073.html
-apogeex,ApogeeX,APOGEEX AU PTY LTD（ASIC AFSL 505077 持牌人）；集团另有 ApogeeX Capital (MU) Limited / ApogeeX ZA (PTY) LTD / ApogeeX Capital LLC,澳大利亚（Sydney NSW 2000）；集团另有毛里求斯、南非、圣文森特实体,零售CFD,T1,7.48,BBB,8.0,3.0,10.0,5.75,10.0,10.0,,2,2,澳大利亚|毛里求斯,MT5|WebTrader,false,true,data.gov.au ASIC AFS Licensee Dataset（2026-11-12）+ Australian Business Register + FSC Mauritius Online Public Register + axfx.com 官网 + 2026-11-25 Media OutReach 品牌披露（2026-11-28 核实）,https://paipaifx.com/b/apogeex.html
-lirunex,Lirunex,Lirunex Ltd（CySEC 牌照 338/17 持牌人，公司注册号 353862）；集团另列毛里求斯/纳闽/阿联酋/圣文森特实体,塞浦路斯（CySEC 持牌实体）；集团另有毛里求斯、纳闽、阿联酋与圣文森特实体,零售CFD,T2,6.76,BB,5.8,2.0,10.0,8.25,10.0,10.0,,1,1,塞浦路斯,MT4|MT5|WebTrader|自有App,false,true,CySEC 官方登记册与 Approved Domains 页 + 日本关东财务局/FSA 警告（IOSCO I-SCAN 交叉引用） + BaFin VYNEX Trade 警告（2026-03-12） + lirunex.co 集团监管页 + lirunex.global 官网 + Trustpilot/BrokersView 投诉（2026-11-28 核实）,https://paipaifx.com/b/lirunex.html
+apogeex,ApogeeX,APOGEEX AU PTY LTD（ASIC AFSL 505077 持牌人）；集团另有 ApogeeX Capital (MU) Limited / ApogeeX ZA (PTY) LTD / ApogeeX Capital LLC,澳大利亚（Sydney NSW 2000）；集团另有毛里求斯、南非、圣文森特实体,零售CFD,T1,7.79,BBB,8.3,4.0,10.0,5.75,10.0,10.0,,3,3,澳大利亚|南非|毛里求斯,MT5|WebTrader,false,true,data.gov.au ASIC AFS Licensee Dataset（2026-11-12）+ Australian Business Register + FSC Mauritius Online Public Register + axfx.com 官网 + 2026-11-25 Media OutReach 品牌披露（2026-11-28 核实）,https://paipaifx.com/b/apogeex.html
+lirunex,Lirunex,Lirunex Ltd（CySEC 牌照 338/17 持牌人，公司注册号 353862）；集团另列毛里求斯/纳闽/阿联酋/圣文森特实体,塞浦路斯（CySEC 持牌实体）；集团另有毛里求斯、纳闽、阿联酋与圣文森特实体,零售CFD,T2,7.29,BBB,5.6,5.0,10.0,8.25,10.0,10.0,,4,4,塞浦路斯|阿联酋|毛里求斯|纳闽,MT4|MT5|WebTrader|自有App,false,true,CySEC 官方登记册与 Approved Domains 页 + 日本关东财务局/FSA 警告（IOSCO I-SCAN 交叉引用） + BaFin VYNEX Trade 警告（2026-03-12） + lirunex.co 集团监管页 + lirunex.global 官网 + Trustpilot/BrokersView 投诉（2026-11-28 核实）,https://paipaifx.com/b/lirunex.html
 26-degrees,26 Degrees,26 DEGREES GLOBAL MARKETS PTY LTD,澳大利亚（North Sydney NSW 2060）,零售CFD,T1,6.03,BB,8,2,6,6,4,10,,1,1,澳大利亚,Iress|FlexTrade|TraderEvolution|FIX API|oneZero,false,true,data.gov.au ASIC AFS Licensee Dataset（2026-11-12）+ 机构官网/产品披露文件（2026-11-29 核实）,https://paipaifx.com/b/26-degrees.html
-afmoom,AFMOOM,AFMOOM TRADING PTY LTD,澳大利亚（South Perth WA）,外汇/衍生品经纪,T1,6.30,BB,8,2,0,0,0,10,prod|plat|type,1,1,澳大利亚,,false,true,data.gov.au ASIC AFS Licensee Dataset（2026-11-12）+ 机构官网/产品披露文件（2026-11-29 核实）,https://paipaifx.com/b/afmoom.html
-alphastream,AlphaStream,ALPHASTREAM MARKETS PTY LTD,澳大利亚（Adelaide SA）,外汇/衍生品经纪,T1,6.30,BB,8,2,0,0,0,10,prod|plat|type,1,1,澳大利亚,,false,true,data.gov.au ASIC AFS Licensee Dataset（2026-11-12）+ 机构官网/产品披露文件（2026-11-29 核实）,https://paipaifx.com/b/alphastream.html
-ebonfx,EbonFX,EBONFX AUSTRALIA PTY LTD,澳大利亚（Sydney NSW）,外汇/衍生品经纪,T1,6.30,BB,8,2,0,0,0,10,prod|plat|type,1,1,澳大利亚,,false,true,data.gov.au ASIC AFS Licensee Dataset（2026-11-12）+ 机构官网/产品披露文件（2026-11-29 核实）,https://paipaifx.com/b/ebonfx.html
-echuca-trading,Echuca Trading,ECHUCA TRADING PTY LTD,澳大利亚（Sydney NSW）,外汇/衍生品经纪,T1,6.30,BB,8,2,0,0,0,10,prod|plat|type,1,1,澳大利亚,,false,true,data.gov.au ASIC AFS Licensee Dataset（2026-11-12）+ 机构官网/产品披露文件（2026-11-29 核实）,https://paipaifx.com/b/echuca-trading.html
+afmoom,AFMOOM,AFMOOM TRADING PTY LTD,澳大利亚（South Perth WA）,外汇/衍生品经纪,T1,6.30,BB,8,2,0,0,0,10,prod|plat|type,0,1,澳大利亚,,false,true,data.gov.au ASIC AFS Licensee Dataset（2026-11-12）+ 机构官网/产品披露文件（2026-11-29 核实）,https://paipaifx.com/b/afmoom.html
+alphastream,AlphaStream,ALPHASTREAM MARKETS PTY LTD,澳大利亚（Adelaide SA）,外汇/衍生品经纪,T1,6.30,BB,8,2,0,0,0,10,prod|plat|type,0,1,澳大利亚,,false,true,data.gov.au ASIC AFS Licensee Dataset（2026-11-12）+ 机构官网/产品披露文件（2026-11-29 核实）,https://paipaifx.com/b/alphastream.html
+ebonfx,EbonFX,EBONFX AUSTRALIA PTY LTD,澳大利亚（Sydney NSW）,外汇/衍生品经纪,T1,6.30,BB,8,2,0,0,0,10,prod|plat|type,0,1,澳大利亚,,false,true,data.gov.au ASIC AFS Licensee Dataset（2026-11-12）+ 机构官网/产品披露文件（2026-11-29 核实）,https://paipaifx.com/b/ebonfx.html
+echuca-trading,Echuca Trading,ECHUCA TRADING PTY LTD,澳大利亚（Sydney NSW）,外汇/衍生品经纪,T1,6.30,BB,8,2,0,0,0,10,prod|plat|type,0,1,澳大利亚,,false,true,data.gov.au ASIC AFS Licensee Dataset（2026-11-12）+ 机构官网/产品披露文件（2026-11-29 核实）,https://paipaifx.com/b/echuca-trading.html
 ecn-trade-au,ECN Trade,ECN TRADE PTY LTD,澳大利亚（Sydney NSW）,零售CFD,T1,6.21,BB,8,2,7,5,5,10,,1,1,澳大利亚,MetaTrader 4（桌面/移动）,false,true,data.gov.au ASIC AFS Licensee Dataset（2026-11-12）+ 机构官网/产品披露文件（2026-11-29 核实）,https://paipaifx.com/b/ecn-trade-au.html
 fmgp,FMGP Trading,FMGP TRADING GROUP PTY LTD,澳大利亚（Sydney NSW）,外汇/衍生品经纪,T1,6.30,BB,8,2,0,0,0,10,prod|plat|type,1,1,澳大利亚,,false,true,data.gov.au ASIC AFS Licensee Dataset（2026-11-12）+ 机构官网/产品披露文件（2026-11-29 核实）,https://paipaifx.com/b/fmgp.html
-focus-markets,Focus Markets,FOCUS MARKETS PTY LTD,澳大利亚（Melbourne VIC）,零售CFD,T1,6.82,BB,8,2,8,7.5,7,10,,1,1,澳大利亚,MetaTrader 5|TradeLocker,false,true,data.gov.au ASIC AFS Licensee Dataset（2026-11-12）+ 机构官网/产品披露文件（2026-11-29 核实）,https://paipaifx.com/b/focus-markets.html
+focus-markets,Focus Markets,FOCUS MARKETS PTY LTD,澳大利亚（Melbourne VIC）,零售CFD,T1,7.02,BBB,8.0,3.0,8,7.5,7,10,,2,2,澳大利亚|毛里求斯,MetaTrader 5|TradeLocker,false,true,data.gov.au ASIC AFS Licensee Dataset（2026-11-12）+ 机构官网/产品披露文件（2026-11-29 核实）,https://paipaifx.com/b/focus-markets.html
 forex-sport,Forex Sport,FOREX SPORT PTY. LTD.,澳大利亚（Melbourne VIC）,外汇/衍生品经纪,T1,6.30,BB,8,2,0,0,0,10,prod|plat|type,1,1,澳大利亚,,false,true,data.gov.au ASIC AFS Licensee Dataset（2026-11-12）+ 机构官网/产品披露文件（2026-11-29 核实）,https://paipaifx.com/b/forex-sport.html
 hifx-au,HiFX Australia,HIFX AUSTRALIA PTY LTD,澳大利亚（Sydney NSW）,外汇/衍生品经纪,T1,6.30,BB,8,2,0,0,0,10,prod|plat|type,1,1,澳大利亚,,false,true,data.gov.au ASIC AFS Licensee Dataset（2026-11-12）+ 机构官网/产品披露文件（2026-11-29 核实）,https://paipaifx.com/b/hifx-au.html
 ifm-au,IFM Intelligent Financial Markets,INTELLIGENT FINANCIAL MARKETS PTY LTD,澳大利亚（North Sydney NSW）,外汇/衍生品经纪,T1,6.30,BB,8,2,0,0,0,10,prod|plat|type,1,1,澳大利亚,,false,true,data.gov.au ASIC AFS Licensee Dataset（2026-11-12）+ 机构官网/产品披露文件（2026-11-29 核实）,https://paipaifx.com/b/ifm-au.html
-jarden-au,Jarden Australia,JARDEN AUSTRALIA PTY LTD,澳大利亚（Sydney NSW）,外汇/衍生品经纪,T1,6.30,BB,8,2,0,0,0,10,prod|plat|type,1,1,澳大利亚,,false,true,data.gov.au ASIC AFS Licensee Dataset（2026-11-12）+ 机构官网/产品披露文件（2026-11-29 核实）,https://paipaifx.com/b/jarden-au.html
-jr-trade,JR Trade,JR TRADE PTY LTD,澳大利亚（Sydney NSW）,外汇/衍生品经纪,T1,6.30,BB,8,2,0,0,0,10,prod|plat|type,1,1,澳大利亚,,false,true,data.gov.au ASIC AFS Licensee Dataset（2026-11-12）+ 机构官网/产品披露文件（2026-11-29 核实）,https://paipaifx.com/b/jr-trade.html
-msquare-group,MSquare Group,MSQUARE GROUP PTY LTD,澳大利亚（Sydney NSW）,外汇/衍生品经纪,T1,6.30,BB,8,2,0,0,0,10,prod|plat|type,1,1,澳大利亚,,false,true,data.gov.au ASIC AFS Licensee Dataset（2026-11-12）+ 机构官网/产品披露文件（2026-11-29 核实）,https://paipaifx.com/b/msquare-group.html
-stratos-trading,Stratos Trading,STRATOS TRADING PTY. LIMITED,澳大利亚（Melbourne VIC）,外汇/衍生品经纪,T1,6.30,BB,8,2,0,0,0,10,prod|plat|type,1,1,澳大利亚,,false,true,data.gov.au ASIC AFS Licensee Dataset（2026-11-12）+ 机构官网/产品披露文件（2026-11-29 核实）,https://paipaifx.com/b/stratos-trading.html
-zero-markets-au,Zero Markets,ZERO MARKETS AUSTRALIA PTY LTD,澳大利亚（Sydney NSW）,零售CFD,T1,7.15,BBB,8,2,9,8,8,10,,1,1,澳大利亚,MT4|MT5|TradingView|BlackArrow|ZERO App,false,true,data.gov.au ASIC AFS Licensee Dataset（2026-11-12）+ 机构官网/产品披露文件（2026-11-29 核实）,https://paipaifx.com/b/zero-markets-au.html
-moomoo-sg,Moomoo,MOOMOO FINANCIAL SINGAPORE PTE. LTD.,"新加坡（10 Marina Boulevard, MBFC Tower 2, Singapore 018983）",零售CFD,T1,7.05,BBB,8,2,8.5,8,8,10,,1,1,新加坡,moomoo App（桌面/移动/网页）,false,true,MAS Financial Institutions Directory（eservices.mas.gov.sg/fid）+ 机构官网（2026-11-29 核实）,https://paipaifx.com/b/moomoo-sg.html
+jarden-au,Jarden Australia,JARDEN AUSTRALIA PTY LTD,澳大利亚（Sydney NSW）,外汇/衍生品经纪,T1,6.30,BB,8,2,0,0,0,10,prod|plat|type,0,1,澳大利亚,,false,true,data.gov.au ASIC AFS Licensee Dataset（2026-11-12）+ 机构官网/产品披露文件（2026-11-29 核实）,https://paipaifx.com/b/jarden-au.html
+jr-trade,JR Trade,JR TRADE PTY LTD,澳大利亚（Sydney NSW）,外汇/衍生品经纪,T1,6.30,BB,8,2,0,0,0,10,prod|plat|type,0,1,澳大利亚,,false,true,data.gov.au ASIC AFS Licensee Dataset（2026-11-12）+ 机构官网/产品披露文件（2026-11-29 核实）,https://paipaifx.com/b/jr-trade.html
+msquare-group,MSquare Group,MSQUARE GROUP PTY LTD,澳大利亚（Sydney NSW）,外汇/衍生品经纪,T1,6.30,BB,8,2,0,0,0,10,prod|plat|type,0,1,澳大利亚,,false,true,data.gov.au ASIC AFS Licensee Dataset（2026-11-12）+ 机构官网/产品披露文件（2026-11-29 核实）,https://paipaifx.com/b/msquare-group.html
+stratos-trading,Stratos Trading,STRATOS TRADING PTY. LIMITED,澳大利亚（Melbourne VIC）,外汇/衍生品经纪,T1,6.30,BB,8,2,0,0,0,10,prod|plat|type,0,1,澳大利亚,,false,true,data.gov.au ASIC AFS Licensee Dataset（2026-11-12）+ 机构官网/产品披露文件（2026-11-29 核实）,https://paipaifx.com/b/stratos-trading.html
+zero-markets-au,Zero Markets,ZERO MARKETS AUSTRALIA PTY LTD,澳大利亚（Sydney NSW）,零售CFD,T1,7.65,BBB,8.3,4.0,9,8,8,10,,4,3,澳大利亚|新西兰|毛里求斯,MT4|MT5|TradingView|BlackArrow|ZERO App,false,true,data.gov.au ASIC AFS Licensee Dataset（2026-11-12）+ 机构官网/产品披露文件（2026-11-29 核实）,https://paipaifx.com/b/zero-markets-au.html
+moomoo-sg,Moomoo,MOOMOO FINANCIAL SINGAPORE PTE. LTD.,"新加坡（10 Marina Boulevard, MBFC Tower 2, Singapore 018983）",零售CFD,T1,7.05,BBB,8,2,8.5,8,8,10,,2,1,新加坡,moomoo App（桌面/移动/网页）,false,true,MAS Financial Institutions Directory（eservices.mas.gov.sg/fid）+ 机构官网（2026-11-29 核实）,https://paipaifx.com/b/moomoo-sg.html
 starx-sg,StarX Capital,STARX CAPITAL MARKETS PTE. LTD.,"新加坡（1 Temasek Avenue, #30-01B Millenia Tower, Singapore 039192）",零售CFD,T1,6.57,BB,8,2,7.5,6,7,10,,1,1,新加坡,,false,true,MAS Financial Institutions Directory（eservices.mas.gov.sg/fid）+ 机构官网（2026-11-29 核实）,https://paipaifx.com/b/starx-sg.html
-caxton-sg,Caxton,CAXTON (SINGAPORE) PTE. LTD.,"新加坡（8 Marina View, #14-05 Asia Square Tower 1, Singapore 018960）",零售CFD,T1,6.47,BB,8,2,7,6,7,10,,1,1,新加坡,,false,true,MAS Financial Institutions Directory（eservices.mas.gov.sg/fid）+ 机构官网（2026-11-29 核实）,https://paipaifx.com/b/caxton-sg.html
-straits-sg,Straits Financial,STRAITS FINANCIAL SERVICES PTE. LTD.,"新加坡（9 Temasek Boulevard, #28-02 Suntec Tower Two, Singapore 038989）",零售CFD,T1,6.39,BB,8,2,7,6,6,10,,1,1,新加坡,,false,true,MAS Financial Institutions Directory（eservices.mas.gov.sg/fid）+ 机构官网（2026-11-29 核实）,https://paipaifx.com/b/straits-sg.html
+caxton-sg,Caxton,CAXTON (SINGAPORE) PTE. LTD.,"新加坡（8 Marina View, #14-05 Asia Square Tower 1, Singapore 018960）",零售CFD,T1,6.47,BB,8,2,7,6,7,10,,0,1,新加坡,,false,true,MAS Financial Institutions Directory（eservices.mas.gov.sg/fid）+ 机构官网（2026-11-29 核实）,https://paipaifx.com/b/caxton-sg.html
+straits-sg,Straits Financial,STRAITS FINANCIAL SERVICES PTE. LTD.,"新加坡（9 Temasek Boulevard, #28-02 Suntec Tower Two, Singapore 038989）",零售CFD,T1,6.39,BB,8,2,7,6,6,10,,0,1,新加坡,,false,true,MAS Financial Institutions Directory（eservices.mas.gov.sg/fid）+ 机构官网（2026-11-29 核实）,https://paipaifx.com/b/straits-sg.html
 arrowpoint-sg,Arrowpoint Investment Partners,ARROWPOINT INVESTMENT PARTNERS (SINGAPORE) PTE. LTD.,"新加坡（9 Straits View, #24-08 Marina One West Tower, Singapore 018937）",资本市场服务/资产管理,T1,6.30,BB,8,2,0,0,0,10,prod|plat|type,1,1,新加坡,,false,true,MAS Financial Institutions Directory（eservices.mas.gov.sg/fid）+ 机构官网（2026-11-29 核实）,https://paipaifx.com/b/arrowpoint-sg.html
 nanhua-sg,Nanhua Singapore,NANHUA SINGAPORE PTE. LTD.,"新加坡（4 Shenton Way, #18-04 SGX Centre 2, Singapore 068807）",资本市场服务/资产管理,T1,6.30,BB,8,2,0,0,0,10,prod|plat|type,1,1,新加坡,,false,true,MAS Financial Institutions Directory（eservices.mas.gov.sg/fid）+ 机构官网（2026-11-29 核实）,https://paipaifx.com/b/nanhua-sg.html
-bcs-forex,BCS Forex,ООО Брокеркредитсервис-Форекс,俄罗斯莫斯科,零售CFD,T2,5.89,B,5.5,2,8,7,7,10,,1,1,俄罗斯,MetaTrader 5（桌面/移动）,false,true,俄罗斯联邦中央银行官方册 + 机构官网（2026-11-29 核实）,https://paipaifx.com/b/bcs-forex.html
-finam-forex,Finam Forex,ООО ФИНАМ ФОРЕКС,俄罗斯莫斯科,零售CFD,T2,5.89,B,5.5,2,8,7,7,10,,1,1,俄罗斯,FinamTrade|QUIK|MT4|MT5|自研,false,true,俄罗斯联邦中央银行官方册 + 机构官网（2026-11-29 核实）,https://paipaifx.com/b/finam-forex.html
-mts-capital,MTS Capital,MTS CAPITAL COMPANY LIMITED,泰国曼谷,零售CFD,T2,5.69,B,5.5,2,7,7,7,10,,1,1,泰国,MTS MT5|Streaming|CQG|Trading Technologies (TT)|MTS AUTO TRADE,false,true,泰国证券交易委员会官方册 + 机构官网（2026-11-29 核实）,https://paipaifx.com/b/mts-capital.html
-acetop-global,Acetop Global Markets,Acetop Global Markets Limited,巴哈马拿骚,零售CFD,T2,5.89,B,5.5,2,8,7,7,10,,1,1,巴哈马,MetaTrader 5,false,true,巴哈马证券委员会官方册 + 机构官网（2026-11-29 核实）,https://paipaifx.com/b/acetop-global.html
-plotio-global,Plotio,Plotio Global Financial Limited,巴哈马拿骚,零售CFD,T2,5.69,B,5.5,2,7,7,7,10,,1,1,巴哈马,MetaTrader 5,false,true,巴哈马证券委员会官方册 + 机构官网（2026-11-29 核实）,https://paipaifx.com/b/plotio-global.html
-daman-markets,Daman Markets,DAMAN MARKETS FINANCIAL SERVICES L.L.C,阿联酋迪拜,零售CFD,T2,5.89,B,5.5,2,8,7,7,10,,1,1,阿联酋,MetaTrader 5；免掉期账户,false,true,阿联酋资本市场管理局官方册 + 机构官网（2026-11-29 核实）,https://paipaifx.com/b/daman-markets.html
-noor-capital,NOOR Capital,NOOR CAPITAL P.J.S.C,阿联酋阿布扎比,零售CFD,T2,5.89,B,5.5,2,8,7,7,10,,1,1,阿联酋,MetaTrader 4|MetaTrader 5,false,true,阿联酋资本市场管理局官方册 + 机构官网（2026-11-29 核实）,https://paipaifx.com/b/noor-capital.html
-anax-capital,ANAX Capital,ANAX Capital Financial Markets LLC,阿联酋迪拜,零售CFD,T2,5.69,B,5.5,2,7,7,7,10,,1,1,阿联酋,官网披露（具体终端未逐条采集）,false,true,阿联酋资本市场管理局官方册 + 机构官网（2026-11-29 核实）,https://paipaifx.com/b/anax-capital.html
-kira-financial,KIRA Financial,KIRA FINANCIAL BROKERS L.L.C,阿联酋迪拜,零售CFD,T2,5.69,B,5.5,2,7,7,7,10,,1,1,阿联酋,MetaTrader 5|CQG（含 EA 与 API）,false,true,阿联酋资本市场管理局官方册 + 机构官网（2026-11-29 核实）,https://paipaifx.com/b/kira-financial.html
-ncm-financial,NCM Financial,NCM FINANCIAL SERVICES L.L.C,阿联酋迪拜,零售CFD,T2,5.69,B,5.5,2,7,7,7,10,,1,1,阿联酋,官网披露（具体终端未逐条采集）,false,true,阿联酋资本市场管理局官方册 + 机构官网（2026-11-29 核实）,https://paipaifx.com/b/ncm-financial.html
-adfx-global,ADFX,ADFX GLOBAL LIMITED,瓦努阿图,零售CFD,T3,4.84,C,2.5,2,8,7,7,10,,1,1,瓦努阿图,MetaTrader 4|MetaTrader 5,false,true,VFSC Financial Dealers Licensee List（vfsc.vu）+ 机构官网（2026-11-29 核实）,https://paipaifx.com/b/adfx-global.html
-atriafinancial,AtriaFinancial,ATRIAFINANCIAL LIMITED,瓦努阿图,零售CFD,T3,3.19,C,2.5,2,0,0,0,10,prod|plat|type,1,1,瓦努阿图,,false,true,VFSC Financial Dealers Licensee List（vfsc.vu）+ 机构官网（2026-11-29 核实）,https://paipaifx.com/b/atriafinancial.html
+bcs-forex,BCS Forex,ООО Брокеркредитсервис-Форекс,俄罗斯莫斯科,零售CFD,T2,6.02,BB,5.3,3.0,8,7,7,10,,1,2,俄罗斯|圣文森特,MetaTrader 5（桌面/移动）,false,true,俄罗斯联邦中央银行官方册 + 机构官网（2026-11-29 核实）,https://paipaifx.com/b/bcs-forex.html
+finam-forex,Finam Forex,ООО ФИНАМ ФОРЕКС,俄罗斯莫斯科,零售CFD,T2,5.82,B,5.3,2.0,8,7,7,10,,1,1,俄罗斯,FinamTrade|QUIK|MT4|MT5|自研,false,true,俄罗斯联邦中央银行官方册 + 机构官网（2026-11-29 核实）,https://paipaifx.com/b/finam-forex.html
+mts-capital,MTS Capital,MTS CAPITAL COMPANY LIMITED,泰国曼谷,零售CFD,T2,5.62,B,5.3,2.0,7,7,7,10,,1,2,泰国,MTS MT5|Streaming|CQG|Trading Technologies (TT)|MTS AUTO TRADE,false,true,泰国证券交易委员会官方册 + 机构官网（2026-11-29 核实）,https://paipaifx.com/b/mts-capital.html
+acetop-global,Acetop Global Markets,Acetop Global Markets Limited,巴哈马拿骚,零售CFD,T1,7.67,BBB,8.3,6.0,8,7,7,10,,4,5,英国|巴哈马|中国香港|加拿大|圣文森特,MetaTrader 5,false,true,巴哈马证券委员会官方册 + 机构官网（2026-11-29 核实）,https://paipaifx.com/b/acetop-global.html
+plotio-global,Plotio,Plotio Global Financial Limited,巴哈马拿骚,零售CFD,T1,7.27,BBB,8.3,5.0,7,7,7,10,,5,4,巴哈马|纳闽|澳大利亚|中国香港,MetaTrader 5,false,true,巴哈马证券委员会官方册 + 机构官网（2026-11-29 核实）,https://paipaifx.com/b/plotio-global.html
+daman-markets,Daman Markets,DAMAN MARKETS FINANCIAL SERVICES L.L.C,阿联酋迪拜,零售CFD,T2,6.13,BB,5.6,3.0,8,7,7,10,,2,2,阿联酋,MetaTrader 5；免掉期账户,false,true,阿联酋资本市场管理局官方册 + 机构官网（2026-11-29 核实）,https://paipaifx.com/b/daman-markets.html
+noor-capital,NOOR Capital,NOOR CAPITAL P.J.S.C,阿联酋阿布扎比,零售CFD,T1,7.07,BBB,8.3,3.0,8,7,7,10,,2,2,阿联酋|英国,MetaTrader 4|MetaTrader 5,false,true,阿联酋资本市场管理局官方册 + 机构官网（2026-11-29 核实）,https://paipaifx.com/b/noor-capital.html
+anax-capital,ANAX Capital,ANAX Capital Financial Markets LLC,阿联酋迪拜,零售CFD,T2,5.62,B,5.3,2.0,7,7,7,10,,1,1,阿联酋,官网披露（具体终端未逐条采集）,false,true,阿联酋资本市场管理局官方册 + 机构官网（2026-11-29 核实）,https://paipaifx.com/b/anax-capital.html
+kira-financial,KIRA Financial,KIRA FINANCIAL BROKERS L.L.C,阿联酋迪拜,零售CFD,T2,5.82,B,5.3,3.0,7,7,7,10,,1,2,阿联酋|圣卢西亚,MetaTrader 5|CQG（含 EA 与 API）,false,true,阿联酋资本市场管理局官方册 + 机构官网（2026-11-29 核实）,https://paipaifx.com/b/kira-financial.html
+ncm-financial,NCM Financial,NCM FINANCIAL SERVICES L.L.C,阿联酋迪拜,零售CFD,T1,7.07,BBB,8.3,4.0,7,7,7,10,,3,3,阿联酋|英国|纳闽,官网披露（具体终端未逐条采集）,false,true,阿联酋资本市场管理局官方册 + 机构官网（2026-11-29 核实）,https://paipaifx.com/b/ncm-financial.html
+adfx-global,ADFX,ADFX GLOBAL LIMITED,瓦努阿图,零售CFD,T1,7.37,BBB,8.0,5.0,8,7,7,10,,4,4,瓦努阿图|澳大利亚|塞舌尔|圣文森特,MetaTrader 4|MetaTrader 5,false,true,VFSC Financial Dealers Licensee List（vfsc.vu）+ 机构官网（2026-11-29 核实）,https://paipaifx.com/b/adfx-global.html
+atriafinancial,AtriaFinancial,ATRIAFINANCIAL LIMITED,瓦努阿图,零售CFD,T2,5.42,B,5.3,4.0,0,0,0,10,prod|plat|type,3,3,瓦努阿图|南非|科摩罗,,false,true,VFSC Financial Dealers Licensee List（vfsc.vu）+ 机构官网（2026-11-29 核实）,https://paipaifx.com/b/atriafinancial.html
 aollikus,Aollikus,Aollikus Limited,瓦努阿图,零售CFD,T3,4.84,C,2.5,2,8,7,7,10,,1,1,瓦努阿图,Olymp Trade（网页/移动）,false,true,VFSC Financial Dealers Licensee List（vfsc.vu）+ 机构官网（2026-11-29 核实）,https://paipaifx.com/b/aollikus.html
 cdo-markets,CDO Markets,CDO Markets Limited,瓦努阿图,零售CFD,T3,3.19,C,2.5,2,0,0,0,10,prod|plat|type,1,1,瓦努阿图,,false,true,VFSC Financial Dealers Licensee List（vfsc.vu）+ 机构官网（2026-11-29 核实）,https://paipaifx.com/b/cdo-markets.html
 dls-markets-vu,DLS Markets,DLS MARKETS LIMITED,瓦努阿图,零售CFD,T3,3.19,C,2.5,2,0,0,0,10,prod|plat|type,1,1,瓦努阿图,,false,true,VFSC Financial Dealers Licensee List（vfsc.vu）+ 机构官网（2026-11-29 核实）,https://paipaifx.com/b/dls-markets-vu.html
 dtt-van,DTT Van,DTT VAN LTD,瓦努阿图,零售CFD,T3,3.19,C,2.5,2,0,0,0,10,prod|plat|type,1,1,瓦努阿图,,false,true,VFSC Financial Dealers Licensee List（vfsc.vu）+ 机构官网（2026-11-29 核实）,https://paipaifx.com/b/dtt-van.html
-egm-global,EGM Global Markets,EGM GLOBAL MARKETS LIMITED,瓦努阿图,零售CFD,T3,3.19,C,2.5,2,0,0,0,10,prod|plat|type,1,1,瓦努阿图,,false,true,VFSC Financial Dealers Licensee List（vfsc.vu）+ 机构官网（2026-11-29 核实）,https://paipaifx.com/b/egm-global.html
+egm-global,EGM Global Markets,EGM GLOBAL MARKETS LIMITED,瓦努阿图,零售CFD,T3,3.51,C,2.5,3.0,0,0,0,10,prod|plat|type,2,2,瓦努阿图|毛里求斯,,false,true,VFSC Financial Dealers Licensee List（vfsc.vu）+ 机构官网（2026-11-29 核实）,https://paipaifx.com/b/egm-global.html
 fs-international-vu,FS International,FS INTERNATIONAL LIMITED,瓦努阿图,零售CFD,T3,3.19,C,2.5,2,0,0,0,10,prod|plat|type,1,1,瓦努阿图,,false,true,VFSC Financial Dealers Licensee List（vfsc.vu）+ 机构官网（2026-11-29 核实）,https://paipaifx.com/b/fs-international-vu.html
-global-lp,Global LP,GLOBAL LP LIMITED,瓦努阿图,零售CFD,T3,3.19,C,2.5,2,0,0,0,10,prod|plat|type,1,1,瓦努阿图,,false,true,VFSC Financial Dealers Licensee List（vfsc.vu）+ 机构官网（2026-11-29 核实）,https://paipaifx.com/b/global-lp.html
+global-lp,Global LP,GLOBAL LP LIMITED,瓦努阿图,零售CFD,T3,3.19,C,2.5,2,0,0,0,10,prod|plat|type,0,1,瓦努阿图,,false,true,VFSC Financial Dealers Licensee List（vfsc.vu）+ 机构官网（2026-11-29 核实）,https://paipaifx.com/b/global-lp.html
 hlfx,HLFX,HLFX LIMITED,瓦努阿图,零售CFD,T3,3.19,C,2.5,2,0,0,0,10,prod|plat|type,1,1,瓦努阿图,,false,true,VFSC Financial Dealers Licensee List（vfsc.vu）+ 机构官网（2026-11-29 核实）,https://paipaifx.com/b/hlfx.html
 island-capital-vu,Island Capital,ISLAND CAPITAL LTD,瓦努阿图,零售CFD,T3,3.19,C,2.5,2,0,0,0,10,prod|plat|type,1,1,瓦努阿图,,false,true,VFSC Financial Dealers Licensee List（vfsc.vu）+ 机构官网（2026-11-29 核实）,https://paipaifx.com/b/island-capital-vu.html
-jandm-global,JANDM Global,JANDM GLOBAL LIMITED,瓦努阿图,零售CFD,T3,3.19,C,2.5,2,0,0,0,10,prod|plat|type,1,1,瓦努阿图,,false,true,VFSC Financial Dealers Licensee List（vfsc.vu）+ 机构官网（2026-11-29 核实）,https://paipaifx.com/b/jandm-global.html
+jandm-global,JANDM Global,JANDM GLOBAL LIMITED,瓦努阿图,零售CFD,T3,3.19,C,2.5,2,0,0,0,10,prod|plat|type,0,1,瓦努阿图,,false,true,VFSC Financial Dealers Licensee List（vfsc.vu）+ 机构官网（2026-11-29 核实）,https://paipaifx.com/b/jandm-global.html
 jgm-international,JGM International,JGM INTERNATIONAL PTY LIMITED,瓦努阿图,零售CFD,T3,3.19,C,2.5,2,0,0,0,10,prod|plat|type,1,1,瓦努阿图,,false,true,VFSC Financial Dealers Licensee List（vfsc.vu）+ 机构官网（2026-11-29 核实）,https://paipaifx.com/b/jgm-international.html
 jmi-brokers,JMI Brokers,JMI Brokers Ltd,瓦努阿图,零售CFD,T3,3.19,C,2.5,2,0,0,0,10,prod|plat|type,1,1,瓦努阿图,,false,true,VFSC Financial Dealers Licensee List（vfsc.vu）+ 机构官网（2026-11-29 核实）,https://paipaifx.com/b/jmi-brokers.html
 kaifin,KAIFIN,KAIFIN LIMITED,瓦努阿图,零售CFD,T3,3.19,C,2.5,2,0,0,0,10,prod|plat|type,1,1,瓦努阿图,,false,true,VFSC Financial Dealers Licensee List（vfsc.vu）+ 机构官网（2026-11-29 核实）,https://paipaifx.com/b/kaifin.html
-mm-co-vu,MM Co,MM CO LTD,瓦努阿图,零售CFD,T3,3.19,C,2.5,2,0,0,0,10,prod|plat|type,1,1,瓦努阿图,,false,true,VFSC Financial Dealers Licensee List（vfsc.vu）+ 机构官网（2026-11-29 核实）,https://paipaifx.com/b/mm-co-vu.html
-mohicans-vu,Mohicans Markets,MOHICANS MARKETS (VU) LIMITED,瓦努阿图,零售CFD,T3,3.19,C,2.5,2,0,0,0,10,prod|plat|type,1,1,瓦努阿图,,false,true,VFSC Financial Dealers Licensee List（vfsc.vu）+ 机构官网（2026-11-29 核实）,https://paipaifx.com/b/mohicans-vu.html
+mm-co-vu,MM Co,MM CO LTD,瓦努阿图,零售CFD,T3,3.19,C,2.5,2,0,0,0,10,prod|plat|type,0,1,瓦努阿图,,false,true,VFSC Financial Dealers Licensee List（vfsc.vu）+ 机构官网（2026-11-29 核实）,https://paipaifx.com/b/mm-co-vu.html
+mohicans-vu,Mohicans Markets,MOHICANS MARKETS (VU) LIMITED,瓦努阿图,零售CFD,T3,3.19,C,2.5,2,0,0,0,10,prod|plat|type,0,1,瓦努阿图,,false,true,VFSC Financial Dealers Licensee List（vfsc.vu）+ 机构官网（2026-11-29 核实）,https://paipaifx.com/b/mohicans-vu.html
 nagm-v,NAGM,NAGM (V) LIMITED,瓦努阿图,零售CFD,T3,3.19,C,2.5,2,0,0,0,10,prod|plat|type,1,1,瓦努阿图,,false,true,VFSC Financial Dealers Licensee List（vfsc.vu）+ 机构官网（2026-11-29 核实）,https://paipaifx.com/b/nagm-v.html
-nebula-ventures,Nebula Ventures,NEBULA VENTURES LTD,瓦努阿图,零售CFD,T3,4.84,C,2.5,2,8,7,7,10,,1,1,瓦努阿图,MetaTrader 5|cTrader,false,true,VFSC Financial Dealers Licensee List（vfsc.vu）+ 机构官网（2026-11-29 核实）,https://paipaifx.com/b/nebula-ventures.html
+nebula-ventures,Nebula Ventures,NEBULA VENTURES LTD,瓦努阿图,零售CFD,T3,4.84,C,2.5,2,8,7,7,10,,0,1,瓦努阿图,MetaTrader 5|cTrader,false,true,VFSC Financial Dealers Licensee List（vfsc.vu）+ 机构官网（2026-11-29 核实）,https://paipaifx.com/b/nebula-ventures.html
 primus-markets-intl,Primus Markets Intl,PRIMUS MARKETS INTL LIMITED,瓦努阿图,零售CFD,T3,3.19,C,2.5,2,0,0,0,10,prod|plat|type,1,1,瓦努阿图,,false,true,VFSC Financial Dealers Licensee List（vfsc.vu）+ 机构官网（2026-11-29 核实）,https://paipaifx.com/b/primus-markets-intl.html
 pure-m-global,PURE M,PURE M GLOBAL LIMITED,瓦努阿图,零售CFD,T3,3.19,C,2.5,2,0,0,0,10,prod|plat|type,1,1,瓦努阿图,,false,true,VFSC Financial Dealers Licensee List（vfsc.vu）+ 机构官网（2026-11-29 核实）,https://paipaifx.com/b/pure-m-global.html
 ronnaru-capital,Ronnaru Capital,Performance Ronnaru Capital Ltd,瓦努阿图,零售CFD,T3,3.19,C,2.5,2,0,0,0,10,prod|plat|type,1,1,瓦努阿图,,false,true,VFSC Financial Dealers Licensee List（vfsc.vu）+ 机构官网（2026-11-29 核实）,https://paipaifx.com/b/ronnaru-capital.html
 radar-brokers,Radar Brokers,RADAR BROKERS LIMITED,瓦努阿图,零售CFD,T3,4.84,C,2.5,2,8,7,7,10,,1,1,瓦努阿图,MetaTrader 4|MetaTrader 5,false,true,VFSC Financial Dealers Licensee List（vfsc.vu）+ 机构官网（2026-11-29 核实）,https://paipaifx.com/b/radar-brokers.html
 rallyville-markets,Rallyville Markets,RALLYVILLE MARKETS LIMITED,瓦努阿图,零售CFD,T3,4.84,C,2.5,2,8,7,7,10,,1,1,瓦努阿图,MetaTrader 4|MetaTrader 5,false,true,VFSC Financial Dealers Licensee List（vfsc.vu）+ 机构官网（2026-11-29 核实）,https://paipaifx.com/b/rallyville-markets.html
-solaris-markets,Solaris Markets,SOLARIS MARKETS LIMITED,瓦努阿图,零售CFD,T3,3.19,C,2.5,2,0,0,0,10,prod|plat|type,1,1,瓦努阿图,,false,true,VFSC Financial Dealers Licensee List（vfsc.vu）+ 机构官网（2026-11-29 核实）,https://paipaifx.com/b/solaris-markets.html
-threetrader-global,ThreeTrader,ThreeTrader Global Limited,瓦努阿图,零售CFD,T3,4.84,C,2.5,2,8,7,7,10,,1,1,瓦努阿图,MetaTrader 4|MetaTrader 5,false,true,VFSC Financial Dealers Licensee List（vfsc.vu）+ 机构官网（2026-11-29 核实）,https://paipaifx.com/b/threetrader-global.html
-valk-trade,Valk Trade,VALK TRADE GLOBAL LIMITED,瓦努阿图,零售CFD,T3,3.19,C,2.5,2,0,0,0,10,prod|plat|type,1,1,瓦努阿图,,false,true,VFSC Financial Dealers Licensee List（vfsc.vu）+ 机构官网（2026-11-29 核实）,https://paipaifx.com/b/valk-trade.html
-vanex,VANEX,VANEX LIMITED,瓦努阿图,零售CFD,T3,4.84,C,2.5,2,8,7,7,10,,1,1,瓦努阿图,Libertex（网页/移动/MT4）,false,true,VFSC Financial Dealers Licensee List（vfsc.vu）+ 机构官网（2026-11-29 核实）,https://paipaifx.com/b/vanex.html
-vanvest,Vanvest,VANVEST LIMITED,瓦努阿图,零售CFD,T3,3.19,C,2.5,2,0,0,0,10,prod|plat|type,1,1,瓦努阿图,,false,true,VFSC Financial Dealers Licensee List（vfsc.vu）+ 机构官网（2026-11-29 核实）,https://paipaifx.com/b/vanvest.html
-vatee,Vatee,VATEE PTY LIMITED,瓦努阿图,零售CFD,T3,4.84,C,2.5,2,8,7,7,10,,1,1,瓦努阿图,MetaTrader 4,false,true,VFSC Financial Dealers Licensee List（vfsc.vu）+ 机构官网（2026-11-29 核实）,https://paipaifx.com/b/vatee.html
-bestprofit,Bestprofit,PT. BESTPROFIT FUTURES,印尼,零售CFD,T2,6.22,BB,5.3,2.0,9.2,8.25,10.0,7.0,,1,1,印尼,MetaTrader 5|Pro Trader App,false,true,Bappebti Pialang Berjangka 官方名单 + 吊销名单交叉核验（bappebti.go.id，2026-11-29）,https://paipaifx.com/b/bestprofit.html
-equityworld,Equityworld,PT. EQUITYWORLD FUTURES,印尼,零售CFD,T2,6.22,BB,5.3,2.0,9.2,8.25,10.0,7.0,,1,1,印尼,自有 WebTrader|移动 App,false,true,Bappebti Pialang Berjangka 官方名单 + 吊销名单交叉核验（bappebti.go.id，2026-11-29）,https://paipaifx.com/b/equityworld.html
-kontakperkasa,Kontakperkasa,PT. KONTAKPERKASA FUTURES,印尼,零售CFD,T2,6.22,BB,5.3,2.0,9.2,8.25,10.0,7.0,,1,1,印尼,MetaTrader 4|MetaTrader 5,false,true,Bappebti Pialang Berjangka 官方名单 + 吊销名单交叉核验（bappebti.go.id，2026-11-29）,https://paipaifx.com/b/kontakperkasa.html
-maxco,Maxco,PT. MAXCO FUTURES,印尼,零售CFD,T2,6.22,BB,5.3,2.0,9.2,8.25,10.0,7.0,,1,1,印尼,"MetaTrader 4（Full License, Maxco-Real）/ WebTrader",false,true,Bappebti Pialang Berjangka 官方名单 + 吊销名单交叉核验（bappebti.go.id，2026-11-29）,https://paipaifx.com/b/maxco.html
-idfx-futures,IDFX Futures,PT. IDFX FUTURES INTERNASIONAL,印尼,零售CFD,T2,6.22,BB,5.3,2.0,9.2,8.25,10.0,7.0,,1,1,印尼,MetaTrader 5|JaFeTS NOW,false,true,Bappebti Pialang Berjangka 官方名单 + 吊销名单交叉核验（bappebti.go.id，2026-11-29）,https://paipaifx.com/b/idfx-futures.html
-indoforex,Indoforex,INDOFOREX NASIONAL FUTURES,印尼,零售CFD,T2,6.22,BB,5.3,2.0,9.2,8.25,10.0,7.0,,1,1,印尼,MetaTrader 5|客户门户,false,true,Bappebti Pialang Berjangka 官方名单 + 吊销名单交叉核验（bappebti.go.id，2026-11-29）,https://paipaifx.com/b/indoforex.html
-nano-megang,Nano Megang Futures,PT NANO MEGANG FUTURES d/h PT. SINARMAS  FUTURES,印尼,零售CFD,T2,4.43,C,5.3,2.0,0,0,0,7.0,prod|plat|type,1,1,印尼,,false,true,Bappebti Pialang Berjangka 官方名单 + 吊销名单交叉核验（bappebti.go.id，2026-11-29）,https://paipaifx.com/b/nano-megang.html
-traze,Traze,PT TRAZE ANDALAN FUTURES D/H PT. LABA FOREXINDO BERJANGKA D/H PT. TRFX GARUDA BERJANGKA D/H GARUDA BERJANGKA PT. D/H ASIA PACIFIC FUTURES,印尼,零售CFD,T2,4.43,C,5.3,2.0,0,0,0,7.0,prod|plat|type,1,1,印尼,,false,true,Bappebti Pialang Berjangka 官方名单 + 吊销名单交叉核验（bappebti.go.id，2026-11-29）,https://paipaifx.com/b/traze.html
+solaris-markets,Solaris Markets,SOLARIS MARKETS LIMITED,瓦努阿图,零售CFD,T3,3.19,C,2.5,2,0,0,0,10,prod|plat|type,0,1,瓦努阿图,,false,true,VFSC Financial Dealers Licensee List（vfsc.vu）+ 机构官网（2026-11-29 核实）,https://paipaifx.com/b/solaris-markets.html
+threetrader-global,ThreeTrader,ThreeTrader Global Limited,瓦努阿图,零售CFD,T3,4.84,C,2.5,2,8,7,7,10,,0,1,瓦努阿图,MetaTrader 4|MetaTrader 5,false,true,VFSC Financial Dealers Licensee List（vfsc.vu）+ 机构官网（2026-11-29 核实）,https://paipaifx.com/b/threetrader-global.html
+valk-trade,Valk Trade,VALK TRADE GLOBAL LIMITED,瓦努阿图,零售CFD,T3,3.19,C,2.5,2,0,0,0,10,prod|plat|type,0,1,瓦努阿图,,false,true,VFSC Financial Dealers Licensee List（vfsc.vu）+ 机构官网（2026-11-29 核实）,https://paipaifx.com/b/valk-trade.html
+vanex,VANEX,VANEX LIMITED,瓦努阿图,零售CFD,T3,4.84,C,2.5,2,8,7,7,10,,0,1,瓦努阿图,Libertex（网页/移动/MT4）,false,true,VFSC Financial Dealers Licensee List（vfsc.vu）+ 机构官网（2026-11-29 核实）,https://paipaifx.com/b/vanex.html
+vanvest,Vanvest,VANVEST LIMITED,瓦努阿图,零售CFD,T3,3.19,C,2.5,2,0,0,0,10,prod|plat|type,0,1,瓦努阿图,,false,true,VFSC Financial Dealers Licensee List（vfsc.vu）+ 机构官网（2026-11-29 核实）,https://paipaifx.com/b/vanvest.html
+vatee,Vatee,VATEE PTY LIMITED,瓦努阿图,零售CFD,T3,4.84,C,2.5,2,8,7,7,10,,0,1,瓦努阿图,MetaTrader 4,false,true,VFSC Financial Dealers Licensee List（vfsc.vu）+ 机构官网（2026-11-29 核实）,https://paipaifx.com/b/vatee.html
+bestprofit,Bestprofit,PT. BESTPROFIT FUTURES,印尼,零售CFD,T3,5.24,B,2.5,2.0,9.2,8.25,10.0,7.0,,1,2,印尼,MetaTrader 5|Pro Trader App,false,true,Bappebti Pialang Berjangka 官方名单 + 吊销名单交叉核验（bappebti.go.id，2026-11-29）,https://paipaifx.com/b/bestprofit.html
+equityworld,Equityworld,PT. EQUITYWORLD FUTURES,印尼,零售CFD,T3,5.24,B,2.5,2.0,9.2,8.25,10.0,7.0,,2,2,印尼,自有 WebTrader|移动 App,false,true,Bappebti Pialang Berjangka 官方名单 + 吊销名单交叉核验（bappebti.go.id，2026-11-29）,https://paipaifx.com/b/equityworld.html
+kontakperkasa,Kontakperkasa,PT. KONTAKPERKASA FUTURES,印尼,零售CFD,T3,5.24,B,2.5,2.0,9.2,8.25,10.0,7.0,,4,3,印尼,MetaTrader 4|MetaTrader 5,false,true,Bappebti Pialang Berjangka 官方名单 + 吊销名单交叉核验（bappebti.go.id，2026-11-29）,https://paipaifx.com/b/kontakperkasa.html
+maxco,Maxco,PT. MAXCO FUTURES,印尼,零售CFD,T3,5.24,B,2.5,2.0,9.2,8.25,10.0,7.0,,3,3,印尼,"MetaTrader 4（Full License, Maxco-Real）/ WebTrader",false,true,Bappebti Pialang Berjangka 官方名单 + 吊销名单交叉核验（bappebti.go.id，2026-11-29）,https://paipaifx.com/b/maxco.html
+idfx-futures,IDFX Futures,PT. IDFX FUTURES INTERNASIONAL,印尼,零售CFD,T3,5.24,B,2.5,2.0,9.2,8.25,10.0,7.0,,3,3,印尼,MetaTrader 5|JaFeTS NOW,false,true,Bappebti Pialang Berjangka 官方名单 + 吊销名单交叉核验（bappebti.go.id，2026-11-29）,https://paipaifx.com/b/idfx-futures.html
+indoforex,Indoforex,INDOFOREX NASIONAL FUTURES,印尼,零售CFD,T3,5.24,B,2.5,2.0,9.2,8.25,10.0,7.0,,1,1,印尼,MetaTrader 5|客户门户,false,true,Bappebti Pialang Berjangka 官方名单 + 吊销名单交叉核验（bappebti.go.id，2026-11-29）,https://paipaifx.com/b/indoforex.html
+nano-megang,Nano Megang Futures,PT NANO MEGANG FUTURES d/h PT. SINARMAS  FUTURES,印尼,零售CFD,T2,4.43,C,5.3,2.0,0,0,0,7.0,prod|plat|type,0,1,印尼,,false,true,Bappebti Pialang Berjangka 官方名单 + 吊销名单交叉核验（bappebti.go.id，2026-11-29）,https://paipaifx.com/b/nano-megang.html
+traze,Traze,PT TRAZE ANDALAN FUTURES D/H PT. LABA FOREXINDO BERJANGKA D/H PT. TRFX GARUDA BERJANGKA D/H GARUDA BERJANGKA PT. D/H ASIA PACIFIC FUTURES,印尼,零售CFD,T2,4.43,C,5.3,2.0,0,0,0,7.0,prod|plat|type,0,1,印尼,,false,true,Bappebti Pialang Berjangka 官方名单 + 吊销名单交叉核验（bappebti.go.id，2026-11-29）,https://paipaifx.com/b/traze.html
 cyber-futures,Cyber Futures,PT. CYBER FUTURES,印尼,零售CFD,T2,4.43,C,5.3,2.0,0,0,0,7.0,prod|plat|type,1,1,印尼,,false,true,Bappebti Pialang Berjangka 官方名单 + 吊销名单交叉核验（bappebti.go.id，2026-11-29）,https://paipaifx.com/b/cyber-futures.html
 java-global,Java Global Futures,PT. JAVA GLOBAL FUTURES d/h PT. HIG INTERNASIONAL BERJANGKA d/h PT. Penata Art,印尼,零售CFD,T2,4.43,C,5.3,2.0,0,0,0,7.0,prod|plat|type,1,1,印尼,,false,true,Bappebti Pialang Berjangka 官方名单 + 吊销名单交叉核验（bappebti.go.id，2026-11-29）,https://paipaifx.com/b/java-global.html
-menara-mas,Menara Mas Futures,PT. MENARA MAS FUTURES,印尼,零售CFD,T2,4.43,C,5.3,2.0,0,0,0,7.0,prod|plat|type,1,1,印尼,,false,true,Bappebti Pialang Berjangka 官方名单 + 吊销名单交叉核验（bappebti.go.id，2026-11-29）,https://paipaifx.com/b/menara-mas.html
-midtou,Midtou Aryacom Futures,PT. MIDTOU ARYACOM FUTURES,印尼,零售CFD,T2,4.43,C,5.3,2.0,0,0,0,7.0,prod|plat|type,1,1,印尼,,false,true,Bappebti Pialang Berjangka 官方名单 + 吊销名单交叉核验（bappebti.go.id，2026-11-29）,https://paipaifx.com/b/midtou.html
-straits-futures-id,Straits Futures Indonesia,PT. STRAITS FUTURES INDONESIA,印尼,零售CFD,T2,4.43,C,5.3,2.0,0,0,0,7.0,prod|plat|type,1,1,印尼,,false,true,Bappebti Pialang Berjangka 官方名单 + 吊销名单交叉核验（bappebti.go.id，2026-11-29）,https://paipaifx.com/b/straits-futures-id.html
-trijaya,Trijaya Pratama Futures,PT. TRIJAYA PRATAMA FUTURES,印尼,零售CFD,T2,4.43,C,5.3,2.0,0,0,0,7.0,prod|plat|type,1,1,印尼,,false,true,Bappebti Pialang Berjangka 官方名单 + 吊销名单交叉核验（bappebti.go.id，2026-11-29）,https://paipaifx.com/b/trijaya.html
-ingot,Ingot Brokers,INGOT AU PTY LTD,澳大利亚（集团多实体：塞浦路斯/南非/肯尼亚/塞舌尔）,零售CFD,T2,8.05,A,6.5,8.0,9.2,8.25,10.0,10.0,,5,5,澳大利亚|塞浦路斯|南非|肯尼亚|塞舌尔,MetaTrader 4|MetaTrader 5|INGOT Mobile App|INGOT Copy Trader,false,true,ASIC/CySEC/FSCA/CMA/FSA 官方登记册 + 集团官网（2026-11-29 核实）,https://paipaifx.com/b/ingot.html
+menara-mas,Menara Mas Futures,PT. MENARA MAS FUTURES,印尼,零售CFD,T2,4.43,C,5.3,2.0,0,0,0,7.0,prod|plat|type,0,1,印尼,,false,true,Bappebti Pialang Berjangka 官方名单 + 吊销名单交叉核验（bappebti.go.id，2026-11-29）,https://paipaifx.com/b/menara-mas.html
+midtou,Midtou Aryacom Futures,PT. MIDTOU ARYACOM FUTURES,印尼,零售CFD,T2,4.43,C,5.3,2.0,0,0,0,7.0,prod|plat|type,0,1,印尼,,false,true,Bappebti Pialang Berjangka 官方名单 + 吊销名单交叉核验（bappebti.go.id，2026-11-29）,https://paipaifx.com/b/midtou.html
+straits-futures-id,Straits Futures Indonesia,PT. STRAITS FUTURES INDONESIA,印尼,零售CFD,T2,4.43,C,5.3,2.0,0,0,0,7.0,prod|plat|type,0,1,印尼,,false,true,Bappebti Pialang Berjangka 官方名单 + 吊销名单交叉核验（bappebti.go.id，2026-11-29）,https://paipaifx.com/b/straits-futures-id.html
+trijaya,Trijaya Pratama Futures,PT. TRIJAYA PRATAMA FUTURES,印尼,零售CFD,T2,4.43,C,5.3,2.0,0,0,0,7.0,prod|plat|type,0,1,印尼,,false,true,Bappebti Pialang Berjangka 官方名单 + 吊销名单交叉核验（bappebti.go.id，2026-11-29）,https://paipaifx.com/b/trijaya.html
+ingot,Ingot Brokers,INGOT AU PTY LTD,澳大利亚（集团多实体：塞浦路斯/南非/肯尼亚/塞舌尔）,零售CFD,T1,8.18,A,8.6,5.0,9.2,8.25,10.0,10.0,,4,4,澳大利亚|塞浦路斯|肯尼亚|塞舌尔,MetaTrader 4|MetaTrader 5|INGOT Mobile App|INGOT Copy Trader,false,true,ASIC/CySEC/FSCA/CMA/FSA 官方登记册 + 集团官网（2026-11-29 核实）,https://paipaifx.com/b/ingot.html
