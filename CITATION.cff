@@ -19,8 +19,8 @@ identifiers:
     value: 10.5281/zenodo.24415043
     description: Zenodo concept DOI (always points to the latest version)
   - type: doi
-    value: 10.5281/zenodo.24747155
-    description: Zenodo version DOI (this release)
+    value: 10.5281/zenodo.24840049
+    description: Zenodo version DOI (2026.12.05)
 url: "https://paipaifx.com/open-data.html"
 repository-code: "https://paipaifx.com"
 keywords:
