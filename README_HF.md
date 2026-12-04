@@ -26,8 +26,8 @@ configs:
 # Global Broker Regulatory Licences Dataset
 
 Regulatory authorisations and licence records for FX/CFD, precious-metals,
-securities & futures and crypto-asset brokers worldwide — 2488 brokers,
-2658 licence records, 114 regulator/region groups.
+securities & futures and crypto-asset brokers worldwide — 2494 brokers,
+2668 licence records, 114 regulator/region groups.
 
 Each licence record is a four-tuple: **regulator + licensed legal entity + licence
 reference + tier**. The reference column holds numbers resolvable in the issuing
@@ -54,8 +54,8 @@ Or read the raw CSVs with `encoding="utf-8-sig"` (they carry a BOM for Excel).
 - `licence_kind = LEI` is a GLEIF entity identifier, **not a licence number**.
 - `regulator_code` is normalised; shared codes carry a region suffix
   (`FMA` = NZ, `FMA-AT` = Austria, `FMA-LI` = Liechtenstein).
-- `licences.csv` (2658 rows) is **not** meant to reconcile with the
-  2946 authorisations counted in `regulators.csv`: 288 authorisations
+- `licences.csv` (2668 rows) is **not** meant to reconcile with the
+  2952 authorisations counted in `regulators.csv`: 284 authorisations
   have no discrete reference number in the register, so they emit no row.
 
 ## Citation
@@ -64,7 +64,7 @@ Zenodo (concept DOI): https://doi.org/10.5281/zenodo.24415043 — always points 
 
 ```
 PAIPAI RANKING (交易商排排网). Global Broker Regulatory Licences Dataset.
-Snapshot 2026-12-02. Zenodo. https://doi.org/10.5281/zenodo.24415043. CC BY 4.0.
+Snapshot 2026-12-05. Zenodo. https://doi.org/10.5281/zenodo.24415043. CC BY 4.0.
 ```
 
 Full documentation: https://paipaifx.com/open-data.html

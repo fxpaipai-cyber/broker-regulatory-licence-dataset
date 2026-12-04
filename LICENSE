@@ -1,7 +1,7 @@
 交易商排排网 · 开放数据集许可协议
 PAIPAI RANKING Open Dataset License
 
-数据集版本：2026-12-02（数据快照 2026-12-02）
+数据集版本：2026-12-05（数据快照 2026-12-05）
 发布方：交易商排排网 https://paipaifx.com
 许可协议：Creative Commons Attribution 4.0 International（CC BY 4.0）
 协议全文：https://creativecommons.org/licenses/by/4.0/legalcode.zh-hans
@@ -17,7 +17,7 @@ PAIPAI RANKING Open Dataset License
 
     数据来源：交易商排排网（PAIPAI RANKING），
     https://paipaifx.com/open-data.html，许可协议 CC BY 4.0，
-    数据快照 2026-12-02。
+    数据快照 2026-12-05。
 
   学术引用建议：
 
@@ -38,5 +38,5 @@ PAIPAI RANKING Open Dataset License
      所产生的任何直接或间接损失承担责任。
 
 四、数据规模（本次发布）
-  机构 2488 条 · 牌照记录 2658 条 · 监管机构×辖区 114 组
-  其中带可定位编号 2633 条，已核验机构 2354 条
+  机构 2494 条 · 牌照记录 2668 条 · 监管机构×辖区 114 组
+  其中带可定位编号 2639 条，已核验机构 2360 条

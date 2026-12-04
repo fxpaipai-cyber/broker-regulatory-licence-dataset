@@ -1,6 +1,6 @@
 ﻿regulator_code,region,brokers_count,tier_t1,tier_t2,tier_t3,licence_ref_count,distinct_licence_ref
-SFC,中国香港,1716,1715,1,0,1710,1709
-ASIC,澳大利亚,104,104,0,0,61,54
+SFC,中国香港,1718,1717,1,0,1712,1711
+ASIC,澳大利亚,108,108,0,0,61,54
 HKGX,中国香港,102,0,3,99,0,0
 CySEC,塞浦路斯,84,5,72,7,7,7
 FCA,英国,82,81,1,0,65,61
